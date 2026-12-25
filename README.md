@@ -114,7 +114,17 @@ python tools/verify_font.py
 python tools/build_text_package.py --output build/mod-ui-package
 ```
 
-Current offline result: **52 tests passed**, font verification **6/6**, standalone UI catalog **13/13**. The HPR research extractor also matched all 13 supplied language tables (9,303 entries each); all 1,067 local source SPS files passed header/decoder checks. The synthetic draft's 1,065 generated SPS files also passed payload decode and source-header comparisons. These are structural checks, not listening or HPR playback approval.
+Current offline result: **54 tests passed**, font verification **6/6**, standalone UI catalog **13/13**. The HPR research extractor also matched all 13 supplied language tables (9,303 entries each); all 1,067 local source SPS files passed header/decoder checks. The synthetic draft's 1,065 generated SPS files also passed payload decode and source-header comparisons. These are structural checks, not listening or HPR playback approval.
+
+## Text-only dialogue test handoff
+
+For a test with the original audio left untouched, use
+`dropbox/hpr-persian-text-only-test.zip`. This package contains no SPS, WAV,
+MP3, or Persian dub files; it manages only `LANGUAGE/0001.BNDL` and includes a
+reversible installer. Its extracted ZIP passed fake-root install, restore,
+reinstall, and restore checks with an audio sentinel unchanged. It contains
+771 recovered dialogue rows, not a complete language catalog, and has not been
+tested in HPR.
 
 ## Four-state text and dialogue-audio switching
 

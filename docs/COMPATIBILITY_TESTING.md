@@ -17,7 +17,7 @@ Command:
 PYTHONPATH=src python -m unittest discover -s tests -t . -v
 ```
 
-Current result with the declared development dependencies installed: **52 tests passed, no skips**. The added HPR research tests cover pointer lists, empty/multiple audio lists, language DAT decoding, source-text reporting, ambiguous-schema rejection, SPS header validation, reference/zero-ID inventory, hashes, duplicate local IDs, unchecked local inputs, and missing-file restore safety.
+Current result with the declared development dependencies installed: **54 tests passed, no skips**. The added HPR research tests cover pointer lists, empty/multiple audio lists, language DAT decoding, source-text reporting, ambiguous-schema rejection, SPS header validation, reference/zero-ID inventory, hashes, duplicate local IDs, unchecked local inputs, and missing-file restore safety.
 
 Coverage includes:
 
@@ -68,6 +68,15 @@ switches, uninstall, reinstall from retained backups, and a second uninstall.
 Engine and music sentinel files remained unchanged. These checks do not establish
 listening quality, native Persian review, license clearance, or HPR playback
 compatibility.
+
+### Text-only handoff validation
+
+The separate `hpr-persian-text-only-test.zip` package contains no SPS, WAV, or
+MP3 files and manages only `LANGUAGE/0001.BNDL`. Its extracted ZIP passed
+fake-root dry-run, text installation, original restore, reinstall from the
+verified retained backup, and a second restore. An audio sentinel remained
+unchanged. This is still not an actual HPR runtime test, and the candidate
+contains only the recovered 771 dialogue rows.
 
 ## Not tested / not claimed
 

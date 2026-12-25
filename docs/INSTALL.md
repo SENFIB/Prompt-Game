@@ -103,7 +103,15 @@ python tools/uninstall.py --game-root "C:\Games\NFS-HPR"
 python tools/uninstall.py --game-root "C:\Games\NFS-HPR" --apply
 ```
 
-Backups are retained under `NFSMods_Persian/backup`. Uninstall refuses to overwrite a target that changed after installation or a backup whose hash does not match the receipt.
+Backups are retained under `NFSMods_Persian/backup`. Uninstall refuses to overwrite a target that changed after installation or a backup whose hash does not match the receipt. After uninstall, reinstalling with the same manifest can reuse a retained backup only when both the backup and the current original target match the expected hash; otherwise it refuses rather than overwriting either file.
+
+### Text-only test handoff
+
+For the current text-only dialogue test, use
+`dropbox/hpr-persian-text-only-test.zip`. It contains no SPS, WAV, MP3, or
+Persian dub files and manages only `LANGUAGE/0001.BNDL`. Its README contains
+the dry-run, install, and restore commands. It is a 771-row test candidate,
+not a complete language catalog or an HPR-tested final mod.
 
 ## 6. Four-state game text and dialogue-audio switching
 

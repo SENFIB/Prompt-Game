@@ -122,6 +122,7 @@ class FileOperation:
     source_sha256: str
     backup: Path
     originally_existed: bool
+    reuse_backup: bool = False
 
 
 @dataclass(frozen=True)
@@ -210,16 +211,30 @@ def plan_install(manifest_path: str | os.PathLike[str], game_root: str | os.Path
         expected_source_hash = _hash_value(raw.get("sha256"), f"files[{index}].sha256")
         if expected_source_hash is not None and expected_source_hash != source_hash.lower():
             raise InstallError(f"Source hash mismatch for {source_relative}")
-        if target.exists():
-            expected_target_hash = _hash_value(
-                raw.get("target_sha256"), f"files[{index}].target_sha256"
-            )
-            if expected_target_hash is not None and expected_target_hash != sha256_file(target).lower():
+        target_hash = sha256_file(target).lower() if target.exists() else None
+        expected_target_hash = _hash_value(
+            raw.get("target_sha256"), f"files[{index}].target_sha256"
+        )
+        if expected_target_hash is not None:
+            if target_hash is None:
+                raise InstallError(f"Expected original target is missing: {target_relative}")
+            if expected_target_hash != target_hash:
                 raise InstallError(f"Target changed before installation: {target_relative}")
 
         backup = _safe_resolved_path(backup_root, target_relative, "backup path")
+        reuse_backup = False
         if backup.exists():
-            raise InstallError(f"Backup already exists; refusing to overwrite it: {backup}")
+            # A retained backup is reusable only when both the current
+            # original and the backup still have the expected original hash.
+            # Never overwrite a backup or reuse one after user modifications.
+            if target_hash is None or not backup.is_file():
+                raise InstallError(f"Retained backup is unsafe or original is missing: {backup}")
+            backup_hash = sha256_file(backup).lower()
+            if backup_hash != target_hash:
+                raise InstallError(f"Retained backup does not match current original: {backup}")
+            if expected_target_hash is not None and backup_hash != expected_target_hash:
+                raise InstallError(f"Retained backup hash mismatch: {backup}")
+            reuse_backup = True
         operations.append(
             FileOperation(
                 source=source,
@@ -228,6 +243,7 @@ def plan_install(manifest_path: str | os.PathLike[str], game_root: str | os.Path
                 source_sha256=source_hash,
                 backup=backup,
                 originally_existed=target.exists(),
+                reuse_backup=reuse_backup,
             )
         )
 
@@ -246,8 +262,14 @@ def install(plan: InstallPlan) -> Mapping[str, Any]:
     try:
         for operation in plan.operations:
             if operation.originally_existed:
-                operation.backup.parent.mkdir(parents=True, exist_ok=True)
-                _atomic_copy(operation.target, operation.backup)
+                if operation.reuse_backup:
+                    # Recheck immediately before writing: a retained backup is
+                    # never overwritten and is reused only for the same original.
+                    if sha256_file(operation.backup).lower() != sha256_file(operation.target).lower():
+                        raise InstallError(f"Retained backup changed before reinstall: {operation.backup}")
+                else:
+                    operation.backup.parent.mkdir(parents=True, exist_ok=True)
+                    _atomic_copy(operation.target, operation.backup)
             # Track the operation before the replacement so even an unusual
             # post-replace I/O error is covered by rollback.
             completed.append(operation)

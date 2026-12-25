@@ -87,6 +87,26 @@ class InstallerTests(unittest.TestCase):
             uninstall(self.game)
         self.assertTrue((self.game / "NFSMods_Persian" / "install_manifest.json").exists())
 
+    def test_reinstall_reuses_verified_retained_backup(self):
+        install(plan_install(self.manifest, self.game))
+        uninstall(self.game)
+        backup = next((self.game / "NFSMods_Persian" / "backup").rglob("test.bin"))
+        original_backup = backup.read_bytes()
+        install(plan_install(self.manifest, self.game))
+        self.assertEqual((self.game / "GAMELOGIC" / "test.bin").read_bytes(), b"new")
+        self.assertEqual(backup.read_bytes(), original_backup)
+        uninstall(self.game)
+        self.assertEqual((self.game / "GAMELOGIC" / "test.bin").read_bytes(), b"original")
+
+    def test_tampered_retained_backup_is_refused_on_reinstall(self):
+        install(plan_install(self.manifest, self.game))
+        uninstall(self.game)
+        backup = next((self.game / "NFSMods_Persian" / "backup").rglob("test.bin"))
+        backup.write_bytes(b"tampered")
+        with self.assertRaises(InstallError):
+            plan_install(self.manifest, self.game)
+        self.assertEqual((self.game / "GAMELOGIC" / "test.bin").read_bytes(), b"original")
+
     def test_unverified_game_target_is_refused(self):
         self.write_manifest(
             [{"source": "new.bin", "target": "GAMELOGIC/test.bin"}], with_game=False
