@@ -24,8 +24,11 @@ $script:BackupRelative = "NFSMods_Persian/backup/powershell"
 function Normalize-Relative([string]$Value) {
     if ([string]::IsNullOrWhiteSpace($Value)) { throw "A relative path is empty" }
     $value = $Value.Replace([string][char]92, "/")
+    # Manifest paths are relative to the package/game root.  Remove accidental
+    # leading separators before Path.Combine can treat them as rooted paths.
+    $value = $value.TrimStart([char]47)
     $parts = $value.Split([char]47)
-    if ($value.StartsWith("/") -or $value.Contains(":") -or ($parts -contains "") -or ($parts -contains ".") -or ($parts -contains "..")) {
+    if ([string]::IsNullOrWhiteSpace($value) -or $value.Contains(":") -or ($parts -contains "") -or ($parts -contains ".") -or ($parts -contains "..")) {
         throw "Unsafe relative path: $Value"
     }
     return $value
@@ -41,14 +44,20 @@ function Normalize-Hash([string]$Value, [switch]$AllowNull) {
 }
 
 function Get-SafeFullPath([string]$Base, [string]$Relative) {
+    $Relative = Normalize-Relative $Relative
     $baseFull = [IO.Path]::GetFullPath($Base)
     $native = $Relative.Replace("/", [string][IO.Path]::DirectorySeparatorChar)
+    $native = $native.TrimStart([IO.Path]::DirectorySeparatorChar)
+    if ([IO.Path]::IsPathRooted($native)) { throw "Rooted path is not allowed: $Relative" }
     $full = [IO.Path]::GetFullPath([IO.Path]::Combine($baseFull, $native))
     $prefix = $baseFull
     $separator = [string][IO.Path]::DirectorySeparatorChar
     if (-not ($prefix.EndsWith($separator))) { $prefix += $separator }
-    if (-not ($full.StartsWith($prefix, [StringComparison]::OrdinalIgnoreCase))) {
-        throw "Path escapes its allowed root: $Relative"
+    # Compare with the same separator style on both sides.
+    $fullForCompare = $full.Replace([string][char]92, "/")
+    $prefixForCompare = $prefix.Replace([string][char]92, "/")
+    if (-not ($fullForCompare.StartsWith($prefixForCompare, [StringComparison]::OrdinalIgnoreCase))) {
+        throw "Path escapes its allowed root: Base=$baseFull; Relative=$Relative; Full=$full"
     }
     return $full
 }
@@ -57,8 +66,10 @@ function Assert-Inside([string]$Path, [string]$Root) {
     $rootFull = [IO.Path]::GetFullPath($Root)
     $separator = [string][IO.Path]::DirectorySeparatorChar
     if (-not ($rootFull.EndsWith($separator))) { $rootFull += $separator }
-    if (-not ($Path.StartsWith($rootFull, [StringComparison]::OrdinalIgnoreCase))) {
-        throw "Path is outside the backup root: $Path"
+    $pathForCompare = $Path.Replace([string][char]92, "/")
+    $rootForCompare = $rootFull.Replace([string][char]92, "/")
+    if (-not ($pathForCompare.StartsWith($rootForCompare, [StringComparison]::OrdinalIgnoreCase))) {
+        throw "Path is outside the backup root: Path=$Path; Root=$rootFull"
     }
 }
 
