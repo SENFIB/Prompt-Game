@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scope": "game_text_extraction_template",
+  "status": "awaiting_game_files",
+  "target_language": "fa",
+  "notes": "Translations must be filled from the verified source extraction, not guessed from this template.",
+  "translations": {}
+}

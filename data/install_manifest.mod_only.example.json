@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "description": "Stages only mod-owned font files. This is not a game text or audio installation.",
+  "files": [
+    {"source": "fonts/Vazirmatn/Vazirmatn-Regular.ttf", "target": "NFSMods_Persian/font/Vazirmatn/Vazirmatn-Regular.ttf"},
+    {"source": "fonts/Vazirmatn/Vazirmatn-Bold.ttf", "target": "NFSMods_Persian/font/Vazirmatn/Vazirmatn-Bold.ttf"},
+    {"source": "fonts/Vazirmatn/Vazirmatn-Medium.ttf", "target": "NFSMods_Persian/font/Vazirmatn/Vazirmatn-Medium.ttf"},
+    {"source": "fonts/Vazirmatn/Vazirmatn-SemiBold.ttf", "target": "NFSMods_Persian/font/Vazirmatn/Vazirmatn-SemiBold.ttf"},
+    {"source": "fonts/Vazirmatn/Vazirmatn-Light.ttf", "target": "NFSMods_Persian/font/Vazirmatn/Vazirmatn-Light.ttf"},
+    {"source": "fonts/Vazirmatn/Vazirmatn[wght].ttf", "target": "NFSMods_Persian/font/Vazirmatn/Vazirmatn[wght].ttf"},
+    {"source": "fonts/Vazirmatn/LICENSE_OFL.txt", "target": "NFSMods_Persian/font/Vazirmatn/LICENSE_OFL.txt"}
+  ]
+}

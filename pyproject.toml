@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nfshpr-persian-mod"
+version = "0.1.0"
+description = "Persian localization and independent dual-language tooling for NFS HPR"
+requires-python = ">=3.10"
+dependencies = [
+    "arabic-reshaper>=3.1,<4",
+    "python-bidi>=0.6,<0.7",
+    "pefile>=2023.2.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

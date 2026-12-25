@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "mod_configuration_ui",
+  "status": "complete_for_standalone_ui",
+  "source_language": "en",
+  "entries": [
+    {"id": "mod_ui.title", "category": "settings", "source": "Persian localization settings"},
+    {"id": "mod_ui.text_language", "category": "settings", "source": "Text language"},
+    {"id": "mod_ui.audio_language", "category": "settings", "source": "Audio language"},
+    {"id": "mod_ui.persian", "category": "settings", "source": "Persian"},
+    {"id": "mod_ui.english", "category": "settings", "source": "Original English"},
+    {"id": "mod_ui.persian_dub", "category": "settings", "source": "Persian dub"},
+    {"id": "mod_ui.save", "category": "settings", "source": "Save settings"},
+    {"id": "mod_ui.saved", "category": "notification", "source": "Settings saved"},
+    {"id": "mod_ui.independent", "category": "instructions", "source": "Text and audio are saved independently."},
+    {"id": "mod_ui.restart", "category": "instructions", "source": "Restart the game after changing game resources."},
+    {"id": "mod_ui.game_root", "category": "settings", "source": "Game folder"},
+    {"id": "mod_ui.detect", "category": "settings", "source": "Detect game"},
+    {"id": "mod_ui.close", "category": "main_menu", "source": "Close"}
+  ]
+}

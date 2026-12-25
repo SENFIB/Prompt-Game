@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "mod_configuration_ui",
+  "status": "complete_for_standalone_ui",
+  "target_language": "fa",
+  "translations": {
+    "mod_ui.title": "تنظیمات بومی‌سازی فارسی",
+    "mod_ui.text_language": "زبان متن",
+    "mod_ui.audio_language": "زبان صدا",
+    "mod_ui.persian": "فارسی",
+    "mod_ui.english": "انگلیسی اصلی",
+    "mod_ui.persian_dub": "دوبله فارسی",
+    "mod_ui.save": "ذخیره تنظیمات",
+    "mod_ui.saved": "تنظیمات ذخیره شد",
+    "mod_ui.independent": "زبان متن و صدا به‌صورت مستقل ذخیره می‌شوند.",
+    "mod_ui.restart": "پس از تغییر فایل‌های بازی، بازی را راه‌اندازی مجدد کنید.",
+    "mod_ui.game_root": "پوشه بازی",
+    "mod_ui.detect": "تشخیص بازی",
+    "mod_ui.close": "بستن"
+  }
+}

@@ -1,0 +1,7 @@
+# Optional full Unicode backends used by the recommended shaping path.
+arabic-reshaper>=3.1,<4
+python-bidi>=0.6,<0.7
+# Used only by tools/verify_font.py.
+fonttools>=4.50,<5
+# Optional read-only PE file/product version metadata for game detection.
+pefile>=2023.2.7
