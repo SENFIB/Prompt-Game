@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scope": "game_text_extraction_template",
+  "status": "awaiting_game_files",
+  "source_language": "en",
+  "notes": "No game strings are invented here. Populate entries from a verified extraction of the user's installed game.",
+  "entries": []
+}

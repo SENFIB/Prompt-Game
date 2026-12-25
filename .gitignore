@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.tmp
+*NFSMods_Persian*/
+install_manifest.json
+uninstall_report.json
+
+# Local game inputs and metadata; never commit proprietary game assets.
+upload/
+dropbox/
