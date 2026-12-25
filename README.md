@@ -13,9 +13,9 @@
 | Persian/Arabic shaping and RTL utilities | Implemented; offline tests passed |
 | Vazirmatn font files + SIL OFL 1.1 license | Included; 6/6 font checks passed |
 | Standalone UI Persian catalog | Complete, 13/13 entries |
-| Game-text extraction/translation templates | Empty delivery templates; local research extraction is not yet a reviewed translation catalog |
-| HPR dialogue/asset research | Read-only `ScriptLine`/`Speech` extractor and local SPS reference inventory; 13 language DATs and 132 local SPS decode checks passed |
-| Dialogue inventory + audio production specification | Provided; no Persian audio package produced |
+| Game-text extraction/translation templates | Empty delivery templates; recovered 771-row dialogue draft validated locally, not a complete game catalog |
+| HPR dialogue/asset research | Read-only `ScriptLine`/`Speech` extractor and local SPS reference inventory; 13 language DATs and 132 local SPS decode checks passed; 771-row draft adapted and packaged for research |
+| Dialogue inventory + audio production specification | Provided; 10 synthetic WAV drafts only; no final Persian dub |
 | Read-only game detection/resource inventory | Implemented |
 | Reversible manifest installer/uninstaller | Implemented; fake-root tests passed |
 | Feasibility, installation, translation, and testing reports | In `docs/` |
@@ -78,6 +78,33 @@ python tools/extract_hpr_speech.py \
 
 This does not unpack BNDLs, modify game files, encode audio, or prove in-game compatibility. The output can contain proprietary game text and IDs; keep it outside Git. To inventory all localized audio IDs and optional local SPS metadata, run `tools/inventory_hpr_assets.py` with that JSON and a local SPS directory. Its JSON/CSV outputs also contain proprietary IDs and must stay outside Git. See `docs/HPR_RESOURCE_RESEARCH.md` for verified counts, limitations, and decode results.
 
+## Recovered dialogue draft — research only
+
+The recovered bare `wording_<id>` mapping can be adapted to the builder's
+catalog schema without changing any Persian text:
+
+```bash
+python tools/import_hpr_dialogue_draft.py \
+  --language-file /path/to/extracted/0001.dat \
+  --draft /path/to/fa_logical.json \
+  --source-output /path/to/en_source.json \
+  --translation-output /path/to/fa_translation.json \
+  --source-resource LANGUAGE/0001.BNDL
+
+python tools/build_text_package.py \
+  --source /path/to/en_source.json \
+  --translation /path/to/fa_translation.json \
+  --output /path/to/dialogue-package
+```
+
+The current local research artifact is `dropbox/hpr-persian-dialogue-draft-validated.zip`.
+It contains 771 validated dialogue rows, text/visual catalogs, the licensed
+font, and ten synthetic WAV drafts. It is **not** a complete HPR game-text
+translation or an installable mod: the 9,303-entry language DAT still has
+8,451 non-empty untranslated entries, and native review, final audio, HPR
+repacking, and in-game testing remain required. Keep extracted source text and
+IDs in the ignored research area; do not copy the package into the game.
+
 ## Build and test
 
 ```bash
@@ -86,7 +113,7 @@ python tools/verify_font.py
 python tools/build_text_package.py --output build/mod-ui-package
 ```
 
-Current offline result: **40 tests passed**, font verification **6/6**, standalone UI catalog **13/13**. The HPR research extractor also matched all 13 supplied language tables (9,303 entries each); all 132 local SPS files passed header/decoder metadata checks.
+Current offline result: **44 tests passed**, font verification **6/6**, standalone UI catalog **13/13**. The HPR research extractor also matched all 13 supplied language tables (9,303 entries each); all 132 local SPS files passed header/decoder metadata checks.
 
 ## Safe file installation
 

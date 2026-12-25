@@ -14,6 +14,26 @@ The schema covers `main_menu`, `settings`, `career`, `race_description`, `loadin
 
 ## Import and validate
 
+For a recovered HPR bare `wording_<id>` mapping, use the structural adapter
+instead of manually renaming JSON keys. It preserves the Persian text and
+rejects missing or empty English source rows:
+
+```bash
+python tools/import_hpr_dialogue_draft.py \
+  --language-file /path/to/extracted/0001.dat \
+  --draft /path/to/fa_logical.json \
+  --source-output /path/to/en_source.json \
+  --translation-output /path/to/fa_translation.json \
+  --source-resource LANGUAGE/0001.BNDL
+```
+
+The adapter output is still research data and must remain in an ignored local
+area. A complete 771-row dialogue draft is not a complete 9,303-entry HPR
+language catalog; check `coverage.json` and the package manifest before any
+further work.
+
+For a verified CSV extraction, use:
+
 ```bash
 python tools/import_text_entries.py --input verified_text.csv --output data/strings/en_source.json
 ```
