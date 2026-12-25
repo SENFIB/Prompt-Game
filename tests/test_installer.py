@@ -69,6 +69,24 @@ class InstallerTests(unittest.TestCase):
         uninstall(self.game)
         self.assertFalse((self.game / "GAMELOGIC" / "new.bin").exists())
 
+    def test_missing_new_file_is_allowed_during_uninstall(self):
+        self.write_manifest(
+            [{"source": "new.bin", "target": "GAMELOGIC/new.bin"}], with_game=True
+        )
+        install(plan_install(self.manifest, self.game))
+        new_target = self.game / "GAMELOGIC" / "new.bin"
+        new_target.unlink()
+        uninstall(self.game)
+        self.assertFalse(new_target.exists())
+
+    def test_missing_original_file_is_refused_during_uninstall(self):
+        install(plan_install(self.manifest, self.game))
+        original_target = self.game / "GAMELOGIC" / "test.bin"
+        original_target.unlink()
+        with self.assertRaises(InstallError):
+            uninstall(self.game)
+        self.assertTrue((self.game / "NFSMods_Persian" / "install_manifest.json").exists())
+
     def test_unverified_game_target_is_refused(self):
         self.write_manifest(
             [{"source": "new.bin", "target": "GAMELOGIC/test.bin"}], with_game=False

@@ -322,14 +322,18 @@ def uninstall(game_root: str | os.PathLike[str]) -> Mapping[str, Any]:
         relative = _relative_path(raw.get("target"), "receipt target")
         target = _safe_resolved_path(installation.root, relative, "receipt target")
         installed_hash = _hash_value(raw.get("installed_sha256"), "receipt installed_sha256")
-        if installed_hash is None:
-            raise InstallError("Receipt entry has no installed hash")
-        if target.exists():
-            if target.is_dir() or sha256_file(target).lower() != installed_hash:
-                raise InstallError(f"Target changed after installation: {relative}")
         originally_existed = raw.get("originally_existed")
         if not isinstance(originally_existed, bool):
             raise InstallError("Receipt entry has invalid originally_existed")
+        if target.exists():
+            if target.is_dir() or installed_hash is None or sha256_file(target).lower() != installed_hash:
+                raise InstallError(f"Target changed after installation: {relative}")
+        elif originally_existed:
+            # A newly-created mod file may legitimately be absent in a mode
+            # which does not use it (or may already have been removed by the
+            # user).  An originally existing game file may never disappear
+            # silently during uninstall preflight.
+            raise InstallError(f"Original target is missing after installation: {relative}")
         backup_value = raw.get("backup")
         backup = None
         original_hash = _hash_value(raw.get("original_sha256"), "receipt original_sha256")

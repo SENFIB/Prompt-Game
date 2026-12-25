@@ -105,7 +105,30 @@ python tools/uninstall.py --game-root "C:\Games\NFS-HPR" --apply
 
 Backups are retained under `NFSMods_Persian/backup`. Uninstall refuses to overwrite a target that changed after installation or a backup whose hash does not match the receipt.
 
-## 6. Game text workflow — required before a real package
+## 6. Four-state game text and dialogue-audio switching
+
+For a package with verified text and dialogue SPS variants, use
+`tools/language_modes.py` instead of manually copying files.  It supports
+`en_en`, `fa_en`, `en_fa_dub`, and `fa_fa_dub`, restores the original axis when
+switching, and keeps music/engine/SFX files out of the managed set unless they
+are explicitly and separately authorized.  See `docs/LANGUAGE_MODES.md`.
+
+```bat
+py -3 tools/language_modes.py --game-root "C:\Games\NFS-HPR" --manifest .\language_modes.json --mode fa_fa_dub
+py -3 tools/language_modes.py --game-root "C:\Games\NFS-HPR" --manifest .\language_modes.json --mode fa_fa_dub --apply
+py -3 tools/uninstall.py --game-root "C:\Games\NFS-HPR" --apply
+```
+
+The default is a dry run.  The mode receipt and original-file backups make
+switching and uninstall reversible; they do not prove HPR compatibility.
+
+A private synthetic test handoff is available at
+`dropbox/hpr-persian-four-mode-synthetic-test.zip`.  Its README contains the
+mode commands and QC warnings.  It is not a final localization or final dub;
+the executable fingerprint and actual HPR runtime must still be verified on
+your Windows installation.
+
+## 7. Game text workflow — required before a real package
 
 1. Run the read-only detection/resource inventory on the exact Windows installation.
 2. Use a verified format-specific extraction method for that build. For the targeted dialogue-reference subset, `tools/extract_hpr_speech.py` reads an already unpacked HPR GAMELOGIC tree; see `docs/HPR_RESOURCE_RESEARCH.md`. Do **not** use Frostbite `Data/Win32/Loc` instructions merely because they work for another NFS title.
@@ -130,7 +153,7 @@ Backups are retained under `NFSMods_Persian/backup`. Uninstall refuses to overwr
 
 The empty templates in the repository are intentional; they are not a completed translation.
 
-## 7. Audio workflow
+## 8. Audio workflow
 
 Read `data/audio/PRODUCTION_SPEC.md`. Populate `data/audio/dialogue_inventory.csv` from verified source metadata and licensed recordings, then validate:
 
@@ -140,7 +163,7 @@ python tools/dialogue_inventory.py --input data/audio/dialogue_inventory.csv
 
 No audio generation or injection is performed by this repository. Original English audio, music, engine sounds, environmental effects, and unrelated SFX must remain independent and unchanged.
 
-## 8. Full game installation
+## 9. Full game installation
 
 A full installer manifest must include the detected executable SHA-256 and only verified target files. The generic transaction can back up and restore those files, but it cannot determine whether a BNDL, audio asset, font, or localization resource is correct. Do not apply a manifest copied from another game or engine.
 

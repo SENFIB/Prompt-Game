@@ -17,7 +17,7 @@ Command:
 PYTHONPATH=src python -m unittest discover -s tests -t . -v
 ```
 
-Current result with the declared development dependencies installed: **40 tests passed, no skips**. The added HPR research tests cover pointer lists, empty/multiple audio lists, language DAT decoding, source-text reporting, ambiguous-schema rejection, SPS header validation, reference/zero-ID inventory, hashes, duplicate local IDs, and unchecked local inputs.
+Current result with the declared development dependencies installed: **52 tests passed, no skips**. The added HPR research tests cover pointer lists, empty/multiple audio lists, language DAT decoding, source-text reporting, ambiguous-schema rejection, SPS header validation, reference/zero-ID inventory, hashes, duplicate local IDs, unchecked local inputs, and missing-file restore safety.
 
 Coverage includes:
 
@@ -52,6 +52,23 @@ Results at the time of this report:
 - Seven referenced SPS examples were decoded and documented. The broader local scan decoded **132/132** numeric SPS files; all header sample rates, channel counts, and frame counts matched their decoded WAVs. The local formats were 97 files at 48 kHz mono and 35 at 44.1 kHz mono, all EALayer3 v1. This verifies local decoding/metadata only, not semantic listening matches, encoding, repacking, or in-game playback.
 - The local asset inventory found **7,383 distinct non-zero audio IDs across seven languages**, with 51 referenced IDs having local files. The remaining referenced IDs are not present in that local subset and remain unverified for existence.
 
+### Synthetic draft validation added later
+
+The recovered target inventory contains 1,067 source SPS files. All 1,067 source
+files decoded successfully; two (`921474` and `921475`) are digital-silence
+placeholders. The synthetic draft contains 1,065 generated dialogue variants.
+Every generated payload decoded successfully and matched its source SPS header
+for codec, channels, sample rate, stream type, loop flag, and sample count. No
+generated file decoded as digital silence, and no clipped samples were found in
+the decoded signal audit. Thirteen lines required more than 2× time compression;
+these remain priority listening-QC items.
+
+The extracted test ZIP passed fake-root installation, all four independent mode
+switches, uninstall, reinstall from retained backups, and a second uninstall.
+Engine and music sentinel files remained unchanged. These checks do not establish
+listening quality, native Persian review, license clearance, or HPR playback
+compatibility.
+
 ## Not tested / not claimed
 
 | Area | Status |
@@ -61,13 +78,13 @@ Results at the time of this report:
 | In-game Persian shaping and RTL rendering | Not tested |
 | Game font atlas replacement or typography | Not tested |
 | Complete menus/career/race/results/comms/subtitles translation | Not produced; local source extraction exists, but category coverage, translation, and review remain |
-| Persian voice recording or audio injection | Not produced; source SPS decode samples verified only |
-| SPS encoding and HPR repacking | Not validated |
+| Persian voice recording or audio injection | Synthetic draft of 1,065 dialogue SPS variants produced; final licensed recording and listening approval not produced |
+| SPS encoding and HPR repacking | Payload decode and source-header checks passed; HPR repacking/playback not validated |
 | Music/engine/SFX preservation in the actual game | Not tested; production requirement documented |
 | Graphical Tkinter window | Not launched in the headless sandbox; controller and persistence tested |
 | Generic installer on a real game root | Not tested; fake-root transaction tests passed |
 | Automatic uninstall on a real game root | Not tested; fake-root restoration tests passed |
-| All four combinations in-game | Not tested; standalone state model tested |
+| All four combinations in-game | Not tested; standalone state model and extracted-ZIP fake-root install/switch/uninstall/reinstall sequence passed |
 
 ## Required Windows test matrix
 

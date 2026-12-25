@@ -14,10 +14,11 @@
 | Vazirmatn font files + SIL OFL 1.1 license | Included; 6/6 font checks passed |
 | Standalone UI Persian catalog | Complete, 13/13 entries |
 | Game-text extraction/translation templates | Empty delivery templates; recovered 771-row dialogue draft validated locally, not a complete game catalog |
-| HPR dialogue/asset research | Read-only `ScriptLine`/`Speech` extractor and local SPS reference inventory; 13 language DATs and 132 local SPS decode checks passed; 771-row draft adapted and packaged for research |
-| Dialogue inventory + audio production specification | Provided; 10 synthetic WAV drafts only; no final Persian dub |
+| HPR dialogue/asset research | Read-only `ScriptLine`/`Speech` extractor and local SPS reference inventory; 13 language DATs, 1,067 source SPS decodes, and 1,065 synthetic SPS payload/header checks passed; 771-row draft adapted |
+| Dialogue inventory + audio production specification | Synthetic draft batch generated for testing; listening, native review, and HPR QC pending |
 | Read-only game detection/resource inventory | Implemented |
 | Reversible manifest installer/uninstaller | Implemented; fake-root tests passed |
+| Four-state text/dialogue-audio mode switcher | Implemented; only explicitly listed dialogue SPS files are managed; fake-root tests passed |
 | Feasibility, installation, translation, and testing reports | In `docs/` |
 
 ## Quick start
@@ -113,7 +114,28 @@ python tools/verify_font.py
 python tools/build_text_package.py --output build/mod-ui-package
 ```
 
-Current offline result: **44 tests passed**, font verification **6/6**, standalone UI catalog **13/13**. The HPR research extractor also matched all 13 supplied language tables (9,303 entries each); all 132 local SPS files passed header/decoder metadata checks.
+Current offline result: **52 tests passed**, font verification **6/6**, standalone UI catalog **13/13**. The HPR research extractor also matched all 13 supplied language tables (9,303 entries each); all 1,067 local source SPS files passed header/decoder checks. The synthetic draft's 1,065 generated SPS files also passed payload decode and source-header comparisons. These are structural checks, not listening or HPR playback approval.
+
+## Four-state text and dialogue-audio switching
+
+`tools/language_modes.py` can switch between English/Persian text and
+English/Persian dialogue audio independently (`en_en`, `fa_en`, `en_fa_dub`,
+and `fa_fa_dub`).  It manages only files explicitly listed in the manifest;
+music, engine sounds, sirens, and other non-dialogue audio are never included
+implicitly.  See `docs/LANGUAGE_MODES.md` for the manifest format and Windows
+commands.  The current recovered text/audio drafts are not a completed final
+dub or an HPR-tested mod.
+
+A private synthetic test handoff is available at
+`dropbox/hpr-persian-four-mode-synthetic-test.zip`. It contains 771 recovered
+Persian dialogue text rows and 1,065 synthetic dialogue SPS variants; two
+referenced source SPS files are digital-silence placeholders and are preserved
+unchanged. The extracted ZIP passed fake-root install/switch/uninstall/
+reinstall checks for all four states, with engine and music sentinels unchanged.
+It is **not** a final dub: listening/native review and actual Windows HPR
+playback remain pending, and 8,451 non-empty language-catalog entries are still
+untranslated. Thirteen lines required more than 2× time compression and are
+priority QC items.
 
 ## Safe file installation
 
@@ -137,6 +159,7 @@ A real game manifest requires a matching executable fingerprint and verified tar
 - `docs/FEASIBILITY_REPORT.md` — research, engine correction, architecture, blockers, and deliverable status.
 - `docs/HPR_RESOURCE_RESEARCH.md` — verified local HPR language/dialogue references and SPS decode samples.
 - `docs/INSTALL.md` — setup, configuration, detection, packaging, install/uninstall instructions.
+- `docs/LANGUAGE_MODES.md` — four-state text/dialogue-audio switching and preservation rules.
 - `docs/TRANSLATION.md` — verified extraction and catalog workflow.
 - `docs/COMPATIBILITY_TESTING.md` — actual test results and the required Windows test matrix.
 - `data/audio/PRODUCTION_SPEC.md` — licensed voice, timing, QC, and audio-preservation requirements.
