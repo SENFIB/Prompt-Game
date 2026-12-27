@@ -6,7 +6,7 @@
  "errors": [
   {
    "stage": "crash",
-   "traceback_tail": "Traceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 414, in main\n    main_inner()\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 277, in main_inner\n    pipe, save_audio = load_vevo()\n                       ^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 196, in load_vevo\n    from models.vc.vevo.vevo_utils import VevoInferencePipeline, save_audio\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 23, in <module>\n    from utils.util import load_config\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/utils/util.py\", line 601, in <module>\n    @torch.jit.script\n     ^^^^^^^^^^^^^^^^\nAttributeError: module 'torch.jit' has no attribute 'script'\n"
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 419, in main\n    main_inner()\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 282, in main_inner\n    pipe, save_audio = load_vevo()\n                       ^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 197, in load_vevo\n    from torch.jit import script as _jit_script\nImportError: cannot import name 'script' from 'torch.jit' (/tmp/venv_vevo/lib/python3.11/site-packages/torch/jit/__init__.py)\n"
   }
  ],
  "stage1": {
