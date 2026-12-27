@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-run_evc_stage2.py — مرحله ۲: تبدیل احساس با Seed-VC v2 (Plachtaa/seed-vc).
+run_evc_stage2.py — مرحله ۲ درون‌پروسه‌ای: تبدیل احساس با Seed-VC v2.
 
-برای هر تبدیل: منبع = WAV خنثی Chatterbox (مرحله ۱)؛ رفرنس سبک = رفرنس احساسی
-همان دوبلور؛ --convert-style True؛ هویت گوینده از منبع حفظ می‌شود
-(similarity-cfg-rate) و وضوح گفتار با intelligibility-cfg-rate کنترل می‌شود.
-این اسکریپت با venv جدا (seed-vc) اجرا می‌شود و inference_v2.py را زیرپروセスی صدا می‌زند.
-مانیفست افزایشی: اگر یک تبدیل فروپاشید بقیه ادامه می‌یابند و خطا ثبت می‌شود.
+نسخه قبلی برای هر تبدیل یک زیرپروسس inference_v2.py اجرا می‌کرد (بارگذاری
+مجدد مدل روی CPU = بسیار کند). این نسخه مدل را یک‌بار با API خودِ Seed-VC
+(inference_v2.load_v2_models + convert_voice_with_streaming) بارگذاری می‌کند و
+همه تبدیل‌ها را در همان پروسه انجام می‌دهد؛ dtype روی CPU برابر float32 است
+(نه float16 اجباری اسکریپت اصلی).
+ورودی: WAVهای stage1؛ خروجی: WAVهای تبدیل‌شده (22050Hz) + stage2_manifest.json افزایشی.
 """
 import argparse
 import json
 import os
-import subprocess
 import sys
 import time
 
 CONVERSIONS = [
-    # (منبع، احساس، فایل رفرنس سبک، length_adjust)
     ("male", "anger", "ref_anger_male.wav", 0.92),
     ("male", "extreme_anger", "ref_extreme_anger_male.wav", 0.85),
     ("male", "happiness", "ref_happiness_male.wav", 0.95),
@@ -33,7 +32,7 @@ CONVERSIONS = [
     ("female", "fear", "ref_fear_female.wav", 1.00),
     ("female", "sadness", "ref_sadness_female.wav", 1.15),
 ]
-DIFFUSION_STEPS = 25
+DIFFUSION_STEPS = 20
 INTELL_CFG = 0.7
 SIM_CFG = 0.7
 
@@ -73,6 +72,24 @@ def stats(path):
             "valid": info.frames > 0 and rms > 0.001}
 
 
+def load_wrapper(seedvc_dir):
+    import torch
+    import yaml
+    sys.path.insert(0, seedvc_dir)
+    os.chdir(seedvc_dir)
+    from hydra.utils import instantiate
+    from omegaconf import DictConfig
+    cfg = DictConfig(yaml.safe_load(open("configs/v2/vc_wrapper.yaml", encoding="utf-8")))
+    wrapper = instantiate(cfg)
+    wrapper.load_checkpoints(ar_checkpoint_path=None, cfm_checkpoint_path=None)
+    device = torch.device("cpu")
+    wrapper.to(device)
+    wrapper.eval()
+    wrapper.setup_ar_caches(max_batch_size=1, max_seq_len=4096,
+                            dtype=torch.float32, device=device)
+    return wrapper, device
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seedvc-dir", required=True)
@@ -80,66 +97,81 @@ def main():
     ap.add_argument("--out-dir", required=True)
     args = ap.parse_args()
 
+    import torch
+    import soundfile as sf
+    import numpy as np
+
     os.makedirs(args.out_dir, exist_ok=True)
-    script = os.path.join(args.seedvc_dir, "inference_v2.py")
-    manifest = []
     mpath = os.path.join(args.out_dir, "stage2_manifest.json")
+    manifest = []
 
     def dump():
         json.dump({"conversions": manifest,
-                   "settings": {"model": "Seed-VC v2 (Plachtaa/seed-vc)",
+                   "settings": {"model": "Seed-VC v2 (Plachtaa/seed-vc, in-process API)",
                                 "diffusion_steps": DIFFUSION_STEPS,
                                 "intelligibility_cfg_rate": INTELL_CFG,
-                                "similarity_cfg_rate": SIM_CFG, "convert_style": True}},
+                                "similarity_cfg_rate": SIM_CFG, "convert_style": True,
+                                "dtype": "float32 (CPU)"}},
                   open(mpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    t0 = time.time()
+    try:
+        wrapper, device = load_wrapper(os.path.abspath(args.seedvc_dir))
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        json.dump({"fatal_error": repr(e)}, open(mpath, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
+        print("FATAL wrapper load:", e, flush=True)
+        return 1
+    print(f"Seed-VC wrapper loaded in {round(time.time()-t0,1)}s sr={wrapper.sr}", flush=True)
 
     for gender, emotion, ref_fn, ladj in CONVERSIONS:
         src = os.path.abspath(os.path.join(args.stage1_dir, f"source_neutral_{gender}.wav"))
         ref = os.path.abspath(os.path.join(args.stage1_dir, ref_fn))
-        if not os.path.exists(ref):
-            alt = ref[:-4] + "_t10.wav"
-            if os.path.exists(alt):
-                ref = alt
+        if not os.path.exists(ref) and os.path.exists(ref[:-4] + "_t10.wav"):
+            ref = ref[:-4] + "_t10.wav"
         out_name = f"{gender}_{emotion}.wav"
         out_wav = os.path.join(args.out_dir, out_name)
-        tmp_out = os.path.abspath(os.path.join(args.out_dir, f"_tmp_{gender}_{emotion}"))
-        os.makedirs(tmp_out, exist_ok=True)
-        cmd = [sys.executable, script,
-               "--source", src, "--target", ref, "--output", tmp_out,
-               "--diffusion-steps", str(DIFFUSION_STEPS),
-               "--length-adjust", f"{ladj:.2f}",
-               "--intelligibility-cfg-rate", str(INTELL_CFG),
-               "--similarity-cfg-rate", str(SIM_CFG),
-               "--convert-style", "True"]
-        t1 = time.time()
         entry = {"file": out_name, "gender": gender, "emotion": emotion,
-                 "source_file": os.path.basename(src), "style_ref_file": ref_fn,
+                 "source_file": os.path.basename(src), "style_ref_file": os.path.basename(ref),
                  "length_adjust": ladj}
+        t1 = time.time()
         try:
-            r = subprocess.run(cmd, cwd=args.seedvc_dir, capture_output=True,
-                               text=True, timeout=2700)
+            gen = wrapper.convert_voice_with_streaming(
+                source_audio_path=src,
+                target_audio_path=ref,
+                diffusion_steps=DIFFUSION_STEPS,
+                length_adjust=ladj,
+                intelligebility_cfg_rate=INTELL_CFG,
+                similarity_cfg_rate=SIM_CFG,
+                top_p=0.9, temperature=1.0, repetition_penalty=1.0,
+                convert_style=True, anonymization_only=False,
+                device=device, dtype=torch.float32, stream_output=True)
+            full = None
+            for _mp3, full_audio in gen:
+                full = full_audio
             entry["gen_seconds"] = round(time.time() - t1, 1)
-            entry["returncode"] = r.returncode
-            if r.returncode != 0:
-                entry["error"] = (r.stderr or r.stdout)[-1500:]
+            if full is None:
+                entry["error"] = "no audio yielded by wrapper"
                 entry["valid"] = False
             else:
-                wavs = sorted(f for f in os.listdir(tmp_out) if f.endswith(".wav"))
-                if not wavs:
-                    entry["error"] = "Seed-VC produced no wav"
-                    entry["valid"] = False
-                else:
-                    import shutil
-                    shutil.copy(os.path.join(tmp_out, wavs[0]), out_wav)
-                    entry.update(stats(out_wav))
+                sr, arr = full
+                x = np.asarray(arr, dtype="float32").squeeze()
+                peak = float(np.max(np.abs(x))) if len(x) else 0.0
+                if peak > 0.89:
+                    x = x * (0.89 / peak)
+                sf.write(out_wav, x, int(sr), subtype="PCM_16")
+                entry.update(stats(out_wav))
         except Exception as e:
+            import traceback
+            traceback.print_exc()
             entry["error"] = repr(e)
             entry["valid"] = False
             entry["gen_seconds"] = round(time.time() - t1, 1)
         manifest.append(entry)
-        print(f"{gender}/{emotion}: valid={entry.get('valid')} "
-              f"dur={entry.get('duration_s')} gen={entry.get('gen_seconds')}s "
-              f"{str(entry.get('error',''))[:120]}", flush=True)
+        print(f"{gender}/{emotion}: valid={entry.get('valid')} dur={entry.get('duration_s')} "
+              f"gen={entry.get('gen_seconds')}s {str(entry.get('error',''))[:150]}", flush=True)
         dump()
 
     ok = sum(1 for e in manifest if e.get("valid"))
