@@ -37,7 +37,13 @@ jobs:
         env:
           HF_HUB_DOWNLOAD_TIMEOUT: "300"
           TOKENIZERS_PARALLELISM: "false"
-        run: python scripts/new_model_test.py
+        run: |
+          mkdir -p modeltest_results
+          python -m py_compile scripts/new_model_test.py > modeltest_results/run_stdout.txt 2>&1
+          echo "py_compile exit=$?" >> modeltest_results/run_stdout.txt
+          python scripts/new_model_test.py >> modeltest_results/run_stdout.txt 2>&1
+          echo "SCRIPT_EXIT=$?" >> modeltest_results/run_stdout.txt
+          tail -80 modeltest_results/run_stdout.txt
 
       - name: Commit results back to branch
         if: always()

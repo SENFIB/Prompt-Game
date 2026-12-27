@@ -22,7 +22,7 @@ import json, math, os, re, subprocess, sys, time
 from pathlib import Path
 
 SR = 24000
-WORK = Path("modeltest_work"); OUT = Path("modeltest_results")
+WORK = Path("modeltest_work").resolve(); OUT = Path("modeltest_results").resolve()
 WORK.mkdir(exist_ok=True); OUT.mkdir(exist_ok=True)
 
 # character -> (line tag, emotion, text)
