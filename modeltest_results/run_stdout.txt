@@ -1,29 +1,45 @@
 py_compile exit=0
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [modeltest] whisper failed for MAIN ModuleNotFoundError No module named 'faster_whisper'
 [modeltest] REF MAIN samples/02_tahami_long_ezafe.wav transcript: 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [modeltest] whisper failed for CO ModuleNotFoundError No module named 'faster_whisper'
 [modeltest] REF CO samples/04_yakideh_drama.wav transcript: 
 [modeltest] whisper failed for FEM ModuleNotFoundError No module named 'faster_whisper'
 [modeltest] REF FEM samples/01_mana_cinema.wav transcript: 
 [modeltest] Sokhan-goo engine FAILED: ModuleNotFoundError No module named 'torch'
-Fetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]Fetching 17 files:   6%|▌         | 1/17 [00:00<00:02,  5.83it/s]Fetching 17 files:  29%|██▉       | 5/17 [00:00<00:01,  7.96it/s]Fetching 17 files:  47%|████▋     | 8/17 [00:00<00:00, 11.88it/s]Fetching 17 files:  59%|█████▉    | 10/17 [00:01<00:00,  8.35it/s]Fetching 17 files:  71%|███████   | 12/17 [00:02<00:01,  4.24it/s]Fetching 17 files:  76%|███████▋  | 13/17 [00:02<00:00,  4.65it/s]Fetching 17 files:  82%|████████▏ | 14/17 [00:02<00:00,  3.72it/s]Fetching 17 files:  88%|████████▊ | 15/17 [00:02<00:00,  4.28it/s]Fetching 17 files:  94%|█████████▍| 16/17 [00:03<00:00,  3.80it/s]Fetching 17 files: 100%|██████████| 17/17 [00:03<00:00,  2.59it/s]Fetching 17 files: 100%|██████████| 17/17 [00:03<00:00,  4.30it/s]
+Fetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]Fetching 17 files:   6%|▌         | 1/17 [00:00<00:01,  8.66it/s]Fetching 17 files:  18%|█▊        | 3/17 [00:00<00:00, 14.07it/s]Fetching 17 files:  29%|██▉       | 5/17 [00:00<00:01,  6.33it/s]Fetching 17 files:  41%|████      | 7/17 [00:00<00:01,  8.66it/s]Fetching 17 files:  53%|█████▎    | 9/17 [00:00<00:00, 10.63it/s]Fetching 17 files:  71%|███████   | 12/17 [00:01<00:00, 10.77it/s]Fetching 17 files:  82%|████████▏ | 14/17 [00:01<00:00,  6.61it/s]Fetching 17 files:  88%|████████▊ | 15/17 [00:02<00:00,  6.00it/s]Fetching 17 files:  94%|█████████▍| 16/17 [00:02<00:00,  6.34it/s]Fetching 17 files: 100%|██████████| 17/17 [00:03<00:00,  2.25it/s]Fetching 17 files: 100%|██████████| 17/17 [00:03<00:00,  4.73it/s]
 [modeltest] pocket onnx pkg ready
-[0;93m2026-12-27 12:56:52.526405861 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-27 12:58:17.449272504 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [modeltest] pocket engine loaded via python API
-[modeltest] PKB_MAIN_goal.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKB_MAIN_anger.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKB_MAIN_kickoff.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKB_CO_surprise.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKB_CO_fear.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKB_FEM_sad.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKB_FEM_analysis.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_MAIN_goal.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_MAIN_anger.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_MAIN_kickoff.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_CO_surprise.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_CO_fear.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_FEM_sad.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] PKC_FEM_analysis.wav FAILED ModuleNotFoundError No module named 'typer'
-[modeltest] done. ok: 0 / 14 seconds: 8.2
+phonemes: gol gol Ce Suti zad ?estAdiyom monfajer Sod
+voice prompt male_news.wav: dropped the first 1620 ms — a hot opening syllable gets replayed as a burst over the first word of every chunk
+[modeltest] PKB_MAIN_goal.wav {'duration_s': 4.576, 'sample_rate': 24000, 'rms': 0.15559, 'rms_db': -16.2, 'peak': 0.95, 'logrms_std': 5.2144, 'f0_median_hz': 104.6, 'f0_iqr_pct': 16.9}
+phonemes: ?in xatA Ciye ?Axe dAvar bAyad kArte1 qermez neSun midAd
+[modeltest] PKB_MAIN_anger.wav {'duration_s': 3.639, 'sample_rate': 24000, 'rms': 0.14384, 'rms_db': -16.8, 'peak': 0.95, 'logrms_std': 3.7685, 'f0_median_hz': 112.8, 'f0_iqr_pct': 33.2}
+phonemes: bAzi bA sute1 dAvar ?AqAz Sod har do time1 hojumi bAzi mikonand
+[modeltest] PKB_MAIN_kickoff.wav {'duration_s': 4.719, 'sample_rate': 24000, 'rms': 0.15941, 'rms_db': -15.9, 'peak': 0.95, 'logrms_std': 3.4551, 'f0_median_hz': 123.0, 'f0_iqr_pct': 50.9}
+phonemes: Ci ?in tup Cetor mostaqim raft tuye darvAze
+[modeltest] PKB_CO_surprise.wav {'duration_s': 3.625, 'sample_rate': 24000, 'rms': 0.16926, 'rms_db': -15.4, 'peak': 0.95, 'logrms_std': 3.8715, 'f0_median_hz': 110.8, 'f0_iqr_pct': 59.8}
+phonemes: na na na na na na na na na na na na na na na na na na na na na na na na na na tup dAre mire samte1 darvAze xodAyA komak kon
+[modeltest] PKB_CO_fear.wav {'duration_s': 7.342, 'sample_rate': 24000, 'rms': 0.11732, 'rms_db': -18.6, 'peak': 0.95, 'logrms_std': 3.9412, 'f0_median_hz': 85.5, 'f0_iqr_pct': 20.4}
+phonemes: heyf ?in forsate1 talAyi ?az dast raft
+[modeltest] PKB_FEM_sad.wav {'duration_s': 3.373, 'sample_rate': 24000, 'rms': 0.14999, 'rms_db': -16.5, 'peak': 0.95, 'logrms_std': 3.9043, 'f0_median_hz': 244.7, 'f0_iqr_pct': 29.1}
+phonemes: tim mizbAne1 mAlikiyat tup rA dar dast dArad ?ama hanuz gol nazade
+[modeltest] PKB_FEM_analysis.wav {'duration_s': 4.147, 'sample_rate': 24000, 'rms': 0.18226, 'rms_db': -14.8, 'peak': 0.95, 'logrms_std': 1.6783, 'f0_median_hz': 270.4, 'f0_iqr_pct': 25.7}
+phonemes: gol gol Ce Suti zad ?estAdiyom monfajer Sod
+[modeltest] PKC_MAIN_goal.wav {'duration_s': 4.593, 'sample_rate': 24000, 'rms': 0.20626, 'rms_db': -13.7, 'peak': 0.95, 'logrms_std': 5.3923, 'f0_median_hz': 104.7, 'f0_iqr_pct': 49.8}
+phonemes: ?in xatA Ciye ?Axe dAvar bAyad kArte1 qermez neSun midAd
+[modeltest] PKC_MAIN_anger.wav {'duration_s': 4.385, 'sample_rate': 24000, 'rms': 0.19868, 'rms_db': -14.0, 'peak': 0.95, 'logrms_std': 3.6837, 'f0_median_hz': 114.5, 'f0_iqr_pct': 37.3}
+phonemes: bAzi bA sute1 dAvar ?AqAz Sod har do time1 hojumi bAzi mikonand
+[modeltest] PKC_MAIN_kickoff.wav {'duration_s': 4.84, 'sample_rate': 24000, 'rms': 0.22814, 'rms_db': -12.8, 'peak': 0.95, 'logrms_std': 3.6232, 'f0_median_hz': 106.8, 'f0_iqr_pct': 34.0}
+phonemes: Ci ?in tup Cetor mostaqim raft tuye darvAze
+[modeltest] PKC_CO_surprise.wav {'duration_s': 3.156, 'sample_rate': 24000, 'rms': 0.12356, 'rms_db': -18.2, 'peak': 0.95, 'logrms_std': 3.9623, 'f0_median_hz': 70.2, 'f0_iqr_pct': 15.8}
+phonemes: na na na na na na na na na na na na na na na na na na na na na na na na na na tup dAre mire samte1 darvAze xodAyA komak kon
+[modeltest] PKC_CO_fear.wav {'duration_s': 6.265, 'sample_rate': 24000, 'rms': 0.09971, 'rms_db': -20.0, 'peak': 0.95, 'logrms_std': 4.1229, 'f0_median_hz': 76.6, 'f0_iqr_pct': 20.7}
+phonemes: heyf ?in forsate1 talAyi ?az dast raft
+voice prompt ref_FEM_5s.wav: dropped the first 300 ms — a hot opening syllable gets replayed as a burst over the first word of every chunk
+[modeltest] PKC_FEM_sad.wav {'duration_s': 3.397, 'sample_rate': 24000, 'rms': 0.15948, 'rms_db': -15.9, 'peak': 0.95, 'logrms_std': 3.9276, 'f0_median_hz': 215.2, 'f0_iqr_pct': 63.4}
+phonemes: tim mizbAne1 mAlikiyat tup rA dar dast dArad ?ama hanuz gol nazade
+[modeltest] PKC_FEM_analysis.wav {'duration_s': 4.507, 'sample_rate': 24000, 'rms': 0.12942, 'rms_db': -17.8, 'peak': 0.95, 'logrms_std': 1.5132, 'f0_median_hz': 236.2, 'f0_iqr_pct': 48.5}
+[modeltest] done. ok: 14 / 14 seconds: 82.0
 SCRIPT_EXIT=0
