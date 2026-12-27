@@ -1,0 +1,67 @@
+== HEAD URL1 ==
+HTTP/2 302 
+content-type: text/html; charset=utf-8
+location: https://uc7d7be9f64fdd465af559b19be6.dl.dropboxusercontent.com/cd/0/get/DOlSvz0Y-8VK_zI6C6ca_e5Hom8Hvdn9KK9asJJJS8ZD_bJRAooc4ptNozarMtdGSxzIGYHFov_rlOZePnQuHYPJjw4P5r9debemDwm1ZHD1EZbBv-mGaJ_FJLF5s_RSeGwBkCadzJNbYBut3fhxfLPp/file?dl=1#
+pragma: no-cache
+referrer-policy: strict-origin-when-cross-origin
+set-cookie: gvc=MjQ4MzUwNDU0MjMwODMxOTkzMDY2Nzg4NjI2MTI3NTU0MTA0NTAy; Path=/; Expires=Fri, 26 Dec 2031 19:20:12 GMT; HttpOnly; Secure; SameSite=None
+set-cookie: t=zSwbHvDUVLLhh5E-0p93B9vp; Path=/; Domain=dropbox.com; Expires=Mon, 27 Dec 2027 19:20:12 GMT; HttpOnly; Secure; SameSite=None
+set-cookie: __Host-js_csrf=zSwbHvDUVLLhh5E-0p93B9vp; Path=/; Expires=Mon, 27 Dec 2027 19:20:12 GMT; Secure; SameSite=None
+set-cookie: __Host-ss=yVFcplCB6w; Path=/; Expires=Mon, 27 Dec 2027 19:20:12 GMT; HttpOnly; Secure; SameSite=Strict
+set-cookie: locale=en; Path=/; Domain=dropbox.com; Expires=Fri, 26 Dec 2031 19:20:12 GMT
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex, nofollow, noimageindex
+x-xss-protection: 1; mode=block
+date: Sun, 27 Dec 2026 19:20:12 GMT
+strict-transport-security: max-age=31536000; includeSubDomains
+server: envoy
+cache-control: no-cache, no-store
+alt-svc: h3=":443"; ma=86400, h3-29=":443"; ma=86400
+vary: Accept-Encoding
+x-dropbox-response-origin: far_remote
+x-dropbox-request-id: ef5665f2746f4aaeba2298d16b3164ec
+
+HTTP/2 200 
+content-type: application/json
+accept-ranges: bytes
+cache-control: max-age=60
+content-disposition: attachment; filename="like_first_voice_comparison.wav"; filename*=UTF-8''like_first_voice_comparison.wav
+content-security-policy: sandbox
+etag: 1798398057265732d
+== HEAD URL2 ==
+HTTP/2 200 
+content-type: application/json
+accept-ranges: bytes
+cache-control: max-age=60
+content-disposition: inline; filename="like_first_voice_comparison.wav"; filename*=UTF-8''like_first_voice_comparison.wav
+content-security-policy: report-uri https://www.dropbox.com/csp_log?policy_name=blockserver-usercontent ; sandbox allow-forms allow-scripts allow-top-navigation allow-popups
+content-security-policy: form-action 'none' ; report-uri https://www.dropbox.com/csp_log?policy_name=blockserver-noscript ; script-src 'none'
+etag: 1798398057265732n
+pragma: public
+set-cookie: uc_session=QfnZXGhYHPXDZVaLEeB3meASXlMLGUBRWUD5w7dbqZiK2Uhguru5asgDyMBLQfKo; Domain=dropboxusercontent.com; HttpOnly; Path=/; SameSite=None; Secure
+x-content-type-options: nosniff
+x-server-response-time: 389
+date: Sun, 27 Dec 2026 19:20:13 GMT
+server: envoy
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-robots-tag: noindex, nofollow, noimageindex
+content-length: 1973536
+vary: Accept-Encoding
+x-dropbox-response-origin: far_remote
+x-dropbox-request-id: 57effefd62dd4c16a880f2fd6b3164ed
+
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  1.88M 100  1.88M   0      0  2.71M      0                              0100  1.88M 100  1.88M   0      0  2.71M      0                              0100  1.88M 100  1.88M   0      0  2.71M      0                              0
+HTTP:200 SIZE:1973536
+== file ==
+refs/like_first_voice_comparison.wav: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
+total 1948
+drwxr-xr-x  2 runner runner    4096 Dec 27 19:20 .
+drwxr-xr-x 16 runner runner    4096 Dec 27 19:20 ..
+-rw-r--r--  1 runner runner    3525 Dec 27 19:20 download_log.txt
+-rw-r--r--  1 runner runner 1973536 Dec 27 19:20 like_first_voice_comparison.wav
+-rw-r--r--  1 runner runner    2847 Dec 27 19:20 reference_stats.json
+-rw-r--r--  1 runner runner    3025 Dec 27 19:20 run_stdout.txt
