@@ -1,0 +1,57 @@
+name: Sokhan-goo Voice-A clone test
+
+on:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/sokhan-test.yml'
+      - 'scripts/sokhan_clone.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  HF_HUB_DOWNLOAD_TIMEOUT: "600"
+
+jobs:
+  sokhan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: System deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libsndfile1
+
+      - name: Clone Voice A with Sokhan-goo (+ ASR check)
+        shell: bash
+        run: |
+          set +e
+          mkdir -p sokhan_results
+          python3 -m venv /tmp/venv_sok
+          /tmp/venv_sok/bin/pip install --quiet --upgrade pip
+          /tmp/venv_sok/bin/pip install --quiet torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/venv_sok/bin/pip install --quiet f5-tts soundfile numpy scipy transformers huggingface_hub faster-whisper
+          /tmp/venv_sok/bin/python scripts/sokhan_clone.py > sokhan_results/stdout.txt 2>&1
+          echo "exit=$?"
+          tail -30 sokhan_results/stdout.txt
+          exit 0
+
+      - name: Commit Sokhan results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sokhan_results/
+          if git diff --cached --quiet; then echo "no new files"; exit 0; fi
+          git commit -m "Sokhan-goo Voice-A clone outputs (auto) [skip ci]"
+          git pull --rebase origin arena/14d0f047-game-mod
+          git push origin HEAD:arena/14d0f047-game-mod
