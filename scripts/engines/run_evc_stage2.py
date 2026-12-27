@@ -96,6 +96,10 @@ def main():
     for gender, emotion, ref_fn, ladj in CONVERSIONS:
         src = os.path.join(args.stage1_dir, f"source_neutral_{gender}.wav")
         ref = os.path.join(args.stage1_dir, ref_fn)
+        if not os.path.exists(ref):
+            alt = ref[:-4] + "_t10.wav"
+            if os.path.exists(alt):
+                ref = alt
         out_name = f"{gender}_{emotion}.wav"
         out_wav = os.path.join(args.out_dir, out_name)
         tmp_out = os.path.join(args.out_dir, f"_tmp_{gender}_{emotion}")
@@ -106,7 +110,7 @@ def main():
                "--length-adjust", f"{ladj:.2f}",
                "--intelligibility-cfg-rate", str(INTELL_CFG),
                "--similarity-cfg-rate", str(SIM_CFG),
-               "--fp16", "False", "--convert-style", "True"]
+               "--convert-style", "True"]
         t1 = time.time()
         entry = {"file": out_name, "gender": gender, "emotion": emotion,
                  "source_file": os.path.basename(src), "style_ref_file": ref_fn,

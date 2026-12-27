@@ -112,6 +112,19 @@ def main():
 
     for gender, text, rf in SOURCES:
         out = os.path.join(out_dir, f"source_neutral_{gender}.wav")
+        if os.path.exists(out):
+            try:
+                st = stats(out)
+                if st["valid"]:
+                    e = {"file": os.path.basename(out), "gender": gender, "text": text,
+                         "reference_file": rf, "settings": {"exaggeration": 0.45, "cfg_weight": 0.50, "temperature": 0.55},
+                         "gen_seconds": 0, "note": "restored from previous run", **st}
+                    manifest["sources"].append(e)
+                    print("SKIP existing source", gender, flush=True)
+                    dump()
+                    continue
+            except Exception:
+                pass
         t1 = time.time()
         eng.synthesize(text, out, reference_wav=refs_dl[rf], exaggeration=0.45,
                        cfg_weight=0.50, temperature=0.55)
@@ -125,6 +138,23 @@ def main():
     for gender, reflist, rf in (("male", MALE_REFS, MED), ("female", FEMALE_REFS, SHO)):
         for key, text, exag, temp, cfg, ladj in reflist:
             out = os.path.join(out_dir, f"ref_{key}_{gender}.wav")
+            _trimmed = out[:-4] + "_t10.wav"
+            _existing = _trimmed if os.path.exists(_trimmed) else (out if os.path.exists(out) else None)
+            if _existing:
+                try:
+                    st = stats(_existing)
+                    if st["valid"]:
+                        e = {"file": os.path.basename(_existing), "gender": gender, "emotion": key,
+                             "text": text, "reference_file": rf,
+                             "settings": {"exaggeration": exag, "cfg_weight": cfg, "temperature": temp},
+                             "length_adjust_stage2": ladj, "gen_seconds": 0,
+                             "note": "restored from previous run", **st}
+                        manifest["refs"].append(e)
+                        print(f"SKIP existing ref {key}/{gender}", flush=True)
+                        dump()
+                        continue
+                except Exception:
+                    pass
             t1 = time.time()
             eng.synthesize(text, out, reference_wav=refs_dl[rf], exaggeration=exag,
                            cfg_weight=cfg, temperature=temp)
