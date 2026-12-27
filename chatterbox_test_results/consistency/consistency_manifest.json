@@ -1,0 +1,50 @@
+[
+ {
+  "file": "consistency/male_line1_radio.wav",
+  "ref_gender": "male",
+  "ref_file": "samples/03_medghalchi_epic.wav",
+  "text": "مرکز، درخواست نیروی کمکی فوری دارم!",
+  "gen_seconds": 63.8,
+  "duration_s": 3.58,
+  "sample_rate": 24000,
+  "f0_median": 88.6,
+  "rms": 0.1511,
+  "valid": true
+ },
+ {
+  "file": "consistency/male_line2_calm.wav",
+  "ref_gender": "male",
+  "ref_file": "samples/03_medghalchi_epic.wav",
+  "text": "سلام، امروز هوا خیلی خوبه. یه قهوه می‌خوری؟",
+  "gen_seconds": 55.2,
+  "duration_s": 3.18,
+  "sample_rate": 24000,
+  "f0_median": 86.6,
+  "rms": 0.1505,
+  "valid": true
+ },
+ {
+  "file": "consistency/female_line1_radio.wav",
+  "ref_gender": "female",
+  "ref_file": "samples/05_shokoofandeh_expressive.wav",
+  "text": "مرکز، درخواست نیروی کمکی فوری دارم!",
+  "gen_seconds": 54.6,
+  "duration_s": 3.5,
+  "sample_rate": 24000,
+  "f0_median": 143.7,
+  "rms": 0.1855,
+  "valid": true
+ },
+ {
+  "file": "consistency/female_line2_calm.wav",
+  "ref_gender": "female",
+  "ref_file": "samples/05_shokoofandeh_expressive.wav",
+  "text": "سلام، امروز هوا خیلی خوبه. یه قهوه می‌خوری؟",
+  "gen_seconds": 61.0,
+  "duration_s": 4.06,
+  "sample_rate": 24000,
+  "f0_median": 142.0,
+  "rms": 0.1762,
+  "valid": true
+ }
+]

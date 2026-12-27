@@ -1,0 +1,95 @@
+{
+ "audit": {
+  "python": "3.11.18",
+  "torch": "2.6.0+cpu",
+  "cuda_available": false,
+  "cuda_device": null,
+  "chatterbox": "installed",
+  "ram_gb": 8.3,
+  "disk_free_gb": 11.7,
+  "hf_token_env_set": false,
+  "hf_home": "~/.cache/huggingface",
+  "hf_network": "reachable"
+ },
+ "load_seconds": 64.6,
+ "lines": [
+  {
+   "file": "neutral_radio.wav",
+   "desc": "بی‌سیم خنثی/رسمی",
+   "text": "مرکز، درخواست نیروی کمکی فوری دارم!",
+   "exaggeration": 0.45,
+   "reference": null,
+   "duration_s": 2.56,
+   "sample_rate": 24000,
+   "channels": 1,
+   "rms": 0.1327,
+   "gen_seconds": 50.7,
+   "valid": true
+  },
+  {
+   "file": "urgent_radio.wav",
+   "desc": "بی‌سیم فوری/هیجانی",
+   "text": "مرکز! مظنون از جاده منحرف شده و داره بدون کنترل رانندگی می‌کنه. درخواست نیروی کمکی برای تعقیب دارم!",
+   "exaggeration": 0.68,
+   "reference": null,
+   "duration_s": 6.08,
+   "sample_rate": 24000,
+   "channels": 1,
+   "rms": 0.1394,
+   "gen_seconds": 74.2,
+   "valid": true
+  },
+  {
+   "file": "calm_conversation.wav",
+   "desc": "مکالمه آرام روزمره",
+   "text": "سلام، امروز هوا خیلی خوبه. یه قهوه می‌خوری؟",
+   "exaggeration": 0.4,
+   "reference": null,
+   "duration_s": 2.52,
+   "sample_rate": 24000,
+   "channels": 1,
+   "rms": 0.1424,
+   "gen_seconds": 38.5,
+   "valid": true
+  },
+  {
+   "file": "angry_shout.wav",
+   "desc": "فریاد/خشم",
+   "text": "راننده، بزن کنار! همین الان ماشین رو متوقف کن، وگرنه شلیک می‌کنم!",
+   "exaggeration": 0.7,
+   "reference": null,
+   "duration_s": 3.52,
+   "sample_rate": 24000,
+   "channels": 1,
+   "rms": 0.1521,
+   "gen_seconds": 48.7,
+   "valid": true
+  },
+  {
+   "file": "happy_commentary.wav",
+   "desc": "هیجان گزارش ورزشی",
+   "text": "گل! چه شوتی زد! استادیوم منفجر شد!",
+   "exaggeration": 0.65,
+   "reference": null,
+   "duration_s": 2.56,
+   "sample_rate": 24000,
+   "channels": 1,
+   "rms": 0.1433,
+   "gen_seconds": 38.8,
+   "valid": true
+  },
+  {
+   "file": "sad_cinematic.wav",
+   "desc": "غم سینمایی",
+   "text": "همه‌چیز تموم شد... دیگه هیچ‌وقت به خونه برنمی‌گردیم.",
+   "exaggeration": 0.45,
+   "reference": null,
+   "duration_s": 2.32,
+   "sample_rate": 24000,
+   "channels": 1,
+   "rms": 0.1397,
+   "gen_seconds": 37.7,
+   "valid": true
+  }
+ ]
+}
