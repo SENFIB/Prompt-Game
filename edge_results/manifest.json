@@ -13,88 +13,297 @@
    "character": "MAIN",
    "emotion": "neutral",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "neutral",
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "volume": "+0%",
+    "display_text": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.",
+    "tts_text": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.",
+    "gen_seconds": 0.93,
+    "orig_s": 4.728,
+    "trimmed_start_s": 0.16,
+    "pauses_capped": 0,
+    "proc_s": 3.74
+   },
+   "metrics": {
+    "duration_s": 3.74,
+    "rms_db": -18.4,
+    "logrms_std": 1.0769,
+    "f0_median_hz": 96.5
+   }
   },
   {
    "file": "MAIN_goal.wav",
    "character": "MAIN",
    "emotion": "goal_excitement",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "goal_excitement",
+    "rate": "+15%",
+    "pitch": "+4Hz",
+    "volume": "+30%",
+    "display_text": "گل! گلللل! توپ رفت توی دروازه!",
+    "tts_text": "گل! گلللل! توپ رفت توی دروازه!",
+    "gen_seconds": 0.46,
+    "orig_s": 4.32,
+    "trimmed_start_s": 0.15,
+    "pauses_capped": 2,
+    "proc_s": 2.22
+   },
+   "metrics": {
+    "duration_s": 2.22,
+    "rms_db": -16.0,
+    "logrms_std": 3.0639,
+    "f0_median_hz": 83.3
+   }
   },
   {
    "file": "MAIN_anger.wav",
    "character": "MAIN",
    "emotion": "anger",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "anger",
+    "rate": "+10%",
+    "pitch": "+2Hz",
+    "volume": "+30%",
+    "display_text": "این چه دفاعی است؟ چرا توپ را لو می‌دهی؟!",
+    "tts_text": "این چه دفاعی است؟ چرا توپ را لو می‌دهی؟!",
+    "gen_seconds": 0.33,
+    "orig_s": 3.672,
+    "trimmed_start_s": 0.14,
+    "pauses_capped": 1,
+    "proc_s": 2.11
+   },
+   "metrics": {
+    "duration_s": 2.11,
+    "rms_db": -16.0,
+    "logrms_std": 2.0586,
+    "f0_median_hz": 132.6
+   }
   },
   {
    "file": "MAIN_fear.wav",
    "character": "MAIN",
    "emotion": "fear",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "fear",
+    "rate": "+20%",
+    "pitch": "+6Hz",
+    "volume": "+10%",
+    "display_text": "اوووه... نزدیک بود! توپ به تیر دروازه خورد!",
+    "tts_text": "اوووه... نزدیک بود! توپ به تیر دروازه خورد!",
+    "gen_seconds": 0.5,
+    "orig_s": 4.608,
+    "trimmed_start_s": 0.12,
+    "pauses_capped": 2,
+    "proc_s": 2.62
+   },
+   "metrics": {
+    "duration_s": 2.62,
+    "rms_db": -18.3,
+    "logrms_std": 2.9148,
+    "f0_median_hz": 98.3
+   }
   },
   {
    "file": "MAIN_sadness.wav",
    "character": "MAIN",
    "emotion": "sadness",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "sadness",
+    "rate": "-15%",
+    "pitch": "-3Hz",
+    "volume": "-15%",
+    "display_text": "گل خوردیم... حیف شد.",
+    "tts_text": "گل خوردیم... حیف شد.",
+    "gen_seconds": 0.37,
+    "orig_s": 3.864,
+    "trimmed_start_s": 0.2,
+    "pauses_capped": 1,
+    "proc_s": 1.79
+   },
+   "metrics": {
+    "duration_s": 1.79,
+    "rms_db": -17.1,
+    "logrms_std": 1.8769,
+    "f0_median_hz": 72.4
+   }
   },
   {
    "file": "CO_neutral.wav",
    "character": "CO",
    "emotion": "neutral",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "neutral",
+    "rate": "-5%",
+    "pitch": "-6Hz",
+    "volume": "+0%",
+    "display_text": "تیم میزبان نیمهٔ دوم را خیلی بهتر شروع کرده است.",
+    "tts_text": "تیم میزبان نیمهٔ دوم را خیلی بهتر شروع کرده است.",
+    "gen_seconds": 0.49,
+    "orig_s": 4.392,
+    "trimmed_start_s": 0.16,
+    "pauses_capped": 0,
+    "proc_s": 3.35
+   },
+   "metrics": {
+    "duration_s": 3.35,
+    "rms_db": -15.1,
+    "logrms_std": 1.1433,
+    "f0_median_hz": 120.9
+   }
   },
   {
    "file": "CO_surprise.wav",
    "character": "CO",
    "emotion": "surprise",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "surprise",
+    "rate": "-5%",
+    "pitch": "-6Hz",
+    "volume": "+10%",
+    "display_text": "وای! این ضربه را باور نمی‌کنم!",
+    "tts_text": "وای! این ضربه را باور نمی‌کنم!",
+    "gen_seconds": 0.5,
+    "orig_s": 4.104,
+    "trimmed_start_s": 0.17,
+    "pauses_capped": 1,
+    "proc_s": 2.27
+   },
+   "metrics": {
+    "duration_s": 2.27,
+    "rms_db": -14.4,
+    "logrms_std": 1.9499,
+    "f0_median_hz": 115.4
+   }
   },
   {
    "file": "CO_fear.wav",
    "character": "CO",
    "emotion": "fear",
    "requested_voice": "fa-IR-FaridNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-FaridNeural",
+    "emotion": "fear",
+    "rate": "-5%",
+    "pitch": "-6Hz",
+    "volume": "+10%",
+    "display_text": "مواظب باش... مواظب باش، دارد نزدیک می‌شود!",
+    "tts_text": "مواظب باش... مواظب باش، دارد نزدیک می‌شود!",
+    "gen_seconds": 0.47,
+    "orig_s": 5.064,
+    "trimmed_start_s": 0.15,
+    "pauses_capped": 1,
+    "proc_s": 3.23
+   },
+   "metrics": {
+    "duration_s": 3.23,
+    "rms_db": -17.8,
+    "logrms_std": 1.9234,
+    "f0_median_hz": 77.8
+   }
   },
   {
    "file": "FEM_neutral.wav",
    "character": "FEM",
    "emotion": "neutral",
    "requested_voice": "fa-IR-DilaraNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-DilaraNeural",
+    "emotion": "neutral",
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "volume": "+0%",
+    "display_text": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند.",
+    "tts_text": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند.",
+    "gen_seconds": 0.69,
+    "orig_s": 4.176,
+    "trimmed_start_s": 0.17,
+    "pauses_capped": 0,
+    "proc_s": 3.18
+   },
+   "metrics": {
+    "duration_s": 3.18,
+    "rms_db": -13.8,
+    "logrms_std": 1.2302,
+    "f0_median_hz": 194.3
+   }
   },
   {
    "file": "FEM_excitement.wav",
    "character": "FEM",
    "emotion": "excitement",
    "requested_voice": "fa-IR-DilaraNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-DilaraNeural",
+    "emotion": "excitement",
+    "rate": "+15%",
+    "pitch": "+5Hz",
+    "volume": "+25%",
+    "display_text": "چه بازی هیجانی‌ای شده! گل دوم هم از راه رسید!",
+    "tts_text": "چه بازی هیجانی‌ای شده! گل دوم هم از راه رسید!",
+    "gen_seconds": 0.57,
+    "orig_s": 4.272,
+    "trimmed_start_s": 0.16,
+    "pauses_capped": 1,
+    "proc_s": 2.73
+   },
+   "metrics": {
+    "duration_s": 2.73,
+    "rms_db": -15.6,
+    "logrms_std": 1.9125,
+    "f0_median_hz": 202.5
+   }
   },
   {
    "file": "FEM_sadness.wav",
    "character": "FEM",
    "emotion": "sadness",
    "requested_voice": "fa-IR-DilaraNeural",
-   "status": "FAILED FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-   "traceback_tail": "in main\n    y, info = dub.synthesize_line(job[\"text\"], job[\"voice\"], emotion=job[\"emotion\"],\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 197, in synthesize_line\n    y, sr = decode_mp3(mp3, NATIVE_SR)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/dub_pipeline.py\", line 173, in decode_mp3\n    r = subprocess.run([\"ffmpeg\", \"-y\", \"-v\", \"error\", \"-i\", str(mp3_path),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'\n"
+   "status": "ok",
+   "info": {
+    "voice": "fa-IR-DilaraNeural",
+    "emotion": "sadness",
+    "rate": "-15%",
+    "pitch": "-3Hz",
+    "volume": "-15%",
+    "display_text": "چه حیف... این موقعیت طلایی از دست رفت.",
+    "tts_text": "چه حیف... این موقعیت طلایی از دست رفت.",
+    "gen_seconds": 0.52,
+    "orig_s": 5.04,
+    "trimmed_start_s": 0.21,
+    "pauses_capped": 1,
+    "proc_s": 2.89
+   },
+   "metrics": {
+    "duration_s": 2.89,
+    "rms_db": -14.4,
+    "logrms_std": 1.7225,
+    "f0_median_hz": 189.7
+   }
   }
  ],
  "fa_voices_listed": [
@@ -115,5 +324,21 @@
   "FEM": "fa-IR-DilaraNeural",
   "CO_note": "Davood not listed; Farid shifted (pitch -6Hz, rate -5%)"
  },
- "total_seconds": 16.4
+ "comparison": {
+  "file": "comparison_MAIN_emotions.wav",
+  "order": [
+   "MAIN_neutral.wav",
+   "MAIN_anger.wav",
+   "MAIN_goal.wav",
+   "MAIN_fear.wav",
+   "MAIN_sadness.wav"
+  ],
+  "metrics": {
+   "duration_s": 14.08,
+   "rms_db": -17.7,
+   "logrms_std": 3.9433,
+   "f0_median_hz": 93.3
+  }
+ },
+ "total_seconds": 7.2
 }
