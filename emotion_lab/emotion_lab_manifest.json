@@ -11,13 +11,13 @@
     "دیگه حرفی با تو ندارم!"
    ],
    "A_baseline": {
-    "duration_s": 3.42,
+    "duration_s": 3.54,
     "sample_rate": 24000,
-    "rms": 0.1088,
-    "peak": 0.686,
-    "f0_median_hz": 76.9,
+    "rms": 0.1245,
+    "peak": 0.827,
+    "f0_median_hz": 83.6,
     "valid": true,
-    "gen_seconds": 30.6,
+    "gen_seconds": 24.9,
     "settings": {
      "exaggeration": 0.7,
      "cfg_weight": 0.5,
@@ -25,13 +25,13 @@
     }
    },
    "B_performed": {
-    "duration_s": 4.94,
+    "duration_s": 5.22,
     "sample_rate": 24000,
-    "rms": 0.099,
+    "rms": 0.0993,
     "peak": 0.89,
-    "f0_median_hz": 79.7,
+    "f0_median_hz": 82.8,
     "valid": true,
-    "gen_seconds": 36.7,
+    "gen_seconds": 30.6,
     "settings": {
      "arc_exaggeration": [
       0.55,
@@ -44,13 +44,13 @@
     }
    },
    "C_selfref": {
-    "duration_s": 3.62,
+    "duration_s": 4.06,
     "sample_rate": 24000,
-    "rms": 0.1078,
-    "peak": 0.844,
-    "f0_median_hz": 93.4,
+    "rms": 0.1064,
+    "peak": 0.945,
+    "f0_median_hz": 94.1,
     "valid": true,
-    "gen_seconds": 17.9,
+    "gen_seconds": 16.5,
     "settings": {
      "exaggeration": 0.65,
      "cfg_weight": 0.75,
@@ -58,9 +58,193 @@
      "reference": "B_performed output (emotional self-reference)"
     }
    }
+  },
+  {
+   "line": "fear_female",
+   "error": "IndexError('max(): Expected reduction dim 1 to have non-zero size.')"
+  },
+  {
+   "line": "urgency_male_radio",
+   "text": "مرکز، مرکز! مظنون مسلحه، همه عقب بکشید! عقب بکشید!",
+   "emotion": "urgency_tension",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "phrases": [
+    "مرکز،",
+    "مرکز!",
+    "مظنون مسلحه،",
+    "همه عقب بکشید!",
+    "عقب بکشید!"
+   ],
+   "A_baseline": {
+    "duration_s": 4.74,
+    "sample_rate": 24000,
+    "rms": 0.1652,
+    "peak": 1.0,
+    "f0_median_hz": 85.1,
+    "valid": true,
+    "gen_seconds": 22.8,
+    "settings": {
+     "exaggeration": 0.66,
+     "cfg_weight": 0.5,
+     "temperature": 0.6
+    }
+   },
+   "B_performed": {
+    "duration_s": 7.03,
+    "sample_rate": 24000,
+    "rms": 0.1283,
+    "peak": 0.89,
+    "f0_median_hz": 82.8,
+    "valid": true,
+    "gen_seconds": 55.0,
+    "settings": {
+     "arc_exaggeration": [
+      0.6,
+      0.645,
+      0.69,
+      0.735,
+      0.78
+     ],
+     "cfg_weight": 0.65,
+     "temperature": 0.7,
+     "pause_scale": 0.8
+    }
+   }
+  },
+  {
+   "line": "sadness_female",
+   "text": "من دیگه چیزی برای از دست دادن ندارم... همه‌چیز تموم شده...",
+   "emotion": "sadness_grief",
+   "reference_file": "samples/01_mana_cinema.wav",
+   "phrases": [
+    "من دیگه چیزی برای از دست دادن ندارم...",
+    "همه‌چیز تموم شده..."
+   ],
+   "A_baseline": {
+    "duration_s": 4.34,
+    "sample_rate": 24000,
+    "rms": 0.0613,
+    "peak": 0.293,
+    "f0_median_hz": 220.2,
+    "valid": true,
+    "gen_seconds": 22.0,
+    "settings": {
+     "exaggeration": 0.42,
+     "cfg_weight": 0.5,
+     "temperature": 0.6
+    }
+   },
+   "B_performed": {
+    "duration_s": 5.52,
+    "sample_rate": 24000,
+    "rms": 0.0539,
+    "peak": 0.431,
+    "f0_median_hz": 230.8,
+    "valid": true,
+    "gen_seconds": 28.8,
+    "settings": {
+     "arc_exaggeration": [
+      0.48,
+      0.38
+     ],
+     "cfg_weight": 0.65,
+     "temperature": 0.55,
+     "pause_scale": 1.6
+    }
+   }
+  },
+  {
+   "line": "excitement_male",
+   "text": "باورم نمیشه! انجامش دادیم! ما بردیم، بالاخره بردیم!",
+   "emotion": "happiness_excitement",
+   "reference_file": "samples/04_yakideh_drama.wav",
+   "phrases": [
+    "باورم نمیشه!",
+    "انجامش دادیم!",
+    "ما بردیم،",
+    "بالاخره بردیم!"
+   ],
+   "A_baseline": {
+    "duration_s": 3.34,
+    "sample_rate": 24000,
+    "rms": 0.1331,
+    "peak": 0.747,
+    "f0_median_hz": 80.3,
+    "valid": true,
+    "gen_seconds": 16.1,
+    "settings": {
+     "exaggeration": 0.65,
+     "cfg_weight": 0.5,
+     "temperature": 0.6
+    }
+   },
+   "B_performed": {
+    "duration_s": 5.18,
+    "sample_rate": 24000,
+    "rms": 0.0973,
+    "peak": 0.739,
+    "f0_median_hz": 78.3,
+    "valid": true,
+    "gen_seconds": 35.1,
+    "settings": {
+     "arc_exaggeration": [
+      0.6,
+      0.667,
+      0.733,
+      0.8
+     ],
+     "cfg_weight": 0.65,
+     "temperature": 0.75,
+     "pause_scale": 0.9
+    }
+   }
+  },
+  {
+   "line": "surprise_female",
+   "text": "چی؟! تو اینجا چی کار می‌کنی؟! این امکان نداره!",
+   "emotion": "surprise_shock",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "phrases": [
+    "چی؟!",
+    "تو اینجا چی کار می‌کنی؟!",
+    "این امکان نداره!"
+   ],
+   "A_baseline": {
+    "duration_s": 3.58,
+    "sample_rate": 24000,
+    "rms": 0.1926,
+    "peak": 0.922,
+    "f0_median_hz": 150.9,
+    "valid": true,
+    "gen_seconds": 17.5,
+    "settings": {
+     "exaggeration": 0.62,
+     "cfg_weight": 0.5,
+     "temperature": 0.6
+    }
+   },
+   "B_performed": {
+    "duration_s": 5.5,
+    "sample_rate": 24000,
+    "rms": 0.1689,
+    "peak": 0.89,
+    "f0_median_hz": 144.6,
+    "valid": true,
+    "gen_seconds": 33.8,
+    "settings": {
+     "arc_exaggeration": [
+      0.45,
+      0.6,
+      0.75
+     ],
+     "cfg_weight": 0.65,
+     "temperature": 0.78,
+     "pause_scale": 1.0
+    }
+   }
   }
  ],
- "load_seconds": 54.8,
+ "load_seconds": 45.3,
  "device": "cpu",
  "audit": {
   "python": "3.11.18",
@@ -68,8 +252,8 @@
   "cuda_available": false,
   "cuda_device": null,
   "chatterbox": "installed",
-  "ram_gb": 16.8,
-  "disk_free_gb": 84.3,
+  "ram_gb": 16.5,
+  "disk_free_gb": 88.0,
   "hf_token_env_set": false,
   "hf_home": "~/.cache/huggingface"
  }
