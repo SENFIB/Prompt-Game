@@ -1,0 +1,406 @@
+{
+ "stage": 2,
+ "stage2_engine": "Vevo-Style (Amphion/Vevo, CC-BY-NC-4.0 weights)",
+ "method": "inference_ar_and_fm(src=stage1 wav, style_ref=ShEMO emotion clip, timbre_ref=stage1 wav itself)",
+ "results": [
+  {
+   "file": "MAIN_anger.wav",
+   "character": "MAIN",
+   "target_emotion": "anger",
+   "style_ref_shemo": "M28A24.wav",
+   "status": "ok",
+   "gen_seconds": 63.2,
+   "metrics": {
+    "duration_s": 3.44,
+    "rms_db": -17.9,
+    "logrms_std": 1.065,
+    "f0_median_hz": 96.2,
+    "f0_iqr_pct": 61.3
+   },
+   "duration_ratio_vs_src": 0.92,
+   "asr_transcript": "2% for that was a matter that the busy convo per year was true at Nizanat.",
+   "asr_token_f1_vs_intended": 0.0,
+   "speaker_cosine_vs_stage1": 0.7779
+  },
+  {
+   "file": "MAIN_extreme_anger.wav",
+   "character": "MAIN",
+   "target_emotion": "extreme_anger",
+   "style_ref_shemo": "M28A30.wav",
+   "status": "ok",
+   "gen_seconds": 67.9,
+   "metrics": {
+    "duration_s": 3.76,
+    "rms_db": -18.7,
+    "logrms_std": 1.6094,
+    "f0_median_hz": 92.5,
+    "f0_iqr_pct": 32.2
+   },
+   "duration_ratio_vs_src": 1.005,
+   "asr_transcript": "توو پر سطر دیباز امینا بید به بازی کن با پایی راست شو اتنی زند.",
+   "asr_token_f1_vs_intended": 0.276,
+   "speaker_cosine_vs_stage1": 0.8135
+  },
+  {
+   "file": "MAIN_urgent_aggressive.wav",
+   "character": "MAIN",
+   "target_emotion": "urgent_aggressive",
+   "style_ref_shemo": "M42A04.wav",
+   "status": "ok",
+   "gen_seconds": 69.0,
+   "metrics": {
+    "duration_s": 3.84,
+    "rms_db": -18.1,
+    "logrms_std": 1.1302,
+    "f0_median_hz": 88.6,
+    "f0_iqr_pct": 20.8
+   },
+   "duration_ratio_vs_src": 1.027,
+   "asr_transcript": "توی پا سفت ده اوازی میروهت و پوزکن با بخوایی روست شود نیزینهت.",
+   "asr_token_f1_vs_intended": 0.148,
+   "speaker_cosine_vs_stage1": 0.7581
+  },
+  {
+   "file": "MAIN_happiness.wav",
+   "character": "MAIN",
+   "target_emotion": "happiness",
+   "style_ref_shemo": "M44H07.wav",
+   "status": "ok",
+   "gen_seconds": 65.2,
+   "metrics": {
+    "duration_s": 3.76,
+    "rms_db": -19.2,
+    "logrms_std": 1.1329,
+    "f0_median_hz": 83.6,
+    "f0_iqr_pct": 15.3
+   },
+   "duration_ratio_vs_src": 1.005,
+   "asr_transcript": "چوپس هاتیده ها بوزه میده ولبا بوزه کنبو پایورو از چیوت میزنیت؟",
+   "asr_token_f1_vs_intended": 0.0,
+   "speaker_cosine_vs_stage1": 0.6695
+  },
+  {
+   "file": "MAIN_excitement.wav",
+   "character": "MAIN",
+   "target_emotion": "excitement",
+   "style_ref_shemo": "M11H03.wav",
+   "status": "ok",
+   "gen_seconds": 69.3,
+   "metrics": {
+    "duration_s": 3.98,
+    "rms_db": -18.6,
+    "logrms_std": 1.1277,
+    "f0_median_hz": 95.6,
+    "f0_iqr_pct": 14.1
+   },
+   "duration_ratio_vs_src": 1.064,
+   "asr_transcript": "2% در وزمیگه واتبا بازی کنبب های راست شو اتنیزاند.",
+   "asr_token_f1_vs_intended": 0.083,
+   "speaker_cosine_vs_stage1": 0.7568
+  },
+  {
+   "file": "MAIN_fear.wav",
+   "character": "MAIN",
+   "target_emotion": "fear",
+   "style_ref_shemo": "M07F04.wav",
+   "status": "ok",
+   "gen_seconds": 65.3,
+   "metrics": {
+    "duration_s": 3.68,
+    "rms_db": -16.7,
+    "logrms_std": 1.0784,
+    "f0_median_hz": 101.1,
+    "f0_iqr_pct": 31.4
+   },
+   "duration_ratio_vs_src": 0.984,
+   "asr_transcript": "دو با سانتا دار بازی کون با پایی راستیوه اتنزن اتن.",
+   "asr_token_f1_vs_intended": 0.08,
+   "speaker_cosine_vs_stage1": 0.7463
+  },
+  {
+   "file": "MAIN_anxiety_panic.wav",
+   "character": "MAIN",
+   "target_emotion": "anxiety_panic",
+   "style_ref_shemo": "M05F01.wav",
+   "status": "ok",
+   "gen_seconds": 72.1,
+   "metrics": {
+    "duration_s": 4.1,
+    "rms_db": -17.9,
+    "logrms_std": 1.528,
+    "f0_median_hz": 94.9,
+    "f0_iqr_pct": 14.7
+   },
+   "duration_ratio_vs_src": 1.096,
+   "asr_transcript": "توو پر سپا داو از امیده و اگنه بزی کنم باو پای راستیو اپنی زنید.",
+   "asr_token_f1_vs_intended": 0.138,
+   "speaker_cosine_vs_stage1": 0.7567
+  },
+  {
+   "file": "MAIN_sadness.wav",
+   "character": "MAIN",
+   "target_emotion": "sadness",
+   "style_ref_shemo": "M34S03.wav",
+   "status": "ok",
+   "gen_seconds": 80.8,
+   "metrics": {
+    "duration_s": 4.82,
+    "rms_db": -17.6,
+    "logrms_std": 4.0951,
+    "f0_median_hz": 90.0,
+    "f0_iqr_pct": 29.5
+   },
+   "duration_ratio_vs_src": 1.289,
+   "asr_transcript": "شمو چلا با توی ماریو اتو پوزکن با پوی راستیو اتن زند.",
+   "asr_token_f1_vs_intended": 0.154,
+   "speaker_cosine_vs_stage1": 0.6915
+  },
+  {
+   "file": "MAIN_surprise.wav",
+   "character": "MAIN",
+   "target_emotion": "surprise",
+   "style_ref_shemo": "M03W04.wav",
+   "status": "ok",
+   "gen_seconds": 71.6,
+   "metrics": {
+    "duration_s": 4.14,
+    "rms_db": -18.9,
+    "logrms_std": 1.4323,
+    "f0_median_hz": 87.5,
+    "f0_iqr_pct": 45.1
+   },
+   "duration_ratio_vs_src": 1.107,
+   "asr_transcript": "توو پر سمت در وزمی دو بل بو بوزی کن با پایی خواست شو اتمیزنیت.",
+   "asr_token_f1_vs_intended": 0.138,
+   "speaker_cosine_vs_stage1": 0.7602
+  },
+  {
+   "file": "MAIN_confidence.wav",
+   "character": "MAIN",
+   "target_emotion": "confidence",
+   "style_ref_shemo": "M25N21.wav",
+   "status": "ok",
+   "gen_seconds": 67.0,
+   "metrics": {
+    "duration_s": 3.74,
+    "rms_db": -16.2,
+    "logrms_std": 1.0842,
+    "f0_median_hz": 90.6,
+    "f0_iqr_pct": 18.1
+   },
+   "duration_ratio_vs_src": 1.0,
+   "asr_transcript": "توو پس همتی داروز امیده و تا بازی کنبو پویی راست چو اتنی زنیت.",
+   "asr_token_f1_vs_intended": 0.143,
+   "speaker_cosine_vs_stage1": 0.7948
+  },
+  {
+   "file": "FEM_anger.wav",
+   "character": "FEM",
+   "target_emotion": "anger",
+   "style_ref_shemo": "F24A19.wav",
+   "status": "ok",
+   "gen_seconds": 59.0,
+   "metrics": {
+    "duration_s": 3.38,
+    "rms_db": -16.5,
+    "logrms_std": 1.2389,
+    "f0_median_hz": 184.2,
+    "f0_iqr_pct": 36.2
+   },
+   "duration_ratio_vs_src": 1.063,
+   "asr_transcript": "هوادارون تیمه شنجا پا تمام و بودود تشویل می کنند.",
+   "asr_token_f1_vs_intended": 0.3,
+   "speaker_cosine_vs_stage1": 0.8056
+  },
+  {
+   "file": "FEM_happiness.wav",
+   "character": "FEM",
+   "target_emotion": "happiness",
+   "style_ref_shemo": "F24H21.wav",
+   "status": "ok",
+   "gen_seconds": 59.0,
+   "metrics": {
+    "duration_s": 3.46,
+    "rms_db": -15.2,
+    "logrms_std": 1.1098,
+    "f0_median_hz": 177.4,
+    "f0_iqr_pct": 21.4
+   },
+   "duration_ratio_vs_src": 1.088,
+   "asr_transcript": "هباد آغان و تیمه شن رو بود تمام و بود شو تشفل می کنند.",
+   "asr_token_f1_vs_intended": 0.25,
+   "speaker_cosine_vs_stage1": 0.7835
+  }
+ ],
+ "errors": [],
+ "stage1": {
+  "texts": {
+   "MAIN": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.",
+   "FEM": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند."
+  },
+  "metrics": {
+   "MAIN": {
+    "duration_s": 3.74,
+    "rms_db": -18.3,
+    "logrms_std": 1.0792,
+    "f0_median_hz": 90.9,
+    "f0_iqr_pct": 51.8
+   },
+   "FEM": {
+    "duration_s": 3.18,
+    "rms_db": -13.8,
+    "logrms_std": 1.2291,
+    "f0_median_hz": 194.3,
+    "f0_iqr_pct": 33.8
+   }
+  }
+ },
+ "style_refs": {
+  "MAIN:anger": {
+   "target": "anger",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M28A24.wav",
+   "stats": {
+    "duration_s": 2.68,
+    "rms_db": -23.2,
+    "logrms_std": 2.8973
+   }
+  },
+  "MAIN:extreme_anger": {
+   "target": "extreme_anger",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M28A30.wav",
+   "stats": {
+    "duration_s": 4.767,
+    "rms_db": -23.6,
+    "logrms_std": 2.8363
+   }
+  },
+  "MAIN:urgent_aggressive": {
+   "target": "urgent_aggressive",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M42A04.wav",
+   "stats": {
+    "duration_s": 3.407,
+    "rms_db": -23.3,
+    "logrms_std": 2.8193
+   }
+  },
+  "MAIN:happiness": {
+   "target": "happiness",
+   "gender": "M",
+   "code": "H",
+   "shemo_file": "M44H07.wav",
+   "stats": {
+    "duration_s": 2.072,
+    "rms_db": -23.3,
+    "logrms_std": 1.8875
+   }
+  },
+  "MAIN:excitement": {
+   "target": "excitement",
+   "gender": "M",
+   "code": "H",
+   "shemo_file": "M11H03.wav",
+   "stats": {
+    "duration_s": 2.452,
+    "rms_db": -23.3,
+    "logrms_std": 1.716
+   }
+  },
+  "MAIN:fear": {
+   "target": "fear",
+   "gender": "M",
+   "code": "F",
+   "shemo_file": "M07F04.wav",
+   "stats": {
+    "duration_s": 4.181,
+    "rms_db": -23.6,
+    "logrms_std": 2.3524
+   }
+  },
+  "MAIN:anxiety_panic": {
+   "target": "anxiety_panic",
+   "gender": "M",
+   "code": "F",
+   "shemo_file": "M05F01.wav",
+   "stats": {
+    "duration_s": 4.023,
+    "rms_db": -23.6,
+    "logrms_std": 1.992
+   }
+  },
+  "MAIN:sadness": {
+   "target": "sadness",
+   "gender": "M",
+   "code": "S",
+   "shemo_file": "M34S03.wav",
+   "stats": {
+    "duration_s": 4.021,
+    "rms_db": -23.3,
+    "logrms_std": 2.9784
+   }
+  },
+  "MAIN:surprise": {
+   "target": "surprise",
+   "gender": "M",
+   "code": "W",
+   "shemo_file": "M03W04.wav",
+   "stats": {
+    "duration_s": 2.545,
+    "rms_db": -23.3,
+    "logrms_std": 2.9468
+   }
+  },
+  "MAIN:confidence": {
+   "target": "confidence",
+   "gender": "M",
+   "code": "N",
+   "shemo_file": "M25N21.wav",
+   "stats": {
+    "duration_s": 3.932,
+    "rms_db": -24.0,
+    "logrms_std": 2.5683
+   }
+  },
+  "FEM:anger": {
+   "target": "anger",
+   "gender": "F",
+   "code": "A",
+   "shemo_file": "F24A19.wav",
+   "stats": {
+    "duration_s": 2.868,
+    "rms_db": -22.8,
+    "logrms_std": 2.6746
+   }
+  },
+  "FEM:happiness": {
+   "target": "happiness",
+   "gender": "F",
+   "code": "H",
+   "shemo_file": "F24H21.wav",
+   "stats": {
+    "duration_s": 2.126,
+    "rms_db": -23.3,
+    "logrms_std": 2.5504
+   }
+  }
+ },
+ "comparison_order": [
+  "neutral(original)",
+  "anger",
+  "extreme_anger",
+  "happiness",
+  "excitement",
+  "fear",
+  "anxiety_panic",
+  "sadness",
+  "surprise",
+  "confidence",
+  "urgent_aggressive"
+ ],
+ "total_seconds": 956.9
+}
