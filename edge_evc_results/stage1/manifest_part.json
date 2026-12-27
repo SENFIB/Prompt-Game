@@ -1,0 +1,14 @@
+{
+ "stage": 1,
+ "engine": "Microsoft Edge neutral voices (fa-IR-FaridNeural MAIN, fa-IR-DilaraNeural FEM) resampled 48k->24k",
+ "results": [
+  {
+   "character": "MAIN",
+   "text": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند."
+  },
+  {
+   "character": "FEM",
+   "text": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند."
+  }
+ ]
+}
