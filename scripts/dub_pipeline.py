@@ -168,6 +168,14 @@ async def _edge_save(text, voice, rate, pitch, volume, out_mp3, retries=4):
 
 def decode_mp3(mp3_path, sr=NATIVE_SR):
     import soundfile as sf
+    try:
+        import miniaudio
+        d = miniaudio.decode_file(str(mp3_path), output_format=miniaudio.SampleFormat.SIGNED16,
+                                  nchannels=1, sample_rate=sr)
+        y = np.asarray(d.samples, dtype=np.int16).astype(np.float32) / 32768.0
+        return y.reshape(-1), int(sr)
+    except Exception as e1:
+        log("miniaudio decode failed, falling back to ffmpeg:", type(e1).__name__, str(e1)[:120])
     with tempfile.TemporaryDirectory() as td:
         wav_path = Path(td) / "decoded.wav"
         r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3_path),
