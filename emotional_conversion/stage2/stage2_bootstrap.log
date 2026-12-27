@@ -1,6 +1,13 @@
-stage2 start seedvc_dir=/tmp/seed-vc stage1=work/output/tests/evc/stage1
+stage2 start seedvc_dir=/tmp/seed-vc stage1=/home/runner/work/Prompt-Game/Prompt-Game/work/output/tests/evc/stage1
 seedvc exists=True inference_v2=True
-import torch... VmRSS:	   12112 kB
-torch 2.4.0+cpu ok VmRSS:	  268800 kB
-soundfile ok VmRSS:	  269760 kB
-numpy ok VmRSS:	  269760 kB
+import torch... VmRSS:	   12236 kB
+torch 2.4.0+cpu ok VmRSS:	  269256 kB
+soundfile ok VmRSS:	  270196 kB
+numpy ok VmRSS:	  270196 kB
+load: import hydra/omegaconf...
+load: hydra ok; instantiate cfg...
+load: cfg keys=_target_,ar,ar_length_regulator,cfm,cfm_length_regulator,content_extractor_narrow,content_extractor_wide,hop_size,mel_fn,sr,style_encoder,vocoder
+load: instantiate done; load_checkpoints (HF download)...
+load: checkpoints done; to(cpu)...
+load: setup_ar_caches fp16...
+load: wrapper ready
