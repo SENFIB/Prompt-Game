@@ -1,0 +1,95 @@
+name: Voice-A clone test (XTTS + F5 from seg1 reference)
+
+on:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/clone-test.yml'
+      - 'scripts/clone_test.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: System deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng libsndfile1
+
+      - name: XTTS-v2 clone test
+        shell: bash
+        run: |
+          set +e
+          mkdir -p clone_results
+          python3 -m venv /tmp/venv_xtts
+          /tmp/venv_xtts/bin/pip install --quiet --upgrade pip
+          /tmp/venv_xtts/bin/pip install --quiet torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/venv_xtts/bin/pip install --quiet "TTS==0.24.3" soundfile numpy
+          /tmp/venv_xtts/bin/python scripts/clone_test.py xtts > clone_results/xtts_stdout.txt 2>&1
+          echo "xtts exit=$?"
+          tail -20 clone_results/xtts_stdout.txt
+          exit 0
+
+      - name: F5-TTS clone test
+        shell: bash
+        run: |
+          set +e
+          mkdir -p clone_results
+          python3 -m venv /tmp/venv_f5
+          /tmp/venv_f5/bin/pip install --quiet --upgrade pip
+          /tmp/venv_f5/bin/pip install --quiet torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/venv_f5/bin/pip install --quiet f5-tts soundfile numpy
+          /tmp/venv_f5/bin/python scripts/clone_test.py f5 > clone_results/f5_stdout.txt 2>&1
+          echo "f5 exit=$?"
+          tail -20 clone_results/f5_stdout.txt
+          exit 0
+
+      - name: Acoustic check of outputs
+        shell: bash
+        run: |
+          set +e
+          /tmp/venv_f5/bin/python - <<'PY'
+          import os, json, numpy as np
+          try:
+              import soundfile as sf
+          except Exception as e:
+              print("no soundfile", e); raise SystemExit
+          rows = []
+          for fn in sorted(os.listdir("clone_results")):
+              if not fn.endswith(".wav"): continue
+              p = os.path.join("clone_results", fn)
+              try:
+                  a, sr = sf.read(p, always_2d=False)
+                  if a.ndim > 1: a = a.mean(axis=1)
+                  rows.append({"file": fn, "sr": sr, "dur_s": round(len(a)/sr, 2),
+                               "peak": round(float(np.max(np.abs(a))), 3) if len(a) else 0})
+              except Exception as e:
+                  rows.append({"file": fn, "error": repr(e)})
+          json.dump(rows, open("clone_results/outputs.json", "w"), indent=1)
+          print(json.dumps(rows, indent=1))
+          # duration sanity vs reference takes (L1 ~7.9s, L2 ~7.0s)
+          PY
+          exit 0
+
+      - name: Commit clone results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add clone_results/
+          if git diff --cached --quiet; then echo "no new files"; exit 0; fi
+          git commit -m "Voice-A clone test outputs (auto) [skip ci]"
+          git pull --rebase origin arena/14d0f047-game-mod
+          git push origin HEAD:arena/14d0f047-game-mod
