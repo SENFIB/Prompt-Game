@@ -1,0 +1,28 @@
+py_compile exit=0
+[dub] FA VOICE: fa-IR-DilaraNeural | Gender: Female | Locale: fa-IR
+[dub] FA VOICE: fa-IR-FaridNeural | Gender: Male | Locale: fa-IR
+[edge-cast] CAST: {'MAIN': 'fa-IR-FaridNeural', 'CO': 'fa-IR-FaridNeural', 'FEM': 'fa-IR-DilaraNeural', 'CO_note': 'Davood not listed; Farid shifted (pitch -6Hz, rate -5%)'}
+[dub] edge synth voice=fa-IR-FaridNeural rate=+0% pitch=+0Hz vol=+0% :: توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.
+[edge-cast] MAIN_neutral.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=+15% pitch=+4Hz vol=+30% :: گل! گلللل! توپ رفت توی دروازه!
+[edge-cast] MAIN_goal.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=+10% pitch=+2Hz vol=+30% :: این چه دفاعی است؟ چرا توپ را لو می‌دهی؟!
+[edge-cast] MAIN_anger.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=+20% pitch=+6Hz vol=+10% :: اوووه... نزدیک بود! توپ به تیر دروازه خورد!
+[edge-cast] MAIN_fear.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=-15% pitch=-3Hz vol=-15% :: گل خوردیم... حیف شد.
+[edge-cast] MAIN_sadness.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=-5% pitch=-6Hz vol=+0% :: تیم میزبان نیمهٔ دوم را خیلی بهتر شروع کرده است.
+[edge-cast] CO_neutral.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=-5% pitch=-6Hz vol=+10% :: وای! این ضربه را باور نمی‌کنم!
+[edge-cast] CO_surprise.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-FaridNeural rate=-5% pitch=-6Hz vol=+10% :: مواظب باش... مواظب باش، دارد نزدیک می‌شود!
+[edge-cast] CO_fear.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-DilaraNeural rate=+0% pitch=+0Hz vol=+0% :: هواداران تیم‌شان را با تمام وجود تشویق می‌کنند.
+[edge-cast] FEM_neutral.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-DilaraNeural rate=+15% pitch=+5Hz vol=+25% :: چه بازی هیجانی‌ای شده! گل دوم هم از راه رسید!
+[edge-cast] FEM_excitement.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[dub] edge synth voice=fa-IR-DilaraNeural rate=-15% pitch=-3Hz vol=-15% :: چه حیف... این موقعیت طلایی از دست رفت.
+[edge-cast] FEM_sadness.wav FAILED FileNotFoundError [Errno 2] No such file or directory: 'ffmpeg'
+[edge-cast] done. ok: 0 / 11 seconds: 16.4
+CAST_EXIT=0
