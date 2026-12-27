@@ -111,8 +111,11 @@ def main():
     if CO_V == MAIN_V:
         for j in jobs:
             if j["char"] == "CO":
-                j["pitch"] = "-6Hz"
-                j["rate"] = "-5%"
+                er, ep, _ev = dub.EMOTION_PROSODY[j["emotion"]]
+                base_rate = int(str(er).rstrip("%"))
+                base_pitch = int(str(ep).replace("Hz", ""))
+                j["rate"] = f"{base_rate - 5:+d}%"
+                j["pitch"] = f"{base_pitch - 6:+d}Hz"
 
     generated = {}
     for job in jobs:
