@@ -1,0 +1,145 @@
+name: Fetch + analyze user reference audio (Dropbox link)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/fetch-reference.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-reference
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Download reference wav from Dropbox share link
+        run: |
+          mkdir -p refs
+          curl -sL -m 300 -o refs/like_first_voice_comparison.wav "https://www.dropbox.com/scl/fi/e0j8nh714wcv0lvxk9h5u/like_first_voice_comparison.wav?rlkey=a686w287i640t34vyj9jes91e&dl=1"
+          ls -lh refs/
+          file refs/like_first_voice_comparison.wav || true
+
+      - name: Install analysis deps
+        run: pip install numpy soundfile scipy faster-whisper
+
+      - name: Acoustic stats (segmentation, F0 contour, dynamics)
+        run: |
+          python3 - <<'PYEOF' >> refs/run_stdout.txt 2>&1
+          import json, math
+          import numpy as np, soundfile as sf
+          p = "refs/like_first_voice_comparison.wav"
+          y, sr = sf.read(p, dtype="float32", always_2d=False)
+          if getattr(y, "ndim", 1) > 1: y = y.mean(axis=1)
+          y = np.asarray(y, dtype=np.float32).reshape(-1)
+          def frms(a, fr):
+              n = len(a)//fr
+              return np.sqrt(np.mean(a[:n*fr].astype(np.float64).reshape(n,fr)**2, axis=1)) if n else np.zeros(0)
+          def f0c(a, s):
+              frame, hop = 2048, 512
+              lo, hi = max(2,int(s/400)), int(s/50)
+              out=[]
+              for st in range(0, max(0,len(a)-frame), hop):
+                  seg=a[st:st+frame].astype(np.float64); seg-=seg.mean()
+                  if float(np.sqrt(np.mean(seg**2)))<0.02: continue
+                  ac=np.correlate(seg,seg,mode="full")[len(seg)-1:]
+                  if len(ac)<=hi or ac[0]<=0: continue
+                  lag=lo+int(np.argmax(ac[lo:hi]))
+                  if ac[lag]>0.3*ac[0]: out.append(round(float(s/lag),1))
+              return out
+          frame=int(sr*0.02); rms=frms(y,frame)
+          thr=0.01
+          act=rms>=thr
+          segs=[]; i=0; n=len(act)
+          # merge gaps <250ms
+          runs=[]
+          while i<n:
+              if act[i]:
+                  j=i
+                  last=i
+                  while j<n:
+                      if act[j]: last=j
+                      elif (j-last)*frame/sr>0.25: break
+                      j+=1
+                  runs.append((i,last+1)); i=j
+              else: i+=1
+          stats={"sample_rate":sr,"duration_s":round(len(y)/sr,3),"peak":round(float(np.max(np.abs(y))),4),
+                 "rms_db":round(20*math.log10(float(np.sqrt(np.mean(y**2)))+1e-12),1),"segments":[]}
+          for (a,b) in runs:
+              s0,s1=a*frame,min(len(y),b*frame)
+              seg=y[s0:s1]
+              if len(seg)<int(sr*0.3): continue
+              f=f0c(seg,sr)
+              med=float(np.median(f)) if f else None
+              qs=[]
+              if f:
+                  # median-filter width 5 then sample at quarters
+                  ff=list(f)
+                  sm=[float(np.median(ff[max(0,k-2):k+3])) for k in range(len(ff))]
+                  for q in (0.0,0.25,0.5,0.75,1.0):
+                      idx=min(len(sm)-1,int(q*len(sm))); qs.append(round(sm[idx],1))
+              fr25=max(1,int(sr*0.025)); nf=len(seg)//fr25
+              dyn=0.0
+              if nf>4:
+                  fr=seg[:nf*fr25].reshape(nf,fr25)
+                  dyn=float(np.std(np.log(np.sqrt(np.mean(fr.astype(np.float64)**2,axis=1)+1e-12)+1e-9)))
+              stats["segments"].append({
+                  "start_s":round(s0/sr,2),"end_s":round(s1/sr,2),"dur_s":round(len(seg)/sr,2),
+                  "rms_db":round(20*math.log10(float(np.sqrt(np.mean(seg**2)))+1e-12),1),
+                  "logrms_std":round(dyn,3),
+                  "f0_median":round(med,1) if med else None,
+                  "f0_p10":round(float(np.percentile(f,10)),1) if f else None,
+                  "f0_p90":round(float(np.percentile(f,90)),1) if f else None,
+                  "f0_iqr_pct":round(100.0*float(np.percentile(f,75)-np.percentile(f,25))/med,1) if (f and med) else None,
+                  "f0_quarters":qs})
+          open("refs/reference_stats.json","w",encoding="utf-8").write(json.dumps(stats,ensure_ascii=False,indent=1))
+          print(json.dumps(stats,ensure_ascii=False))
+          PYEOF
+          echo "STATS_EXIT=$?" >> refs/run_stdout.txt
+          tail -5 refs/run_stdout.txt
+
+      - name: Transcribe reference (faster-whisper fa)
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+        run: |
+          python3 - <<'PYEOF' >> refs/run_stdout.txt 2>&1
+          import json
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          segs, info = m.transcribe("refs/like_first_voice_comparison.wav", language="fa", beam_size=5, vad_filter=True)
+          out=[]
+          for s in segs:
+              out.append({"start":round(s.start,2),"end":round(s.end,2),"text":s.text.strip()})
+              print(f"[{s.start:5.2f} -> {s.end:5.2f}] {s.text.strip()}")
+          open("refs/transcript.json","w",encoding="utf-8").write(json.dumps({"language":info.language,"segments":out},ensure_ascii=False,indent=1))
+          open("refs/transcript.txt","w",encoding="utf-8").write("\n".join(f"[{o['start']:.2f} -> {o['end']:.2f}] {o['text']}" for o in out))
+          print("ASR done:", len(out), "segments")
+          PYEOF
+          echo "ASR_EXIT=$?" >> refs/run_stdout.txt
+          cat refs/transcript.txt 2>/dev/null
+
+      - name: Commit reference + analysis back to branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in refs/like_first_voice_comparison.wav refs/reference_stats.json refs/transcript.json refs/transcript.txt refs/run_stdout.txt; do
+            if [ -f "$f" ]; then git add -f "$f"; fi
+          done
+          git status --short refs/ | head -15
+          ls -lh refs/
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "reference audio + stats/transcript (auto) [skip ci]"
+            git push
+          fi
