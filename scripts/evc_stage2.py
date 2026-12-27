@@ -197,6 +197,11 @@ def load_vevo():
         from torch.jit._script import script as _jit_script
         torch.jit.script = _jit_script
         log("patched torch.jit.script")
+    import transformers
+    log("transformers version:", transformers.__version__, "from:", getattr(transformers, "__file__", "?"))
+    import inspect as _insp
+    from transformers.models.llama.modeling_llama import LlamaRotaryEmbedding as _LRE
+    log("LlamaRotaryEmbedding sig:", str(_insp.signature(_LRE.__init__))[:160])
     from huggingface_hub import snapshot_download
     from models.vc.vevo.vevo_utils import VevoInferencePipeline, save_audio
 
