@@ -273,11 +273,16 @@ def run_pocket(refs, manifest):
     snapshot_download(repo_id="Nimaone/pocket-tts-farsi-v2-onnx", local_dir=str(repo / "model" / "onnx"))
     log("pocket onnx pkg ready")
     sys.path.insert(0, str(repo / "scripts"))
-    from tts_onnx import OnnxTts
+    eng = None
     try:
-        eng = OnnxTts(seed=42)
-    except TypeError:
-        eng = OnnxTts()
+        from tts_onnx import OnnxTts
+        try:
+            eng = OnnxTts(seed=42)
+        except TypeError:
+            eng = OnnxTts()
+        log("pocket engine loaded via python API")
+    except Exception as e:
+        log("pocket python API unavailable, will use CLI fallback:", type(e).__name__, str(e)[:200])
 
     builtin = {"MAIN": str(repo / "voices" / "male_news.wav"),
                "CO": str(repo / "voices" / "male_news.wav"),
@@ -290,8 +295,16 @@ def run_pocket(refs, manifest):
                    "character": char, "tag": tag, "text": text, "voice": voices.get(char)}
             try:
                 t0 = time.time()
-                res = eng.synthesize_text(text, voices[char], mode="pack")
-                arr, sr = to_array(res)
+                if eng is not None:
+                    res = eng.synthesize_text(text, voices[char], mode="pack")
+                    arr, sr = to_array(res)
+                else:
+                    outp = str((OUT / fname).resolve())
+                    subprocess.run([sys.executable, str(repo / "scripts" / "tts_onnx.py"),
+                                    text, str(Path(voices[char]).resolve()), outp,
+                                    "--seed", "42", "--pack"],
+                                   check=True, capture_output=True, text=True, timeout=600, cwd=str(repo))
+                    arr, sr = to_array(outp)
                 if sr != SR:
                     import torchaudio, torch
                     t = torchaudio.functional.resample(torch.from_numpy(np.asarray(arr)).unsqueeze(0), sr, SR)
