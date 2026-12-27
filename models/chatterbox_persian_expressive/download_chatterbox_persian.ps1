@@ -87,7 +87,11 @@ if ((Get-Command gh -ErrorAction SilentlyContinue) -and (Test-Path $srcW)) {
     gh release create chatterbox-persian-expressive-v1 $srcW `
       --title "Chatterbox Persian Expressive (MIT)" `
       --notes "Persian Chatterbox T3 checkpoint (MIT, Ramin Mahmoodi). sha256 6afe503b1b1202633ecaa3bc931358c26769d3532775cd4df1020ff014e53847. Source: https://huggingface.co/ramin-mahmoodi/Chatterbox-Persian-Expressive"
-    Write-Host "آپلود Release انجام شد (یا اگر از قبل بود، با gh release upload دستی اضافه کنید)."
+    if ($LASTEXITCODE -ne 0) {
+      Write-Host "ریلیز از قبل هست؛ وزن به همان ریلیز اضافه می‌شود..."
+      gh release upload chatterbox-persian-expressive-v1 $srcW
+    }
+    Write-Host "آپلود Release انجام شد."
   }
 } else {
   Write-Host "برای آپلود در Release: یا GitHub CLI (gh) را نصب و gh auth login کنید و دوباره اسکریپت را اجرا کنید،"
