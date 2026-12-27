@@ -150,21 +150,35 @@ def main():
     mix = np.concatenate(chunks)
     sf.write(out_b, norm_peak(mix), 24000, subtype="PCM_16")
     gen_b = round(time.time() - t1, 1)
+    # مانیفست موقت بلافاصله بعد از B تا حتی اگر C فروپاشید B و گزارشش حفظ شود
+    json.dump({"stage": "B_done", "b_stats": stats(out_b), "segments": seg_notes,
+               "gen_b_seconds": gen_b},
+              open(os.path.join(out_dir, "fear_progress.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print("B written:", stats(out_b), flush=True)
 
     out_c = os.path.join(out_dir, "fear_female_C_selfref.wav")
     t1 = time.time()
-    eng.synthesize(TEXT, out_c, reference_wav=out_b, exaggeration=0.65,
-                   cfg_weight=0.75, temperature=0.70)
-    gen_c = round(time.time() - t1, 1)
+    c_error = None
+    try:
+        eng.synthesize(TEXT, out_c, reference_wav=out_b, exaggeration=0.65,
+                       cfg_weight=0.75, temperature=0.70)
+        gen_c = round(time.time() - t1, 1)
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        c_error = repr(e)
+        gen_c = round(time.time() - t1, 1)
 
     entry = {"line": "fear_female", "text": TEXT, "emotion": "fear_panic",
              "reference_file": REF_FILE, "phrases": phrases, "segments": seg_notes,
              "B_performed": {**stats(out_b), "gen_seconds": gen_b,
                              "settings": {"arc_exaggeration": [round(ARC0 + (ARC1 - ARC0) * (i / (n - 1)) if n > 1 else ARC1, 3) for i in range(n)],
                                           "cfg_weight": 0.65, "temperature": TEMP_B}},
-             "C_selfref": {**stats(out_c), "gen_seconds": gen_c,
-                           "settings": {"exaggeration": 0.65, "cfg_weight": 0.75, "temperature": 0.70,
-                                        "reference": "B_performed output (emotional self-reference)"}}}
+             "C_selfref": ({**stats(out_c), "gen_seconds": gen_c,
+                            "settings": {"exaggeration": 0.65, "cfg_weight": 0.75, "temperature": 0.70,
+                                         "reference": "B_performed output (emotional self-reference)"}}
+                           if c_error is None else {"error": c_error, "gen_seconds": gen_c})}
     json.dump({"lines": [entry], "load_seconds": load_s, "device": eng.device,
                "audit": audit_environment(probe_network=False), "note": "fear B/C fix run; A from previous run"},
               open(os.path.join(out_dir, "fear_fix_manifest.json"), "w", encoding="utf-8"),

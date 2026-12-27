@@ -50,6 +50,7 @@ jobs:
           cp work/output/tests/chatterbox/emotion_lab/fear_female_B_performed.wav "$RUNNER_TEMP/gen/" 2>/dev/null || true
           cp work/output/tests/chatterbox/emotion_lab/fear_female_C_selfref.wav "$RUNNER_TEMP/gen/" 2>/dev/null || true
           cp work/output/tests/chatterbox/emotion_lab/fear_fix_manifest.json "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          cp work/output/tests/chatterbox/emotion_lab/fear_progress.json "$RUNNER_TEMP/gen/" 2>/dev/null || true
           rm -rf emotion_lab
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
