@@ -84,7 +84,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f evc_results/stage1 evc_results/stage2 evc_results/comparison_all_emotions.wav evc_results/manifest.json evc_results/STAGE2_METRICS.md evc_results/run_stdout.txt evc_results/CRASH.txt 2>/dev/null || true
+          git add -f evc_results/stage1 evc_results/stage2 2>/dev/null || true
+          for f in evc_results/comparison_all_emotions.wav evc_results/manifest.json evc_results/STAGE2_METRICS.md evc_results/run_stdout.txt evc_results/CRASH.txt; do
+            if [ -f "$f" ]; then git add -f "$f"; fi
+          done
+          git status --short | head -25
           if git diff --cached --quiet; then
             echo "nothing new to commit"
           else
