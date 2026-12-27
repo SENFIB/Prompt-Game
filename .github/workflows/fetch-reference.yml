@@ -101,8 +101,15 @@ jobs:
           # Persian transcript
           try:
               from faster_whisper import WhisperModel
+              from scipy.signal import resample_poly
+              from math import gcd
               m = WhisperModel("small", device="cpu", compute_type="int8")
-              segs, info = m.transcribe(path, language="fa", beam_size=5, vad_filter=True)
+              a16, sr16 = sf.read(path, dtype="float32")
+              if a16.ndim > 1: a16 = a16.mean(axis=1)
+              if sr16 != 16000:
+                  g = gcd(sr16, 16000)
+                  a16 = resample_poly(a16, 16000//g, sr16//g).astype("float32")
+              segs, info = m.transcribe(a16, language="fa", beam_size=5, vad_filter=True)
               rows=[]
               for s_ in segs:
                   rows.append({"start":round(s_.start,2),"end":round(s_.end,2),"text":s_.text.strip()})
