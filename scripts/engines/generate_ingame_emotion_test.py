@@ -75,6 +75,20 @@ EDGE_LINES = [
     ]),
 ]
 
+# v4 (تأیید کاربر روی اولی): کمترین تغییر نسبت به اصل — تلفظ دقیق‌تر فقط با دیکشنری تلفظ پروژه
+# (چند کلمه کلیدی اعراب می‌گیرند، نه کل جمله) + حس فقط یکمی بیشتر. زن/مرد طبق نقش خط در dub_script.
+EDGE_LINES_V4 = [
+    ("pursuit_v4", "fa-IR-DilaraNeural", [
+        (PURSUIT, "+6%", "+3Hz", 0.0),
+    ]),
+    ("male_epic_urgent_v4", "fa-IR-FaridNeural", [
+        ("در تعقیب یه لامبورگینی زرد!", "+12%", "+4Hz", 0.0),
+    ]),
+    ("female_welcome_v4", "fa-IR-DilaraNeural", [
+        ("خوش اومدی کارآموز!", "+6%", "+3Hz", 0.0),
+    ]),
+]
+
 manifest = []
 
 
@@ -217,12 +231,60 @@ def run_edge():
         print(f"{suffix}: valid={entry.get('valid')} in {entry['gen_seconds']}s err={entry.get('error','')}", flush=True)
 
 
+def run_edge_v4():
+    ff = _ffmpeg()
+    tmp = os.path.join(OUT, "_edge_tmp")
+    os.makedirs(tmp, exist_ok=True)
+    try:
+        from engines import apply_pronunciation
+    except Exception:
+        def apply_pronunciation(t):
+            return t
+    for suffix, voice, segs in EDGE_LINES_V4:
+        out = os.path.join(OUT, suffix + ".wav")
+        entry = {"file": suffix + ".wav", "engine": "edge-v4-wholeline", "voice": voice}
+        if valid_wav(out):
+            entry["skipped_existing"] = True
+            manifest.append(entry); dump(); continue
+        t0 = time.time()
+        try:
+            chunks = []
+            sr = 24000
+            for i, (txt, rate, pitch, gap_before) in enumerate(segs):
+                mp3 = os.path.join(tmp, f"{suffix}_{i}.mp3")
+                wavseg = os.path.join(tmp, f"{suffix}_{i}.wav")
+                _edge_one(apply_pronunciation(txt), voice, rate, pitch, mp3)
+                subprocess.run([ff, "-y", "-v", "error", "-i", mp3, "-ar", "24000", "-ac", "1",
+                                "-c:a", "pcm_s16le", wavseg], check=True)
+                w = wave.open(wavseg, "rb")
+                sr = w.getframerate()
+                raw = w.readframes(w.getnframes()); w.close()
+                if gap_before > 0:
+                    chunks.append(b"\x00\x00" * int(sr * gap_before))
+                chunks.append(raw)
+            w = wave.open(out, "wb")
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+            for c in chunks:
+                w.writeframes(c)
+            w.close()
+            entry["valid"] = valid_wav(out)
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            entry["error"] = repr(e)[:400]
+            entry["valid"] = False
+        entry["gen_seconds"] = round(time.time() - t0, 1)
+        manifest.append(entry); dump()
+        print(f"{suffix}: valid={entry.get('valid')} in {entry['gen_seconds']}s err={entry.get('error','')}", flush=True)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     which = sys.argv[1] if len(sys.argv) > 1 else "both"
     if which in ("edge", "both"):
         try:
             run_edge()
+            run_edge_v4()
         except Exception as e:
             print(f"EDGE TRACK FAILED: {e!r}", flush=True)
             manifest.append({"file": "_edge_track", "error": repr(e)[:400]})
