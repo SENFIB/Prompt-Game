@@ -2,6 +2,13 @@ name: Chatterbox Persian real audio test
 
 on:
   workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/chatterbox-test.yml'
+      - 'scripts/engines/chatterbox_engine.py'
+      - 'scripts/engines/generate_chatterbox_samples.py'
+      - 'scripts/engines/generate_chatterbox_consistency.py'
 
 permissions:
   contents: write
