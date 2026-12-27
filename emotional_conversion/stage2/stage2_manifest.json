@@ -1,0 +1,179 @@
+{
+ "conversions": [
+  {
+   "file": "male_anger.wav",
+   "gender": "male",
+   "emotion": "anger",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_anger_male.wav",
+   "length_adjust": 0.92,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_extreme_anger.wav",
+   "gender": "male",
+   "emotion": "extreme_anger",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_extreme_anger_male.wav",
+   "length_adjust": 0.85,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_happiness.wav",
+   "gender": "male",
+   "emotion": "happiness",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_happiness_male.wav",
+   "length_adjust": 0.95,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_excitement.wav",
+   "gender": "male",
+   "emotion": "excitement",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_excitement_male.wav",
+   "length_adjust": 0.9,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_fear.wav",
+   "gender": "male",
+   "emotion": "fear",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_fear_male.wav",
+   "length_adjust": 1.0,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_anxiety.wav",
+   "gender": "male",
+   "emotion": "anxiety",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_anxiety_male.wav",
+   "length_adjust": 0.9,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_sadness.wav",
+   "gender": "male",
+   "emotion": "sadness",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_sadness_male.wav",
+   "length_adjust": 1.15,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_surprise.wav",
+   "gender": "male",
+   "emotion": "surprise",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_surprise_male.wav",
+   "length_adjust": 1.0,
+   "gen_seconds": 0.9,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_confidence.wav",
+   "gender": "male",
+   "emotion": "confidence",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_confidence_male.wav",
+   "length_adjust": 1.0,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "male_urgent_aggressive.wav",
+   "gender": "male",
+   "emotion": "urgent_aggressive",
+   "source_file": "source_neutral_male.wav",
+   "style_ref_file": "ref_urgent_aggressive_male.wav",
+   "length_adjust": 0.9,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "female_anger.wav",
+   "gender": "female",
+   "emotion": "anger",
+   "source_file": "source_neutral_female.wav",
+   "style_ref_file": "ref_anger_female.wav",
+   "length_adjust": 0.92,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "female_happiness.wav",
+   "gender": "female",
+   "emotion": "happiness",
+   "source_file": "source_neutral_female.wav",
+   "style_ref_file": "ref_happiness_female.wav",
+   "length_adjust": 0.95,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "female_fear.wav",
+   "gender": "female",
+   "emotion": "fear",
+   "source_file": "source_neutral_female.wav",
+   "style_ref_file": "ref_fear_female.wav",
+   "length_adjust": 1.0,
+   "gen_seconds": 1.1,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  },
+  {
+   "file": "female_sadness.wav",
+   "gender": "female",
+   "emotion": "sadness",
+   "source_file": "source_neutral_female.wav",
+   "style_ref_file": "ref_sadness_female.wav",
+   "length_adjust": 1.15,
+   "gen_seconds": 1.0,
+   "returncode": 2,
+   "error": "usage: inference_v2.py [-h] --source SOURCE --target TARGET [--output OUTPUT]\n                       [--diffusion-steps DIFFUSION_STEPS]\n                       [--length-adjust LENGTH_ADJUST] [--compile COMPILE]\n                       [--intelligibility-cfg-rate INTELLIGIBILITY_CFG_RATE]\n                       [--similarity-cfg-rate SIMILARITY_CFG_RATE]\n                       [--top-p TOP_P] [--temperature TEMPERATURE]\n                       [--repetition-penalty REPETITION_PENALTY]\n                       [--convert-style CONVERT_STYLE]\n                       [--anonymization-only ANONYMIZATION_ONLY]\n                       [--ar-checkpoint-path AR_CHECKPOINT_PATH]\n                       [--cfm-checkpoint-path CFM_CHECKPOINT_PATH]\ninference_v2.py: error: unrecognized arguments: --fp16 False\n",
+   "valid": false
+  }
+ ],
+ "settings": {
+  "model": "Seed-VC v2 (Plachtaa/seed-vc)",
+  "diffusion_steps": 25,
+  "intelligibility_cfg_rate": 0.7,
+  "similarity_cfg_rate": 0.7,
+  "convert_style": true
+ }
+}

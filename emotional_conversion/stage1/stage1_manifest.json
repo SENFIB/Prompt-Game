@@ -1,0 +1,306 @@
+{
+ "sources": [
+  {
+   "file": "source_neutral_male.wav",
+   "gender": "male",
+   "text": "مرکز، مرکز! مظنون مسلحه، همه عقب بکشید، عقب بکشید!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.45,
+    "cfg_weight": 0.5,
+    "temperature": 0.55
+   },
+   "gen_seconds": 50.7,
+   "duration_s": 4.66,
+   "sample_rate": 24000,
+   "rms": 0.1715,
+   "f0_median_hz": 84.8,
+   "valid": true
+  },
+  {
+   "file": "source_neutral_female.wav",
+   "gender": "female",
+   "text": "وای نه، باورم نمیشه! همه‌چیز خراب شد، حالا چی کار کنیم؟",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "settings": {
+    "exaggeration": 0.45,
+    "cfg_weight": 0.5,
+    "temperature": 0.55
+   },
+   "gen_seconds": 42.9,
+   "duration_s": 4.98,
+   "sample_rate": 24000,
+   "rms": 0.1949,
+   "f0_median_hz": 154.8,
+   "valid": true
+  }
+ ],
+ "refs": [
+  {
+   "file": "ref_anger_male.wav",
+   "gender": "male",
+   "emotion": "anger",
+   "text": "تو دروغ گفتی! همه‌چیز رو بهم ریختی، دیگه حرفی با تو ندارم!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.85,
+    "cfg_weight": 0.65,
+    "temperature": 0.75
+   },
+   "length_adjust_stage2": 0.92,
+   "gen_seconds": 41.0,
+   "duration_s": 4.1,
+   "sample_rate": 24000,
+   "rms": 0.1418,
+   "f0_median_hz": 87.1,
+   "valid": true
+  },
+  {
+   "file": "ref_extreme_anger_male.wav",
+   "gender": "male",
+   "emotion": "extreme_anger",
+   "text": "تو دروغ گفتی! همه‌چیز رو بهم ریختی، دیگه حرفی با تو ندارم!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.95,
+    "cfg_weight": 0.7,
+    "temperature": 0.8
+   },
+   "length_adjust_stage2": 0.85,
+   "gen_seconds": 39.9,
+   "duration_s": 4.06,
+   "sample_rate": 24000,
+   "rms": 0.1469,
+   "f0_median_hz": 82.5,
+   "valid": true
+  },
+  {
+   "file": "ref_happiness_male.wav",
+   "gender": "male",
+   "emotion": "happiness",
+   "text": "باورم نمیشه! انجامش دادیم! ما بردیم، بالاخره بردیم!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.8,
+    "cfg_weight": 0.65,
+    "temperature": 0.7
+   },
+   "length_adjust_stage2": 0.95,
+   "gen_seconds": 39.2,
+   "duration_s": 3.94,
+   "sample_rate": 24000,
+   "rms": 0.1723,
+   "f0_median_hz": 84.5,
+   "valid": true
+  },
+  {
+   "file": "ref_excitement_male.wav",
+   "gender": "male",
+   "emotion": "excitement",
+   "text": "آفرین! آفرین! چه تعقیب باورنکردنی‌ای بود، همه‌جا رو لرزوندیم!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.85,
+    "cfg_weight": 0.65,
+    "temperature": 0.75
+   },
+   "length_adjust_stage2": 0.9,
+   "gen_seconds": 46.6,
+   "duration_s": 4.94,
+   "sample_rate": 24000,
+   "rms": 0.189,
+   "f0_median_hz": 82.9,
+   "valid": true
+  },
+  {
+   "file": "ref_fear_male.wav",
+   "gender": "male",
+   "emotion": "fear",
+   "text": "نه... نه، لطفاً! اون داره میاد، باید فرار کنیم، همین الان!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.8,
+    "cfg_weight": 0.65,
+    "temperature": 0.8
+   },
+   "length_adjust_stage2": 1.0,
+   "gen_seconds": 41.4,
+   "duration_s": 4.26,
+   "sample_rate": 24000,
+   "rms": 0.1873,
+   "f0_median_hz": 86.5,
+   "valid": true
+  },
+  {
+   "file": "ref_anxiety_male.wav",
+   "gender": "male",
+   "emotion": "anxiety",
+   "text": "نمی‌دونم... نمی‌دونم چی کار کنم، قلبم داره از جا کنده میشه، سریع باش!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.75,
+    "cfg_weight": 0.65,
+    "temperature": 0.8
+   },
+   "length_adjust_stage2": 0.9,
+   "gen_seconds": 49.5,
+   "duration_s": 5.42,
+   "sample_rate": 24000,
+   "rms": 0.1624,
+   "f0_median_hz": 83.2,
+   "valid": true
+  },
+  {
+   "file": "ref_sadness_male.wav",
+   "gender": "male",
+   "emotion": "sadness",
+   "text": "من دیگه چیزی برای از دست دادن ندارم... همه‌چیز تموم شده...",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.6,
+    "temperature": 0.55
+   },
+   "length_adjust_stage2": 1.15,
+   "gen_seconds": 45.1,
+   "duration_s": 4.78,
+   "sample_rate": 24000,
+   "rms": 0.1628,
+   "f0_median_hz": 85.6,
+   "valid": true
+  },
+  {
+   "file": "ref_surprise_male.wav",
+   "gender": "male",
+   "emotion": "surprise",
+   "text": "چی؟! تو اینجا چی کار می‌کنی؟! این امکان نداره!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.75,
+    "cfg_weight": 0.65,
+    "temperature": 0.78
+   },
+   "length_adjust_stage2": 1.0,
+   "gen_seconds": 31.3,
+   "duration_s": 2.94,
+   "sample_rate": 24000,
+   "rms": 0.1657,
+   "f0_median_hz": 95.6,
+   "valid": true
+  },
+  {
+   "file": "ref_confidence_male.wav",
+   "gender": "male",
+   "emotion": "confidence",
+   "text": "تأیید فرماندهی، واحد اینترسپتور سر صحنه‌ست، من عقب‌نشینی می‌کنم.",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.6,
+    "temperature": 0.55
+   },
+   "length_adjust_stage2": 1.0,
+   "gen_seconds": 48.0,
+   "duration_s": 5.18,
+   "sample_rate": 24000,
+   "rms": 0.1575,
+   "f0_median_hz": 82.5,
+   "valid": true
+  },
+  {
+   "file": "ref_urgent_aggressive_male.wav",
+   "gender": "male",
+   "emotion": "urgent_aggressive",
+   "text": "مرکز، مرکز! مظنون مسلحه، همه عقب بکشید! عقب بکشید!",
+   "reference_file": "samples/03_medghalchi_epic.wav",
+   "settings": {
+    "exaggeration": 0.8,
+    "cfg_weight": 0.65,
+    "temperature": 0.7
+   },
+   "length_adjust_stage2": 0.9,
+   "gen_seconds": 47.2,
+   "duration_s": 5.06,
+   "sample_rate": 24000,
+   "rms": 0.1594,
+   "f0_median_hz": 85.4,
+   "valid": true
+  },
+  {
+   "file": "ref_anger_female.wav",
+   "gender": "female",
+   "emotion": "anger",
+   "text": "تو دروغ گفتی! همه‌چیز رو بهم ریختی، دیگه حرفی با تو ندارم!",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "settings": {
+    "exaggeration": 0.85,
+    "cfg_weight": 0.65,
+    "temperature": 0.75
+   },
+   "length_adjust_stage2": 0.92,
+   "gen_seconds": 39.4,
+   "duration_s": 4.26,
+   "sample_rate": 24000,
+   "rms": 0.1837,
+   "f0_median_hz": 158.9,
+   "valid": true
+  },
+  {
+   "file": "ref_happiness_female.wav",
+   "gender": "female",
+   "emotion": "happiness",
+   "text": "باورم نمیشه! انجامش دادیم! ما بردیم، بالاخره بردیم!",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "settings": {
+    "exaggeration": 0.8,
+    "cfg_weight": 0.65,
+    "temperature": 0.7
+   },
+   "length_adjust_stage2": 0.95,
+   "gen_seconds": 40.5,
+   "duration_s": 4.5,
+   "sample_rate": 24000,
+   "rms": 0.2184,
+   "f0_median_hz": 157.9,
+   "valid": true
+  },
+  {
+   "file": "ref_fear_female.wav",
+   "gender": "female",
+   "emotion": "fear",
+   "text": "نه... نه، لطفاً! اون داره میاد، باید فرار کنیم، همین الان!",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "settings": {
+    "exaggeration": 0.8,
+    "cfg_weight": 0.65,
+    "temperature": 0.8
+   },
+   "length_adjust_stage2": 1.0,
+   "gen_seconds": 38.7,
+   "duration_s": 4.26,
+   "sample_rate": 24000,
+   "rms": 0.2081,
+   "f0_median_hz": 143.7,
+   "valid": true
+  },
+  {
+   "file": "ref_sadness_female.wav",
+   "gender": "female",
+   "emotion": "sadness",
+   "text": "من دیگه چیزی برای از دست دادن ندارم... همه‌چیز تموم شده...",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "settings": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.6,
+    "temperature": 0.55
+   },
+   "length_adjust_stage2": 1.15,
+   "gen_seconds": 38.6,
+   "duration_s": 4.14,
+   "sample_rate": 24000,
+   "rms": 0.2035,
+   "f0_median_hz": 153.8,
+   "valid": true
+  }
+ ]
+}
