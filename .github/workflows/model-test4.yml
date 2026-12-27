@@ -31,7 +31,7 @@ jobs:
       - name: Install light pocket-ONNX stack (no torch; f5-tts install failed in run 52111192445)
         run: |
           python -m pip install --upgrade pip
-          python -m pip install onnxruntime numpy scipy soundfile sentencepiece librosa huggingface_hub
+          python -m pip install onnxruntime numpy scipy soundfile sentencepiece librosa huggingface_hub typer
 
       - name: Run new-model cast test (Sokhan-goo + pocket-tts-farsi-v2)
         env:
