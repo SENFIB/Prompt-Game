@@ -5,3 +5,9 @@ dropbox/
 *.onnx
 *.onnx.json
 __pycache__/
+.env
+.env.*
+!.env.example
+*api_key*
+*.safetensors
+models/chatterbox_persian_expressive/Chatterbox-Persian-Expressive/

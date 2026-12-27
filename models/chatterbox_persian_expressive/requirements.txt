@@ -1,0 +1,7 @@
+chatterbox-tts
+safetensors
+soundfile
+numpy
+transformers
+sentencepiece
+num2fawords

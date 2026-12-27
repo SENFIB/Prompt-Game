@@ -1,0 +1,29 @@
+{
+  "source_repo": "https://huggingface.co/ramin-mahmoodi/Chatterbox-Persian-Expressive",
+  "source_commit": "db2ce3243b6e93af0b3e44bda1287cb530731a24",
+  "license": "MIT (Copyright (c) 2026 Ramin Mahmoodi) — redistribution permitted with copyright + permission notice retained",
+  "license_history": "Author changed license from CC-BY-NC-4.0 to MIT (commit db2ce32); base model ResembleAI/chatterbox is also MIT",
+  "unique_storage_bytes": 2152239188,
+  "nominal_total_bytes_including_duplicate_weights_name": 4290189304,
+  "notes": [
+    "t3_fa_expressive.safetensors and t3_fa_commercial_mit.safetensors are the SAME blob (identical sha256) — download once, copy.",
+    "Text files downloaded+f fetched in this environment and verified byte-exact via git blob sha1 against HF API, except persian_tts_engine.py (fetched transcription differs by 13 bytes; exact bytes come from the download script).",
+    "Binary files (weights + sample wavs) could not be downloaded in this sandbox (huggingface.co is network-blocked here: curl/git = 000/TLS fail). The included PowerShell script (no Python needed) downloads them on Windows and verifies size + sha256."
+  ],
+  "files": [
+    {"path": ".gitattributes", "size": 1932, "sha256": null, "blob": "aeffe821d6ce89657b0aef34af35ac9e68c328cf", "status": "pending-script-download"},
+    {"path": "LICENSE", "size": 1071, "sha256": null, "blob": "233424130e73c98f745cc5ad69aa82fc0a16c30d", "status": "verified-byte-exact"},
+    {"path": "README.md", "size": 9627, "sha256": null, "blob": "498d3938911219de154f4c3a37a4806a4eb45b06", "status": "verified-byte-exact"},
+    {"path": "persian_tts_engine.py", "size": 13425, "sha256": null, "blob": "6a7a576cddb5460c21aeb2c870fbecd129dcb510", "status": "fetched-copy-13438B-blob-mismatch-exact-via-script"},
+    {"path": "requirements.txt", "size": 82, "sha256": null, "blob": "0fcf03ead1ace3729b898c1e03249a8dabc14b6a", "status": "verified-byte-exact"},
+    {"path": "samples/samples_manifest.json", "size": 4921, "sha256": null, "blob": "e6cb2f8868a8f866ad4c0af06d70fda964346463", "status": "verified-byte-exact"},
+    {"path": "samples/01_mana_cinema.wav", "size": 450766, "sha256": "fa5e41c2185283833f09fb7d84888a3a2b62bb4eef06e0069138205ffc51adeb", "status": "pending-script-download"},
+    {"path": "samples/02_tahami_long_ezafe.wav", "size": 1430956, "sha256": "486bc585d2e074a01df76efa70b5b662fa324e87e98046d2e29393835b3348f3", "status": "pending-script-download"},
+    {"path": "samples/03_medghalchi_epic.wav", "size": 447352, "sha256": "e527c9011d01a469a236ae0201da9e5f9ff3686be84dfde7862c2a758cb4ed4b", "status": "pending-script-download"},
+    {"path": "samples/04_yakideh_drama.wav", "size": 345400, "sha256": "c1815cc540024f1fce834bbf97eb1523983895852f450b66f1a1e01e6e86737e", "status": "pending-script-download"},
+    {"path": "samples/05_shokoofandeh_expressive.wav", "size": 401028, "sha256": "b192d443fbf458316b5456b85bdd9057d17ab4fe5e98904821a9dc009c08c083", "status": "pending-script-download"},
+    {"path": "samples/06_conversational_numbers.wav", "size": 452622, "sha256": "6c5af2cb9c8110ae9e54edf48eb018fa16c148845a0c59bfd872cb62dffa1ef3", "status": "pending-script-download"},
+    {"path": "t3_fa_expressive.safetensors", "size": 2143989752, "sha256": "6afe503b1b1202633ecaa3bc931358c26769d3532775cd4df1020ff014e53847", "status": "pending-script-download"},
+    {"path": "t3_fa_commercial_mit.safetensors", "size": 2143989752, "sha256": "6afe503b1b1202633ecaa3bc931358c26769d3532775cd4df1020ff014e53847", "status": "same-blob-copy-of-expressive", "duplicate_of": "t3_fa_expressive.safetensors"}
+  ]
+}
