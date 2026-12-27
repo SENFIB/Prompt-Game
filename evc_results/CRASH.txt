@@ -4,6 +4,29 @@ Traceback (most recent call last):
   File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 282, in main_inner
     pipe, save_audio = load_vevo()
                        ^^^^^^^^^^^
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 197, in load_vevo
-    from torch.jit import script as _jit_script
-ImportError: cannot import name 'script' from 'torch.jit' (/tmp/venv_vevo/lib/python3.11/site-packages/torch/jit/__init__.py)
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 217, in load_vevo
+    pipe = VevoInferencePipeline(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 201, in __init__
+    self.fmt_model = load_checkpoint(
+                     ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 125, in load_checkpoint
+    model = build_model_func(cfg, device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 94, in build_fmt_model
+    model = FlowMatchingTransformer(cfg=cfg.model.flow_matching_transformer)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/fmt_model.py", line 99, in __init__
+    self.diff_estimator = DiffLlama(
+                          ^^^^^^^^^^
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py", line 331, in __init__
+    [
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py", line 332, in <listcomp>
+    LlamaNARDecoderLayer(
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py", line 251, in __init__
+    self.self_attn = OldLlamaAttention(config=config, layer_idx=layer_idx)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py", line 106, in __init__
+    self.rotary_emb = LlamaRotaryEmbedding(config=self.config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LlamaRotaryEmbedding.__init__() got an unexpected keyword argument 'config'
