@@ -94,15 +94,15 @@ def main():
                   open(mpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     for gender, emotion, ref_fn, ladj in CONVERSIONS:
-        src = os.path.join(args.stage1_dir, f"source_neutral_{gender}.wav")
-        ref = os.path.join(args.stage1_dir, ref_fn)
+        src = os.path.abspath(os.path.join(args.stage1_dir, f"source_neutral_{gender}.wav"))
+        ref = os.path.abspath(os.path.join(args.stage1_dir, ref_fn))
         if not os.path.exists(ref):
             alt = ref[:-4] + "_t10.wav"
             if os.path.exists(alt):
                 ref = alt
         out_name = f"{gender}_{emotion}.wav"
         out_wav = os.path.join(args.out_dir, out_name)
-        tmp_out = os.path.join(args.out_dir, f"_tmp_{gender}_{emotion}")
+        tmp_out = os.path.abspath(os.path.join(args.out_dir, f"_tmp_{gender}_{emotion}"))
         os.makedirs(tmp_out, exist_ok=True)
         cmd = [sys.executable, script,
                "--source", src, "--target", ref, "--output", tmp_out,
