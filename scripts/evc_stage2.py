@@ -191,7 +191,12 @@ def load_vevo():
     os.chdir(AMPHION)
     sys.path.insert(0, str(AMPHION))
     import torch
-    import torch.jit  # explicit: torch 2.0.1 lazy attr access broke @torch.jit.script in utils/util.py
+    import torch.jit  # explicit submodule load
+    log("torch file:", getattr(torch, "__file__", "?"), "| jit.script:", hasattr(torch.jit, "script"))
+    if not hasattr(torch.jit, "script"):
+        from torch.jit import script as _jit_script
+        torch.jit.script = _jit_script
+        log("patched torch.jit.script")
     from huggingface_hub import snapshot_download
     from models.vc.vevo.vevo_utils import VevoInferencePipeline, save_audio
 
