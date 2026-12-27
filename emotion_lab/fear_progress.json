@@ -1,0 +1,39 @@
+{
+ "stage": "B_done",
+ "b_stats": {
+  "duration_s": 7.87,
+  "sample_rate": 24000,
+  "rms": 0.169,
+  "peak": 0.89,
+  "f0_median_hz": 141.2,
+  "valid": true
+ },
+ "segments": [
+  {
+   "phrase": "نه... نه،",
+   "exaggeration": 0.5,
+   "status": "ok"
+  },
+  {
+   "phrase": "لطفاً!",
+   "exaggeration": 0.575,
+   "status": "ok"
+  },
+  {
+   "phrase": "اون داره میاد،",
+   "exaggeration": 0.65,
+   "status": "ok"
+  },
+  {
+   "phrase": "باید فرار کنیم،",
+   "exaggeration": 0.725,
+   "status": "ok"
+  },
+  {
+   "phrase": "همین الان!",
+   "exaggeration": 0.8,
+   "status": "ok"
+  }
+ ],
+ "gen_b_seconds": 64.1
+}

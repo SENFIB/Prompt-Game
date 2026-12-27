@@ -1,0 +1,93 @@
+{
+ "lines": [
+  {
+   "line": "fear_female",
+   "text": "نه... نه، لطفاً! اون داره میاد، باید فرار کنیم، همین الان!",
+   "emotion": "fear_panic",
+   "reference_file": "samples/05_shokoofandeh_expressive.wav",
+   "phrases": [
+    "نه... نه،",
+    "لطفاً!",
+    "اون داره میاد،",
+    "باید فرار کنیم،",
+    "همین الان!"
+   ],
+   "segments": [
+    {
+     "phrase": "نه... نه،",
+     "exaggeration": 0.5,
+     "status": "ok"
+    },
+    {
+     "phrase": "لطفاً!",
+     "exaggeration": 0.575,
+     "status": "ok"
+    },
+    {
+     "phrase": "اون داره میاد،",
+     "exaggeration": 0.65,
+     "status": "ok"
+    },
+    {
+     "phrase": "باید فرار کنیم،",
+     "exaggeration": 0.725,
+     "status": "ok"
+    },
+    {
+     "phrase": "همین الان!",
+     "exaggeration": 0.8,
+     "status": "ok"
+    }
+   ],
+   "B_performed": {
+    "duration_s": 7.87,
+    "sample_rate": 24000,
+    "rms": 0.169,
+    "peak": 0.89,
+    "f0_median_hz": 141.2,
+    "valid": true,
+    "gen_seconds": 64.1,
+    "settings": {
+     "arc_exaggeration": [
+      0.5,
+      0.575,
+      0.65,
+      0.725,
+      0.8
+     ],
+     "cfg_weight": 0.65,
+     "temperature": 0.8
+    }
+   },
+   "C_selfref": {
+    "duration_s": 4.74,
+    "sample_rate": 24000,
+    "rms": 0.1947,
+    "peak": 1.0,
+    "f0_median_hz": 139.5,
+    "valid": true,
+    "gen_seconds": 22.6,
+    "settings": {
+     "exaggeration": 0.65,
+     "cfg_weight": 0.75,
+     "temperature": 0.7,
+     "reference": "B_performed output (emotional self-reference)"
+    }
+   }
+  }
+ ],
+ "load_seconds": 44.2,
+ "device": "cpu",
+ "audit": {
+  "python": "3.11.18",
+  "torch": "2.6.0+cpu",
+  "cuda_available": false,
+  "cuda_device": null,
+  "chatterbox": "installed",
+  "ram_gb": 16.5,
+  "disk_free_gb": 88.0,
+  "hf_token_env_set": false,
+  "hf_home": "~/.cache/huggingface"
+ },
+ "note": "fear B/C fix run; A from previous run"
+}
