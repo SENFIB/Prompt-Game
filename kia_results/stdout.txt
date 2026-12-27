@@ -2,30 +2,55 @@ package API synthesize sig: (self, ipa: 'str', *, reference_audio: 'str | Path',
 convert sig: (self, text: 'str', *, max_new_tokens: 'int' = 512) -> 'str'
 loading G2P (PersianTextToIPA) ...
 G2P ready
-ref_ipa: 
+ipa[ref:orig] len=0 :: ''
+ipa[ref:nopunct] len=0 :: ''
+ipa-test 'سلام، خوبی؟' -> ''
+ipa-test 'مرکز' -> ''
+ipa-test 'سلام' -> ''
+ref_ipa final: ''
 loading PersianIPAToSpeechF5 ...
-FATAL ImportError("cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_kia/lib/python3.11/site-packages/huggingface_hub/errors.py)")
-Traceback (most recent call last):
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/kia_clone.py", line 52, in main
-    tts = PersianIPAToSpeechF5(device="cpu")
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 44, in __init__
-    from f5_tts.api import F5TTS
-  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/api.py", line 11, in <module>
-    from f5_tts.infer.utils_infer import (
-  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/infer/utils_infer.py", line 31, in <module>
-    from f5_tts.model import CFM
-  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/model/__init__.py", line 5, in <module>
-    from f5_tts.model.trainer import Trainer
-  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/model/trainer.py", line 19, in <module>
-    from f5_tts.model.dataset import DynamicBatchSampler, collate_fn
-  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/model/dataset.py", line 7, in <module>
-    from datasets import Dataset as Dataset_
-  File "/tmp/venv_kia/lib/python3.11/site-packages/datasets/__init__.py", line 17, in <module>
-    from .arrow_dataset import Column, Dataset
-  File "/tmp/venv_kia/lib/python3.11/site-packages/datasets/arrow_dataset.py", line 74, in <module>
-    from huggingface_hub.errors import BucketNotFoundError
-ImportError: cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_kia/lib/python3.11/site-packages/huggingface_hub/errors.py)
+Download Vocos from huggingface charactr/vocos-mel-24khz
 
-[0;93m2026-12-27 20:02:22.857121125 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-ASR seg1_ref: F1=0.684 :: مرکلز! مظنون از جاده منحرف شده و داره بدون کنسول رانندگی می کنه. سرخواست نیروی کومکی برای تقیب دارم.
+vocab :  /home/runner/.cache/huggingface/hub/models--KiaBush--Persian-IPA-to-Speech-F5/snapshots/3715d1ecb7429708a5b7aadffe41671dd2c6f60c/vocab.txt
+token :  custom
+model :  /home/runner/.cache/huggingface/hub/models--KiaBush--Persian-IPA-to-Speech-F5/snapshots/3715d1ecb7429708a5b7aadffe41671dd2c6f60c/model.safetensors 
+
+TTS ready
+ipa[L1:orig] len=0 :: ''
+ipa[L1:nopunct] len=0 :: ''
+ipa-test 'سلام، خوبی؟' -> ''
+ipa-test 'مرکز' -> ''
+ipa-test 'سلام' -> ''
+L1 ipa final: ''
+L1 synthesizing -> /home/runner/work/Prompt-Game/Prompt-Game/kia_results/kia_L1.wav
+L1 FAILED ValueError('IPA input cannot be empty.')
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/kia_clone.py", line 85, in main
+    tts.synthesize(ipa, reference_audio=os.path.abspath(REF),
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 90, in synthesize
+    ipa = normalize_ipa(ipa)
+          ^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 21, in normalize_ipa
+    raise ValueError("IPA input cannot be empty.")
+ValueError: IPA input cannot be empty.
+
+ipa[L2:orig] len=0 :: ''
+ipa[L2:nopunct] len=0 :: ''
+ipa-test 'سلام، خوبی؟' -> ''
+ipa-test 'مرکز' -> ''
+ipa-test 'سلام' -> ''
+L2 ipa final: ''
+L2 synthesizing -> /home/runner/work/Prompt-Game/Prompt-Game/kia_results/kia_L2.wav
+L2 FAILED ValueError('IPA input cannot be empty.')
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/kia_clone.py", line 85, in main
+    tts.synthesize(ipa, reference_audio=os.path.abspath(REF),
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 90, in synthesize
+    ipa = normalize_ipa(ipa)
+          ^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 21, in normalize_ipa
+    raise ValueError("IPA input cannot be empty.")
+ValueError: IPA input cannot be empty.
+
+[0;93m2026-12-27 20:08:37.651841279 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ASR seg1_ref: F1=0.632 :: مرکلز! مظنون از جاد منحرف شده و داره بدون کنسول رانندگی می کنه. سرخواست نیروی کومکی برای تقییب دارم.

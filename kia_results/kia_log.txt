@@ -28,3 +28,52 @@ Traceback (most recent call last):
 ImportError: cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_kia/lib/python3.11/site-packages/huggingface_hub/errors.py)
 
 ASR seg1_ref: F1=0.684 :: مرکلز! مظنون از جاده منحرف شده و داره بدون کنسول رانندگی می کنه. سرخواست نیروی کومکی برای تقیب دارم.
+package API synthesize sig: (self, ipa: 'str', *, reference_audio: 'str | Path', reference_ipa: 'str', output: 'str | Path' = 'outputs/output.wav', nfe_step: 'int' = 32, speed: 'float' = 1.0, seed: 'int | None' = None, remove_silence: 'bool' = False, verbose: 'bool' = True) -> 'Path'
+convert sig: (self, text: 'str', *, max_new_tokens: 'int' = 512) -> 'str'
+loading G2P (PersianTextToIPA) ...
+G2P ready
+ipa[ref:orig] len=0 :: ''
+ipa[ref:nopunct] len=0 :: ''
+ipa-test 'سلام، خوبی؟' -> ''
+ipa-test 'مرکز' -> ''
+ipa-test 'سلام' -> ''
+ref_ipa final: ''
+loading PersianIPAToSpeechF5 ...
+TTS ready
+ipa[L1:orig] len=0 :: ''
+ipa[L1:nopunct] len=0 :: ''
+ipa-test 'سلام، خوبی؟' -> ''
+ipa-test 'مرکز' -> ''
+ipa-test 'سلام' -> ''
+L1 ipa final: ''
+L1 synthesizing -> /home/runner/work/Prompt-Game/Prompt-Game/kia_results/kia_L1.wav
+L1 FAILED ValueError('IPA input cannot be empty.')
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/kia_clone.py", line 85, in main
+    tts.synthesize(ipa, reference_audio=os.path.abspath(REF),
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 90, in synthesize
+    ipa = normalize_ipa(ipa)
+          ^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 21, in normalize_ipa
+    raise ValueError("IPA input cannot be empty.")
+ValueError: IPA input cannot be empty.
+
+ipa[L2:orig] len=0 :: ''
+ipa[L2:nopunct] len=0 :: ''
+ipa-test 'سلام، خوبی؟' -> ''
+ipa-test 'مرکز' -> ''
+ipa-test 'سلام' -> ''
+L2 ipa final: ''
+L2 synthesizing -> /home/runner/work/Prompt-Game/Prompt-Game/kia_results/kia_L2.wav
+L2 FAILED ValueError('IPA input cannot be empty.')
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/kia_clone.py", line 85, in main
+    tts.synthesize(ipa, reference_audio=os.path.abspath(REF),
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 90, in synthesize
+    ipa = normalize_ipa(ipa)
+          ^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 21, in normalize_ipa
+    raise ValueError("IPA input cannot be empty.")
+ValueError: IPA input cannot be empty.
+
+ASR seg1_ref: F1=0.632 :: مرکلز! مظنون از جاد منحرف شده و داره بدون کنسول رانندگی می کنه. سرخواست نیروی کومکی برای تقییب دارم.
