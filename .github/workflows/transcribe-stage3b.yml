@@ -1,0 +1,47 @@
+name: Transcribe FC27 Stage3b segments (EN)
+
+on:
+  workflow_dispatch:
+    inputs:
+      zip_url:
+        description: "Direct Dropbox download URL (dl=1) of FC27_Stage3b_Decoded_WAVs.zip"
+        required: true
+        type: string
+      model:
+        description: "faster-whisper model"
+        required: false
+        default: "small.en"
+        type: string
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install faster-whisper
+        run: |
+          python -m pip install --upgrade pip
+          pip install faster-whisper
+      - name: Download decoded WAVs zip
+        env:
+          ZIP_URL: ${{ inputs.zip_url }}
+        run: |
+          curl -L --fail --retry 3 -o stage3b_wavs.zip "$ZIP_URL"
+          ls -lh stage3b_wavs.zip
+          python -c "import zipfile; zipfile.ZipFile('stage3b_wavs.zip').extractall('wavs')"
+          ls wavs | head; ls wavs/*.wav | wc -l
+      - name: Transcribe
+        env:
+          TOKENIZERS_PARALLELISM: "false"
+        run: |
+          python scripts/transcribe_segments.py wavs --out-dir transcript_out --model "${{ inputs.model }}"
+          ls -lh transcript_out; head -5 transcript_out/segments_transcript_en.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fc27-stage3b-transcript-en
+          path: transcript_out/
+          retention-days: 14
