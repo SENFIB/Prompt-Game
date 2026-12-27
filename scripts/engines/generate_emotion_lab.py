@@ -120,6 +120,10 @@ def norm_peak(x, target=0.89):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--lines", default="", help="comma-separated line keys to run (default: all)")
+    args = ap.parse_args()
     from chatterbox_engine import ChatterboxPersianEngine, HF_REPO, audit_environment
     from huggingface_hub import hf_hub_download
     import soundfile as sf
@@ -146,59 +150,70 @@ def main():
     print(f"model loaded device={eng.device} in {load_s}s")
 
     manifest = []
-    for key, text, rf, emotion, base_exag, arc0, arc1, temp_b, pscale in LINES:
-        ref = refs[rf]
-        phrases = split_phrases(text)
-        n = max(len(phrases), 1)
-        # ---- A: baseline تک‌پاس ----
-        out_a = os.path.join(out_dir, f"{key}_A_baseline.wav")
-        t1 = time.time()
-        eng.synthesize(text, out_a, reference_wav=ref, exaggeration=base_exag,
-                       cfg_weight=0.50, temperature=0.60)
-        gen_a = round(time.time() - t1, 1)
-        # ---- B: اجراشده بخش‌بندی‌شده با قوس شدت + مکث ----
-        out_b = os.path.join(out_dir, f"{key}_B_performed.wav")
-        t1 = time.time()
-        chunks = []
-        for i, ph in enumerate(phrases):
-            frac = (i / (n - 1)) if n > 1 else 1.0
-            exag = round(arc0 + (arc1 - arc0) * frac, 3)
-            tmp_wav = out_b[:-4] + f"_seg{i}.wav"
-            eng.synthesize(ph, tmp_wav, reference_wav=ref, exaggeration=exag,
-                           cfg_weight=0.65, temperature=temp_b)
-            seg, sr = sf.read(tmp_wav)
-            if seg.ndim > 1:
-                seg = seg[:, 0]
-            chunks.append(norm_peak(seg.astype("float32")))
-            if i < n - 1:
-                chunks.append(np.zeros(int(pause_after(ph, pscale) * sr), dtype="float32"))
-            os.remove(tmp_wav)
-        mix = np.concatenate(chunks) if chunks else np.zeros(0, dtype="float32")
-        sf.write(out_b, norm_peak(mix), 24000, subtype="PCM_16")
-        gen_b = round(time.time() - t1, 1)
-        entry = {"line": key, "text": text, "emotion": emotion, "reference_file": rf,
-                 "phrases": phrases,
-                 "A_baseline": {**stats(out_a), "gen_seconds": gen_a,
-                                "settings": {"exaggeration": base_exag, "cfg_weight": 0.50,
-                                             "temperature": 0.60}},
-                 "B_performed": {**stats(out_b), "gen_seconds": gen_b,
-                                 "settings": {"arc_exaggeration": [round(arc0 + (arc1 - arc0) * (i / (n - 1)) if n > 1 else arc1, 3) for i in range(n)],
-                                              "cfg_weight": 0.65, "temperature": temp_b,
-                                              "pause_scale": pscale}}}
-        # ---- C: رفرنس احساسی خودصدا (خشم/ترس) ----
-        if key in SELF_REF_KEYS:
-            out_c = os.path.join(out_dir, f"{key}_C_selfref.wav")
+    todo = [l for l in LINES if not args.lines or l[0] in args.lines.split(",")]
+    for key, text, rf, emotion, base_exag, arc0, arc1, temp_b, pscale in todo:
+        try:
+            ref = refs[rf]
+            phrases = split_phrases(text)
+            n = max(len(phrases), 1)
+            # ---- A: baseline تک‌پاس ----
+            out_a = os.path.join(out_dir, f"{key}_A_baseline.wav")
             t1 = time.time()
-            eng.synthesize(text, out_c, reference_wav=out_b, exaggeration=0.65,
-                           cfg_weight=0.75, temperature=0.70)
-            entry["C_selfref"] = {**stats(out_c), "gen_seconds": round(time.time() - t1, 1),
-                                  "settings": {"exaggeration": 0.65, "cfg_weight": 0.75,
-                                               "temperature": 0.70,
-                                               "reference": "B_performed output (emotional self-reference)"}}
-        manifest.append(entry)
-        print(f"OK {key}: A dur={entry['A_baseline']['duration_s']}s gen={gen_a}s | "
-              f"B dur={entry['B_performed']['duration_s']}s gen={gen_b}s"
-              + (f" | C dur={entry['C_selfref']['duration_s']}s" if "C_selfref" in entry else ""))
+            eng.synthesize(text, out_a, reference_wav=ref, exaggeration=base_exag,
+                           cfg_weight=0.50, temperature=0.60)
+            gen_a = round(time.time() - t1, 1)
+            print(f"  {key} A done gen={gen_a}s", flush=True)
+            # ---- B: اجراشده بخش‌بندی‌شده با قوس شدت + مکث ----
+            out_b = os.path.join(out_dir, f"{key}_B_performed.wav")
+            t1 = time.time()
+            chunks = []
+            for i, ph in enumerate(phrases):
+                frac = (i / (n - 1)) if n > 1 else 1.0
+                exag = round(arc0 + (arc1 - arc0) * frac, 3)
+                tmp_wav = out_b[:-4] + f"_seg{i}.wav"
+                print(f"  {key} B seg{i}/{n} exag={exag} text={ph!r}", flush=True)
+                eng.synthesize(ph, tmp_wav, reference_wav=ref, exaggeration=exag,
+                               cfg_weight=0.65, temperature=temp_b)
+                seg, sr = sf.read(tmp_wav)
+                if seg.ndim > 1:
+                    seg = seg[:, 0]
+                if len(seg) == 0:
+                    seg = np.zeros(int(0.2 * sr), dtype="float32")
+                chunks.append(norm_peak(seg.astype("float32")))
+                if i < n - 1:
+                    chunks.append(np.zeros(int(pause_after(ph, pscale) * sr), dtype="float32"))
+                os.remove(tmp_wav)
+            mix = np.concatenate(chunks) if chunks else np.zeros(0, dtype="float32")
+            sf.write(out_b, norm_peak(mix), 24000, subtype="PCM_16")
+            gen_b = round(time.time() - t1, 1)
+            entry = {"line": key, "text": text, "emotion": emotion, "reference_file": rf,
+                     "phrases": phrases,
+                     "A_baseline": {**stats(out_a), "gen_seconds": gen_a,
+                                    "settings": {"exaggeration": base_exag, "cfg_weight": 0.50,
+                                                 "temperature": 0.60}},
+                     "B_performed": {**stats(out_b), "gen_seconds": gen_b,
+                                     "settings": {"arc_exaggeration": [round(arc0 + (arc1 - arc0) * (i / (n - 1)) if n > 1 else arc1, 3) for i in range(n)],
+                                                  "cfg_weight": 0.65, "temperature": temp_b,
+                                                  "pause_scale": pscale}}}
+            # ---- C: رفرنس احساسی خودصدا (خشم/ترس) ----
+            if key in SELF_REF_KEYS:
+                out_c = os.path.join(out_dir, f"{key}_C_selfref.wav")
+                t1 = time.time()
+                eng.synthesize(text, out_c, reference_wav=out_b, exaggeration=0.65,
+                               cfg_weight=0.75, temperature=0.70)
+                entry["C_selfref"] = {**stats(out_c), "gen_seconds": round(time.time() - t1, 1),
+                                      "settings": {"exaggeration": 0.65, "cfg_weight": 0.75,
+                                                   "temperature": 0.70,
+                                                   "reference": "B_performed output (emotional self-reference)"}}
+            manifest.append(entry)
+            print(f"OK {key}: A dur={entry['A_baseline']['duration_s']}s gen={gen_a}s | "
+                  f"B dur={entry['B_performed']['duration_s']}s gen={gen_b}s"
+                  + (f" | C dur={entry['C_selfref']['duration_s']}s" if "C_selfref" in entry else ""), flush=True)
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            manifest.append({"line": key, "error": repr(e)})
+            print(f"FAILED {key}: {e!r}", flush=True)
         json.dump({"lines": manifest, "load_seconds": load_s, "device": eng.device,
                    "audit": audit_environment(probe_network=False)},
                   open(os.path.join(out_dir, "emotion_lab_manifest.json"), "w", encoding="utf-8"),
