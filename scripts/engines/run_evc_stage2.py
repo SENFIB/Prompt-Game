@@ -72,21 +72,33 @@ def stats(path):
             "valid": info.frames > 0 and rms > 0.001}
 
 
-def load_wrapper(seedvc_dir):
+def load_wrapper(seedvc_dir, boot_path=None):
     import torch
     import yaml
+
+    def log(msg):
+        print(msg, flush=True)
+        if boot_path:
+            with open(boot_path, "a", encoding="utf-8") as bf:
+                bf.write(msg + "\n")
+
     sys.path.insert(0, seedvc_dir)
     os.chdir(seedvc_dir)
     from hydra.utils import instantiate
     from omegaconf import DictConfig
+    log("load: instantiate cfg...")
     cfg = DictConfig(yaml.safe_load(open("configs/v2/vc_wrapper.yaml", encoding="utf-8")))
     wrapper = instantiate(cfg)
+    log("load: instantiate done; load_checkpoints (HF download)...")
     wrapper.load_checkpoints(ar_checkpoint_path=None, cfm_checkpoint_path=None)
+    log("load: checkpoints done; to(cpu)...")
     device = torch.device("cpu")
     wrapper.to(device)
     wrapper.eval()
+    log("load: setup_ar_caches fp16...")
     wrapper.setup_ar_caches(max_batch_size=1, max_seq_len=4096,
-                            dtype=torch.float32, device=device)
+                            dtype=torch.float16, device=device)
+    log("load: wrapper ready")
     return wrapper, device
 
 
@@ -124,12 +136,12 @@ def main():
                                 "diffusion_steps": DIFFUSION_STEPS,
                                 "intelligibility_cfg_rate": INTELL_CFG,
                                 "similarity_cfg_rate": SIM_CFG, "convert_style": True,
-                                "dtype": "float32 (CPU)"}},
+                                "dtype": "float16 (CPU, as upstream inference_v2)"}},
                   open(mpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     t0 = time.time()
     try:
-        wrapper, device = load_wrapper(os.path.abspath(args.seedvc_dir))
+        wrapper, device = load_wrapper(os.path.abspath(args.seedvc_dir), boot_path)
     except Exception as e:
         import traceback
         traceback.print_exc()
@@ -148,6 +160,12 @@ def main():
             ref = ref[:-4] + "_t10.wav"
         out_name = f"{gender}_{emotion}.wav"
         out_wav = os.path.join(args.out_dir, out_name)
+        if os.path.exists(out_wav) and os.path.getsize(out_wav) > 8000:
+            manifest.append({"file": out_name, "gender": gender, "emotion": emotion,
+                             "skipped_existing": True})
+            dump()
+            print("SKIP existing " + out_name, flush=True)
+            continue
         entry = {"file": out_name, "gender": gender, "emotion": emotion,
                  "source_file": os.path.basename(src), "style_ref_file": os.path.basename(ref),
                  "length_adjust": ladj}
@@ -162,7 +180,7 @@ def main():
                 similarity_cfg_rate=SIM_CFG,
                 top_p=0.9, temperature=1.0, repetition_penalty=1.0,
                 convert_style=True, anonymization_only=False,
-                device=device, dtype=torch.float32, stream_output=True)
+                device=device, dtype=torch.float16, stream_output=True)
             full = None
             for _mp3, full_audio in gen:
                 full = full_audio
