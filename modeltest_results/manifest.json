@@ -1,0 +1,188 @@
+{
+ "round": 4,
+ "purpose": "NEW Persian model test (Sokhan-goo F5-fa + pocket-tts-farsi-v2 ONNX) after Chatterbox rejection",
+ "jobs": [
+  [
+   "MAIN",
+   "goal",
+   "گل! گل! چه شوتی زد! استادیوم منفجر شد!"
+  ],
+  [
+   "MAIN",
+   "anger",
+   "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!"
+  ],
+  [
+   "MAIN",
+   "kickoff",
+   "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند."
+  ],
+  [
+   "CO",
+   "surprise",
+   "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!"
+  ],
+  [
+   "CO",
+   "fear",
+   "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!"
+  ],
+  [
+   "FEM",
+   "sad",
+   "حیف... این فرصت طلایی از دست رفت."
+  ],
+  [
+   "FEM",
+   "analysis",
+   "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده."
+  ]
+ ],
+ "results": [
+  {
+   "file": "PKB_MAIN_goal.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "MAIN",
+   "tag": "goal",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKB_MAIN_anger.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "MAIN",
+   "tag": "anger",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKB_MAIN_kickoff.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "MAIN",
+   "tag": "kickoff",
+   "text": "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKB_CO_surprise.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "CO",
+   "tag": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKB_CO_fear.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "CO",
+   "tag": "fear",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKB_FEM_sad.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "FEM",
+   "tag": "sad",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/female_narration.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKB_FEM_analysis.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "FEM",
+   "tag": "analysis",
+   "text": "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/female_narration.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_MAIN_goal.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "MAIN",
+   "tag": "goal",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_MAIN_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_MAIN_anger.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "MAIN",
+   "tag": "anger",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_MAIN_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_MAIN_kickoff.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "MAIN",
+   "tag": "kickoff",
+   "text": "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_MAIN_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_CO_surprise.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "CO",
+   "tag": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_CO_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_CO_fear.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "CO",
+   "tag": "fear",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_CO_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_FEM_sad.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "FEM",
+   "tag": "sad",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_FEM_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  },
+  {
+   "file": "PKC_FEM_analysis.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "FEM",
+   "tag": "analysis",
+   "text": "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_FEM_5s.wav",
+   "status": "FAILED ModuleNotFoundError: No module named 'typer'"
+  }
+ ],
+ "cast_refs": {
+  "MAIN": {
+   "hf_file": "samples/02_tahami_long_ezafe.wav",
+   "transcript_fa": ""
+  },
+  "CO": {
+   "hf_file": "samples/04_yakideh_drama.wav",
+   "transcript_fa": ""
+  },
+  "FEM": {
+   "hf_file": "samples/01_mana_cinema.wav",
+   "transcript_fa": ""
+  }
+ },
+ "engines": {
+  "Sokhan-goo": "FAILED ModuleNotFoundError: No module named 'torch'",
+  "pocket-tts-farsi-v2-onnx": "ran but no ok files"
+ },
+ "total_seconds": 8.2
+}
