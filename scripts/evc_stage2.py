@@ -191,10 +191,10 @@ def load_vevo():
     os.chdir(AMPHION)
     sys.path.insert(0, str(AMPHION))
     import torch
-    import torch.jit  # explicit submodule load
+    import torch.jit._script  # fully initialise torch.jit before Amphion imports (some dep pre-registers a partial torch.jit in sys.modules)
     log("torch file:", getattr(torch, "__file__", "?"), "| jit.script:", hasattr(torch.jit, "script"))
     if not hasattr(torch.jit, "script"):
-        from torch.jit import script as _jit_script
+        from torch.jit._script import script as _jit_script
         torch.jit.script = _jit_script
         log("patched torch.jit.script")
     from huggingface_hub import snapshot_download
