@@ -3,7 +3,7 @@
 تاریخ: ۲۰۲۶-۱۲-۲۷ · وضعیت: **اتصال پیاده‌سازی شد؛ تست زنده تولید صدا در این محیط ممکن نشد** (مسدودی شبکه HF + نبود GPU + رم ناکافی — شواهد پایین). هیچ ادعای جعلی درباره صدای تولیدشده نیست.
 
 ## روش رسمی و درست بارگذاری (تأییدشده از README خود مدل)
-مخزن `ramin-mahmoodi/Chatterbox-Persian-Expressive` فقط چک‌پوینت T3 ‏(`t3_fa_expressive.safetensors`، ‏2,143,989,752 بایت) + موتور و نمونه دارد و **config/tokenizer ندارد**؛ پس `from_pretrained("ramin-mahmoodi/…")` کار نمی‌کند. روش поддержи‌شده رسمی:
+مخزن `ramin-mahmoodi/Chatterbox-Persian-Expressive` فقط چک‌پوینت T3 ‏(`t3_fa_expressive.safetensors`، ‏2,143,989,752 بایت) + موتور و نمونه دارد و **config/tokenizer ندارد**؛ پس `from_pretrained("ramin-mahmoodi/…")` کار نمی‌کند. روش رسمیِ پشتیبانی‌شده:
 
 ```python
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
