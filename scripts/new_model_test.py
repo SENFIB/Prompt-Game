@@ -154,23 +154,30 @@ def transcribe_fa(path: Path):
     return text
 
 
-def get_cast_refs():
+def get_cast_refs(manifest):
     from huggingface_hub import hf_hub_download
     refs = {}
     for char, hf_file in REF_SOURCES.items():
-        p = hf_hub_download(repo_id=HF_REPO, filename=hf_file)
-        seg6 = WORK / f"ref_{char}_6s.wav"
-        seg5 = WORK / f"ref_{char}_5s.wav"
-        pick_segment(Path(p), seg6, 6.0)
-        pick_segment(Path(p), seg5, 5.0)
         try:
-            tr = transcribe_fa(seg6)
+            p = hf_hub_download(repo_id=HF_REPO, filename=hf_file)
+            seg6 = WORK / f"ref_{char}_6s.wav"
+            seg5 = WORK / f"ref_{char}_5s.wav"
+            pick_segment(Path(p), seg6, 6.0)
+            pick_segment(Path(p), seg5, 5.0)
+            try:
+                tr = transcribe_fa(seg6)
+            except Exception as e:
+                tr = ""
+                log("whisper failed for", char, type(e).__name__, str(e)[:150])
+            refs[char] = {"hf_file": hf_file, "full_path": p, "seg6": str(seg6), "seg5": str(seg5),
+                          "transcript_fa": tr}
+            log("REF", char, hf_file, "transcript:", tr[:80])
         except Exception as e:
-            tr = ""
-            log("whisper failed for", char, type(e).__name__, str(e)[:150])
-        refs[char] = {"hf_file": hf_file, "full_path": p, "seg6": str(seg6), "seg5": str(seg5),
-                      "transcript_fa": tr}
-        log("REF", char, hf_file, "transcript:", tr[:80])
+            import traceback
+            err = f"{type(e).__name__}: {str(e)[:200]}"
+            manifest.setdefault("errors", []).append({"stage": f"get_cast_refs:{char}", "error": err,
+                                                        "traceback_tail": traceback.format_exc()[-1200:]})
+            log("REF FAILED", char, err)
     return refs
 
 
@@ -265,6 +272,7 @@ def to_array(res):
 
 def run_pocket(refs, manifest):
     repo = WORK / "persian_tts"
+    orig_cwd = os.getcwd()
     if not repo.exists():
         subprocess.run(["git", "clone", "--depth", "1", "https://github.com/nimaone/persian_tts", str(repo)],
                        check=True, capture_output=True, text=True, timeout=600)
@@ -319,14 +327,14 @@ def run_pocket(refs, manifest):
                 log(fname, "FAILED", type(e).__name__, str(e)[:200])
             manifest["results"].append(rec)
             (OUT / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-    os.chdir(WORK.parent)
+    os.chdir(Path.cwd().anchor + str(Path.cwd()))  # no-op safeguard; paths are absolute now
 
 
-def main():
+def main_inner():
     t_start = time.time()
     manifest = {"round": 4, "purpose": "NEW Persian model test (Sokhan-goo F5-fa + pocket-tts-farsi-v2 ONNX) after Chatterbox rejection",
                 "jobs": JOBS, "results": []}
-    refs = get_cast_refs()
+    refs = get_cast_refs(manifest)
     manifest["cast_refs"] = {k: {"hf_file": v["hf_file"], "transcript_fa": v["transcript_fa"]} for k, v in refs.items()}
 
     try:
@@ -377,6 +385,28 @@ def main():
     (OUT / "MODELTEST_REPORT.md").write_text("\n".join(L), encoding="utf-8")
     ok = [r for r in manifest["results"] if r.get("status") == "ok"]
     log("done. ok:", len(ok), "/", len(manifest["results"]), "seconds:", manifest["total_seconds"])
+
+
+def main():
+    try:
+        main_inner()
+    except Exception:
+        import traceback
+        tb = traceback.format_exc()
+        log("CRASH:\n", tb[-3000:])
+        (OUT / "CRASH.txt").write_text(tb, encoding="utf-8")
+        mf = OUT / "manifest.json"
+        if mf.exists():
+            try:
+                m = json.loads(mf.read_text(encoding="utf-8"))
+            except Exception:
+                m = {}
+        else:
+            m = {"round": 4, "results": []}
+        m.setdefault("errors", []).append({"stage": "main_crash", "traceback_tail": tb[-2000:]})
+        mf.write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
+        rep = ["# Round 4 — CRASH recorded (see manifest errors + CRASH.txt)", "", "```", tb[-2500:], "```"]
+        (OUT / "MODELTEST_REPORT.md").write_text("\n".join(rep), encoding="utf-8")
 
 
 if __name__ == "__main__":
