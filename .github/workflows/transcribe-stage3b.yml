@@ -5,13 +5,22 @@ on:
     inputs:
       zip_url:
         description: "Direct Dropbox download URL (dl=1) of FC27_Stage3b_Decoded_WAVs.zip"
-        required: true
+        required: false
+        default: ""
         type: string
       model:
         description: "faster-whisper model"
         required: false
         default: "small.en"
         type: string
+  # NOTE: workflow_dispatch lookup only works for workflows registered from the
+  # default branch; on this arena branch a push trigger is what actually runs.
+  push:
+    branches:
+      - arena/14d0f047-game-mod
+    paths:
+      - ".github/workflows/transcribe-stage3b.yml"
+      - "scripts/transcribe_segments.py"
 
 jobs:
   transcribe:
@@ -28,7 +37,7 @@ jobs:
           pip install faster-whisper
       - name: Download decoded WAVs zip
         env:
-          ZIP_URL: ${{ inputs.zip_url }}
+          ZIP_URL: ${{ inputs.zip_url || 'https://www.dropbox.com/scl/fi/k3ugzmphnity303s31je8/FC27_Stage3b_Decoded_WAVs.zip?rlkey=6nj89igrf7zh0rk8euvl2ursw&dl=1' }}
         run: |
           curl -L --fail --retry 3 -o stage3b_wavs.zip "$ZIP_URL"
           ls -lh stage3b_wavs.zip
@@ -38,7 +47,7 @@ jobs:
         env:
           TOKENIZERS_PARALLELISM: "false"
         run: |
-          python scripts/transcribe_segments.py wavs --out-dir transcript_out --model "${{ inputs.model }}"
+          python scripts/transcribe_segments.py wavs --out-dir transcript_out --model "${{ inputs.model || 'small.en' }}"
           ls -lh transcript_out; head -5 transcript_out/segments_transcript_en.txt
       - uses: actions/upload-artifact@v4
         with:
