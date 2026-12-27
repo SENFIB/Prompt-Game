@@ -1,0 +1,34 @@
+{
+ "stage": 2,
+ "stage2_engine": "Vevo-Style (Amphion/Vevo, CC-BY-NC-4.0 weights)",
+ "method": "inference_ar_and_fm(src=stage1 wav, style_ref=ShEMO emotion clip, timbre_ref=stage1 wav itself)",
+ "results": [],
+ "errors": [
+  {
+   "stage": "crash",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 413, in main\n    main_inner()\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 276, in main_inner\n    pipe, save_audio = load_vevo()\n                       ^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 195, in load_vevo\n    from models.vc.vevo.vevo_utils import VevoInferencePipeline, save_audio\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 14, in <module>\n    from IPython.display import display, Audio\nModuleNotFoundError: No module named 'IPython'\n"
+  }
+ ],
+ "stage1": {
+  "texts": {
+   "MAIN": "توپ به سمت دروازه میرود و بازیکن با پای راست شوت میزند",
+   "FEM": "تیم میزبان در نیمه دوم بازی را بهتر شروع کرده است"
+  },
+  "metrics": {
+   "MAIN": {
+    "duration_s": 4.8,
+    "rms_db": -15.6,
+    "logrms_std": 1.9716,
+    "f0_median_hz": 77.5,
+    "f0_iqr_pct": 30.7
+   },
+   "FEM": {
+    "duration_s": 3.98,
+    "rms_db": -13.8,
+    "logrms_std": 1.2462,
+    "f0_median_hz": 213.7,
+    "f0_iqr_pct": 19.8
+   }
+  }
+ }
+}
