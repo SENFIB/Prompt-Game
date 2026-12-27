@@ -8,8 +8,7 @@ Traceback (most recent call last):
     from models.vc.vevo.vevo_utils import VevoInferencePipeline, save_audio
   File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 23, in <module>
     from utils.util import load_config
-  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/utils/util.py", line 27, in <module>
-    from utils.hparam import HParams
-  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/utils/hparam.py", line 16, in <module>
-    import six
-ModuleNotFoundError: No module named 'six'
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/utils/util.py", line 601, in <module>
+    @torch.jit.script
+     ^^^^^^^^^^^^^^^^
+AttributeError: module 'torch.jit' has no attribute 'script'
