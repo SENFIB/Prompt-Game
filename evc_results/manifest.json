@@ -2,11 +2,109 @@
  "stage": 2,
  "stage2_engine": "Vevo-Style (Amphion/Vevo, CC-BY-NC-4.0 weights)",
  "method": "inference_ar_and_fm(src=stage1 wav, style_ref=ShEMO emotion clip, timbre_ref=stage1 wav itself)",
- "results": [],
+ "results": [
+  {
+   "file": "MAIN_anger.wav",
+   "character": "MAIN",
+   "target_emotion": "anger",
+   "style_ref_shemo": "M28A24.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_extreme_anger.wav",
+   "character": "MAIN",
+   "target_emotion": "extreme_anger",
+   "style_ref_shemo": "M28A30.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_urgent_aggressive.wav",
+   "character": "MAIN",
+   "target_emotion": "urgent_aggressive",
+   "style_ref_shemo": "M42A04.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_happiness.wav",
+   "character": "MAIN",
+   "target_emotion": "happiness",
+   "style_ref_shemo": "M44H07.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_excitement.wav",
+   "character": "MAIN",
+   "target_emotion": "excitement",
+   "style_ref_shemo": "M11H03.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_fear.wav",
+   "character": "MAIN",
+   "target_emotion": "fear",
+   "style_ref_shemo": "M07F04.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_anxiety_panic.wav",
+   "character": "MAIN",
+   "target_emotion": "anxiety_panic",
+   "style_ref_shemo": "M05F01.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_sadness.wav",
+   "character": "MAIN",
+   "target_emotion": "sadness",
+   "style_ref_shemo": "M34S03.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_surprise.wav",
+   "character": "MAIN",
+   "target_emotion": "surprise",
+   "style_ref_shemo": "M03W04.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "MAIN_confidence.wav",
+   "character": "MAIN",
+   "target_emotion": "confidence",
+   "style_ref_shemo": "M25N21.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "FEM_anger.wav",
+   "character": "FEM",
+   "target_emotion": "anger",
+   "style_ref_shemo": "F24A19.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  },
+  {
+   "file": "FEM_happiness.wav",
+   "character": "FEM",
+   "target_emotion": "happiness",
+   "style_ref_shemo": "F24H21.wav",
+   "status": "FAILED ImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "Traceback (most recent call last):\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 246, in save_with_torchcodec\n    from torchcodec.encoders import AudioEncoder\nModuleNotFoundError: No module named 'torchcodec'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 301, in main_inner\n    y = convert(pipe, save_audio, srcs[char], ref[\"path\"], OUT / fname)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 243, in convert\n    save_audio(gen, output_path=tmp)\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 171, in save_audio\n    torchaudio.save(output_path, normalized_waveform, target_sample_rate)\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 178, in save\n    return save_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 248, in save_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for save_with_torchcodec. Please install torchcodec to use this function.\n"
+  }
+ ],
  "errors": [
   {
-   "stage": "crash",
-   "traceback_tail": " load_vevo\n    pipe = VevoInferencePipeline(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 201, in __init__\n    self.fmt_model = load_checkpoint(\n                     ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 125, in load_checkpoint\n    model = build_model_func(cfg, device)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py\", line 94, in build_fmt_model\n    model = FlowMatchingTransformer(cfg=cfg.model.flow_matching_transformer)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/fmt_model.py\", line 99, in __init__\n    self.diff_estimator = DiffLlama(\n                          ^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py\", line 331, in __init__\n    [\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py\", line 332, in <listcomp>\n    LlamaNARDecoderLayer(\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py\", line 251, in __init__\n    self.self_attn = OldLlamaAttention(config=config, layer_idx=layer_idx)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/flow_matching_transformer/llama_nar.py\", line 106, in __init__\n    self.rotary_emb = LlamaRotaryEmbedding(config=self.config)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: LlamaRotaryEmbedding.__init__() got an unexpected keyword argument 'config'\n"
+   "stage": "speaker_sim",
+   "error": "ImportError: TorchCodec is required for load_with_torchcodec. Please install torchcodec to use this function.",
+   "traceback_tail": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 349, in <dictcomp>\n    src_emb = {c: emb(p) for c, p in srcs.items() if p.exists()}\n                  ^^^^^^\n  File \"/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py\", line 342, in emb\n    y, sr = torchaudio.load(str(p))\n            ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/__init__.py\", line 86, in load\n    return load_with_torchcodec(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_vevo/lib/python3.11/site-packages/torchaudio/_torchcodec.py\", line 84, in load_with_torchcodec\n    raise ImportError(\nImportError: TorchCodec is required for load_with_torchcodec. Please install torchcodec to use this function.\n"
   }
  ],
  "stage1": {
@@ -30,5 +128,143 @@
     "f0_iqr_pct": 19.8
    }
   }
- }
+ },
+ "style_refs": {
+  "MAIN:anger": {
+   "target": "anger",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M28A24.wav",
+   "stats": {
+    "duration_s": 2.68,
+    "rms_db": -23.2,
+    "logrms_std": 2.8973
+   }
+  },
+  "MAIN:extreme_anger": {
+   "target": "extreme_anger",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M28A30.wav",
+   "stats": {
+    "duration_s": 4.767,
+    "rms_db": -23.6,
+    "logrms_std": 2.8363
+   }
+  },
+  "MAIN:urgent_aggressive": {
+   "target": "urgent_aggressive",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M42A04.wav",
+   "stats": {
+    "duration_s": 3.407,
+    "rms_db": -23.3,
+    "logrms_std": 2.8193
+   }
+  },
+  "MAIN:happiness": {
+   "target": "happiness",
+   "gender": "M",
+   "code": "H",
+   "shemo_file": "M44H07.wav",
+   "stats": {
+    "duration_s": 2.072,
+    "rms_db": -23.3,
+    "logrms_std": 1.8875
+   }
+  },
+  "MAIN:excitement": {
+   "target": "excitement",
+   "gender": "M",
+   "code": "H",
+   "shemo_file": "M11H03.wav",
+   "stats": {
+    "duration_s": 2.452,
+    "rms_db": -23.3,
+    "logrms_std": 1.716
+   }
+  },
+  "MAIN:fear": {
+   "target": "fear",
+   "gender": "M",
+   "code": "F",
+   "shemo_file": "M07F04.wav",
+   "stats": {
+    "duration_s": 4.181,
+    "rms_db": -23.6,
+    "logrms_std": 2.3524
+   }
+  },
+  "MAIN:anxiety_panic": {
+   "target": "anxiety_panic",
+   "gender": "M",
+   "code": "F",
+   "shemo_file": "M05F01.wav",
+   "stats": {
+    "duration_s": 4.023,
+    "rms_db": -23.6,
+    "logrms_std": 1.992
+   }
+  },
+  "MAIN:sadness": {
+   "target": "sadness",
+   "gender": "M",
+   "code": "S",
+   "shemo_file": "M34S03.wav",
+   "stats": {
+    "duration_s": 4.021,
+    "rms_db": -23.3,
+    "logrms_std": 2.9784
+   }
+  },
+  "MAIN:surprise": {
+   "target": "surprise",
+   "gender": "M",
+   "code": "W",
+   "shemo_file": "M03W04.wav",
+   "stats": {
+    "duration_s": 2.545,
+    "rms_db": -23.3,
+    "logrms_std": 2.9468
+   }
+  },
+  "MAIN:confidence": {
+   "target": "confidence",
+   "gender": "M",
+   "code": "N",
+   "shemo_file": "M25N21.wav",
+   "stats": {
+    "duration_s": 3.932,
+    "rms_db": -24.0,
+    "logrms_std": 2.5683
+   }
+  },
+  "FEM:anger": {
+   "target": "anger",
+   "gender": "F",
+   "code": "A",
+   "shemo_file": "F24A19.wav",
+   "stats": {
+    "duration_s": 2.868,
+    "rms_db": -22.8,
+    "logrms_std": 2.6746
+   }
+  },
+  "FEM:happiness": {
+   "target": "happiness",
+   "gender": "F",
+   "code": "H",
+   "shemo_file": "F24H21.wav",
+   "stats": {
+    "duration_s": 2.126,
+    "rms_db": -23.3,
+    "logrms_std": 2.5504
+   }
+  }
+ },
+ "comparison_order": [
+  "neutral(original)"
+ ],
+ "total_seconds": 1407.5
 }
