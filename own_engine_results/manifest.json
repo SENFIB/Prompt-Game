@@ -1,0 +1,245 @@
+{
+ "engine": "own local engine: sherpa-onnx piper-gyro (MAIN) + tiny-ava v2 onnxruntime port of demo/worker.js (CO voa_man, FEM mana)",
+ "sources": "git clone github.com/mallahyari/tiny-ava + gyroing/Persian-Piper-TTS-WebAssembly; 100% local CPU inference",
+ "results": [
+  {
+   "file": "MAIN_neutral.wav",
+   "char": "MAIN",
+   "emotion": "neutral",
+   "text": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.",
+   "speed": 1.0,
+   "pitch_range": null,
+   "voice_id": null,
+   "engine": "gyro",
+   "status": "ok",
+   "gen_seconds": 0.24,
+   "metrics": {
+    "duration_s": 3.495,
+    "sample_rate": 22050,
+    "rms_db": -16.7,
+    "logrms_std": 0.9493,
+    "f0_median_hz": 85.5
+   }
+  },
+  {
+   "file": "MAIN_goal.wav",
+   "char": "MAIN",
+   "emotion": "goal_excitement",
+   "text": "گل! گلللل! توپ رفت توی دروازه!",
+   "speed": 1.05,
+   "pitch_range": null,
+   "voice_id": null,
+   "engine": "gyro",
+   "status": "ok",
+   "gen_seconds": 0.13,
+   "metrics": {
+    "duration_s": 1.776,
+    "sample_rate": 22050,
+    "rms_db": -16.3,
+    "logrms_std": 1.352,
+    "f0_median_hz": 111.7
+   }
+  },
+  {
+   "file": "MAIN_anger.wav",
+   "char": "MAIN",
+   "emotion": "anger",
+   "text": "این چه دفاعی است؟ چرا توپ را لو می‌دهی؟!",
+   "speed": 1.08,
+   "pitch_range": null,
+   "voice_id": null,
+   "engine": "gyro",
+   "status": "ok",
+   "gen_seconds": 0.12,
+   "metrics": {
+    "duration_s": 1.95,
+    "sample_rate": 22050,
+    "rms_db": -16.6,
+    "logrms_std": 1.0511,
+    "f0_median_hz": 86.5
+   }
+  },
+  {
+   "file": "MAIN_fear.wav",
+   "char": "MAIN",
+   "emotion": "fear_anxiety",
+   "text": "اوووه... نزدیک بود! توپ به تیر دروازه خورد!",
+   "speed": 1.12,
+   "pitch_range": null,
+   "voice_id": null,
+   "engine": "gyro",
+   "status": "ok",
+   "gen_seconds": 0.13,
+   "metrics": {
+    "duration_s": 1.997,
+    "sample_rate": 22050,
+    "rms_db": -15.8,
+    "logrms_std": 1.0841,
+    "f0_median_hz": 99.3
+   }
+  },
+  {
+   "file": "MAIN_sadness.wav",
+   "char": "MAIN",
+   "emotion": "sadness",
+   "text": "گل خوردیم... حیف شد.",
+   "speed": 0.9,
+   "pitch_range": null,
+   "voice_id": null,
+   "engine": "gyro",
+   "status": "ok",
+   "gen_seconds": 0.06,
+   "metrics": {
+    "duration_s": 1.057,
+    "sample_rate": 22050,
+    "rms_db": -15.4,
+    "logrms_std": 1.0436,
+    "f0_median_hz": 95.9
+   }
+  },
+  {
+   "file": "CO_neutral.wav",
+   "char": "CO",
+   "emotion": "neutral",
+   "text": "تیم میزبان نیمهٔ دوم را خیلی بهتر شروع کرده است.",
+   "speed": 1.0,
+   "pitch_range": 1.05,
+   "voice_id": 1,
+   "engine": "tiny",
+   "phones": "<bos> t i m <sp> m i z b ɑ n e <sp> n i m e j e <sp> d o v v o m <sp> r ɑ <sp> x e j l i <sp> b e h t a r <sp> ʃ o r u ʔ <sp> k a r d e <sp> a s t . <eos>",
+   "voice_name": "voa_man",
+   "status": "ok",
+   "gen_seconds": 0.31,
+   "metrics": {
+    "duration_s": 3.797,
+    "sample_rate": 24000,
+    "rms_db": -17.0,
+    "logrms_std": 2.1147,
+    "f0_median_hz": 120.0
+   }
+  },
+  {
+   "file": "CO_surprise.wav",
+   "char": "CO",
+   "emotion": "surprise",
+   "text": "وای! این ضربه را باور نمی‌کنم!",
+   "speed": 1.05,
+   "pitch_range": 1.25,
+   "voice_id": 1,
+   "engine": "tiny",
+   "phones": "<bos> v ɑ j ! <eos>\n<bos> i n <sp> z a r b e <sp> r ɑ <sp> b ɑ v a r <sp> n e m i k o n a m ! <eos>",
+   "voice_name": "voa_man",
+   "status": "ok",
+   "gen_seconds": 0.17,
+   "metrics": {
+    "duration_s": 2.959,
+    "sample_rate": 24000,
+    "rms_db": -16.9,
+    "logrms_std": 3.569,
+    "f0_median_hz": 107.4
+   }
+  },
+  {
+   "file": "CO_fear.wav",
+   "char": "CO",
+   "emotion": "fear",
+   "text": "مواظب باش... مواظب باش، دارد نزدیک می‌شود!",
+   "speed": 1.12,
+   "pitch_range": 1.15,
+   "voice_id": 1,
+   "engine": "tiny",
+   "phones": "<bos> m o v ɑ z e b <sp> b ɑ ʃ … <eos>\n<bos> m o v ɑ z e b <sp> b ɑ ʃ , d ɑ r a d <sp> n a z d i k <sp> m i ʃ a v a d ! <eos>",
+   "voice_name": "voa_man",
+   "status": "ok",
+   "gen_seconds": 0.19,
+   "metrics": {
+    "duration_s": 3.556,
+    "sample_rate": 24000,
+    "rms_db": -17.3,
+    "logrms_std": 3.383,
+    "f0_median_hz": 120.6
+   }
+  },
+  {
+   "file": "FEM_neutral.wav",
+   "char": "FEM",
+   "emotion": "neutral",
+   "text": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند.",
+   "speed": 1.0,
+   "pitch_range": 1.05,
+   "voice_id": 2,
+   "engine": "tiny",
+   "phones": "<bos> h a v ɑ d ɑ r ɑ n <sp> t i m ʃ ɑ n <sp> r ɑ <sp> b ɑ <sp> t a m ɑ m e <sp> v o dʒ u d <sp> t a ʃ v i q <sp> m i k o n a n d . <eos>",
+   "voice_name": "mana",
+   "status": "ok",
+   "gen_seconds": 0.26,
+   "metrics": {
+    "duration_s": 3.52,
+    "sample_rate": 24000,
+    "rms_db": -16.3,
+    "logrms_std": 1.3335,
+    "f0_median_hz": 242.4
+   }
+  },
+  {
+   "file": "FEM_excitement.wav",
+   "char": "FEM",
+   "emotion": "excitement",
+   "text": "چه بازی هیجانی‌ای شده! گل دوم هم از راه رسید!",
+   "speed": 1.06,
+   "pitch_range": 1.2,
+   "voice_id": 2,
+   "engine": "tiny",
+   "phones": "<bos> tʃ e <sp> b ɑ z i j e <sp> h a j a dʒ ɑ n i ʔ i <sp> ʃ o d e ! <eos>\n<bos> ɡ o l e <sp> d o v v o m <sp> h a m <sp> a z <sp> r ɑ h <sp> r e s i d ! <eos>",
+   "voice_name": "mana",
+   "status": "ok",
+   "gen_seconds": 0.26,
+   "metrics": {
+    "duration_s": 4.004,
+    "sample_rate": 24000,
+    "rms_db": -16.5,
+    "logrms_std": 2.1546,
+    "f0_median_hz": 216.2
+   }
+  },
+  {
+   "file": "FEM_sadness.wav",
+   "char": "FEM",
+   "emotion": "sadness",
+   "text": "چه حیف... این موقعیت طلایی از دست رفت.",
+   "speed": 0.92,
+   "pitch_range": 0.95,
+   "voice_id": 2,
+   "engine": "tiny",
+   "phones": "<bos> tʃ e <sp> h e j f … <eos>\n<bos> i n <sp> m o q e ʔ i j j a t e <sp> t a l ɑ j i <sp> a z <sp> d a s t <sp> r a f t . <eos>",
+   "voice_name": "mana",
+   "status": "ok",
+   "gen_seconds": 0.2,
+   "metrics": {
+    "duration_s": 3.396,
+    "sample_rate": 24000,
+    "rms_db": -15.9,
+    "logrms_std": 2.5113,
+    "f0_median_hz": 226.4
+   }
+  }
+ ],
+ "comparison": {
+  "file": "comparison_MAIN_emotions.wav",
+  "order": [
+   "MAIN_neutral.wav",
+   "MAIN_anger.wav",
+   "MAIN_goal.wav",
+   "MAIN_fear.wav",
+   "MAIN_sadness.wav"
+  ],
+  "metrics": {
+   "duration_s": 12.275,
+   "sample_rate": 22050,
+   "rms_db": -17.1,
+   "logrms_std": 4.2232,
+   "f0_median_hz": 95.0
+  }
+ },
+ "total_seconds": 4.1
+}
