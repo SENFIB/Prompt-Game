@@ -1,0 +1,93 @@
+name: EVC two-stage pipeline (Chatterbox neutral -> Vevo-Style emotion)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/evc-pipeline.yml'
+      - 'scripts/evc_stage1.py'
+      - 'scripts/evc_stage2.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: evc-pipeline
+  cancel-in-progress: false
+
+jobs:
+  evc:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install espeak-ng (phonemizer backend used by Amphion/Vevo)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng
+
+      - name: Stage 1 env (Chatterbox stack, torch 2.6 CPU)
+        run: |
+          python -m venv /tmp/venv_cb
+          /tmp/venv_cb/bin/pip install --upgrade pip
+          /tmp/venv_cb/bin/pip install "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          /tmp/venv_cb/bin/pip install chatterbox-tts safetensors soundfile huggingface_hub num2fawords sentencepiece
+
+      - name: Stage 1 — Chatterbox neutral Persian voices
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+          TOKENIZERS_PARALLELISM: "false"
+        run: |
+          mkdir -p evc_results
+          python -m py_compile scripts/evc_stage1.py scripts/evc_stage2.py >> evc_results/run_stdout.txt 2>&1
+          echo "py_compile exit=$?" >> evc_results/run_stdout.txt
+          /tmp/venv_cb/bin/python scripts/evc_stage1.py >> evc_results/run_stdout.txt 2>&1
+          echo "STAGE1_EXIT=$?" >> evc_results/run_stdout.txt
+          tail -20 evc_results/run_stdout.txt
+
+      - name: Clone Amphion (Vevo code) into workdir
+        run: |
+          mkdir -p evc_results/work
+          if [ ! -d evc_results/work/Amphion ]; then
+            git clone --depth 1 https://github.com/open-mmlab/Amphion.git evc_results/work/Amphion
+          fi
+          ls evc_results/work/Amphion/models/vc/vevo/ | head
+
+      - name: Stage 2 env (Vevo stack, torch 2.0.1 CPU per vevo requirements)
+        run: |
+          python -m venv /tmp/venv_vevo
+          /tmp/venv_vevo/bin/pip install --upgrade pip
+          /tmp/venv_vevo/bin/pip install "torch==2.0.1" "torchaudio==2.0.2" --index-url https://download.pytorch.org/whl/cpu
+          /tmp/venv_vevo/bin/pip install -r evc_results/work/Amphion/models/vc/vevo/requirements.txt
+          /tmp/venv_vevo/bin/pip install soundfile speechbrain faster-whisper requests
+
+      - name: Stage 2 — Vevo-Style emotion conversion + ASR/SECS validation
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+          TOKENIZERS_PARALLELISM: "false"
+        run: |
+          /tmp/venv_vevo/bin/python scripts/evc_stage2.py >> evc_results/run_stdout.txt 2>&1
+          echo "STAGE2_EXIT=$?" >> evc_results/run_stdout.txt
+          tail -30 evc_results/run_stdout.txt
+          ls -lh evc_results/ evc_results/stage1/ evc_results/stage2/ 2>/dev/null | head -40
+
+      - name: Commit results back to branch (no weights, no dataset audio)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f evc_results/stage1 evc_results/stage2 evc_results/comparison_all_emotions.wav evc_results/manifest.json evc_results/STAGE2_METRICS.md evc_results/run_stdout.txt evc_results/CRASH.txt 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "evc two-stage results (auto) [skip ci]"
+            git push
+          fi
