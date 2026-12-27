@@ -46,18 +46,19 @@ jobs:
       - name: Commit emotion lab WAVs to results branch
         if: always()
         run: |
-          mkdir -p emotion_lab
-          cp -r work/output/tests/chatterbox/emotion_lab/. emotion_lab/ 2>/dev/null || true
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/chatterbox/emotion_lab/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf emotion_lab
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin chatterbox-emotion-results >/dev/null 2>&1; then
             git fetch origin chatterbox-emotion-results
-            git checkout chatterbox-emotion-results
+            git checkout -B chatterbox-emotion-results origin/chatterbox-emotion-results
           else
             git checkout -b chatterbox-emotion-results
           fi
           mkdir -p emotion_lab
-          cp -r work/output/tests/chatterbox/emotion_lab/. emotion_lab/ 2>/dev/null || true
+          cp -r "$RUNNER_TEMP/gen/." emotion_lab/ 2>/dev/null || true
           git add -f emotion_lab
           if git diff --cached --quiet; then
             echo "nothing new to commit"
