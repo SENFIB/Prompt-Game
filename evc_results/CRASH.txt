@@ -6,6 +6,8 @@ Traceback (most recent call last):
                        ^^^^^^^^^^^
   File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 195, in load_vevo
     from models.vc.vevo.vevo_utils import VevoInferencePipeline, save_audio
-  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 14, in <module>
-    from IPython.display import display, Audio
-ModuleNotFoundError: No module named 'IPython'
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 20, in <module>
+    from models.codec.melvqgan.melspec import MelSpectrogram
+  File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/codec/melvqgan/melspec.py", line 7, in <module>
+    import pyworld as pw
+ModuleNotFoundError: No module named 'pyworld'
