@@ -1,14 +1,18 @@
-/tmp/venv_sok/lib/python3.11/site-packages/torch/_subclasses/functional_tensor.py:258: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:84.)
-  cpu = _conversion_method_template(device=torch.device("cpu"))
-FATAL ModuleNotFoundError("No module named 'numpy'")
+FATAL ImportError("cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_sok/lib/python3.11/site-packages/huggingface_hub/errors.py)")
 Traceback (most recent call last):
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 53, in main
-    import numpy as np
-ModuleNotFoundError: No module named 'numpy'
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 57, in main
+    from f5_tts.model import DiT
+  File "/tmp/venv_sok/lib/python3.11/site-packages/f5_tts/model/__init__.py", line 5, in <module>
+    from f5_tts.model.trainer import Trainer
+  File "/tmp/venv_sok/lib/python3.11/site-packages/f5_tts/model/trainer.py", line 19, in <module>
+    from f5_tts.model.dataset import DynamicBatchSampler, collate_fn
+  File "/tmp/venv_sok/lib/python3.11/site-packages/f5_tts/model/dataset.py", line 7, in <module>
+    from datasets import Dataset as Dataset_
+  File "/tmp/venv_sok/lib/python3.11/site-packages/datasets/__init__.py", line 17, in <module>
+    from .arrow_dataset import Column, Dataset
+  File "/tmp/venv_sok/lib/python3.11/site-packages/datasets/arrow_dataset.py", line 74, in <module>
+    from huggingface_hub.errors import BucketNotFoundError
+ImportError: cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_sok/lib/python3.11/site-packages/huggingface_hub/errors.py)
 
-ASR FATAL ModuleNotFoundError("No module named 'numpy'")
-Traceback (most recent call last):
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 144, in main
-    import numpy as np
-ModuleNotFoundError: No module named 'numpy'
-
+[0;93m2026-12-27 19:52:45.093233988 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ASR seg1_ref: F1=0.579 :: مرکلز! مضنون از جاد منحرف شده و داره بدون کنسول رانندگی می کنه ترخواست نیروی کومکی برای تقیب دارم
