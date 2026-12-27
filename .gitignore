@@ -1,0 +1,7 @@
+# مدل‌های سنگین و خروجی‌های بیلد در Dropbox نگهداری می‌شوند، نه در گیت‌هاب
+work/
+dropbox/
+*.zip
+*.onnx
+*.onnx.json
+__pycache__/
