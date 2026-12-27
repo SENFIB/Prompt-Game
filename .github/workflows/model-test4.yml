@@ -1,0 +1,58 @@
+name: New Persian model test round 4 (Sokhan-goo + pocket-tts)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/model-test4.yml'
+      - 'scripts/new_model_test.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: model-test4
+  cancel-in-progress: false
+
+jobs:
+  model-test:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned CPU PyTorch 2.6.0 (required by f5-tts stack)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install F5-TTS + pocket ONNX + whisper stack
+        run: |
+          python -m pip install f5-tts transformers soundfile huggingface_hub librosa sentencepiece faster-whisper onnxruntime scipy requests
+
+      - name: Run new-model cast test (Sokhan-goo + pocket-tts-farsi-v2)
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+          TOKENIZERS_PARALLELISM: "false"
+        run: python scripts/new_model_test.py
+
+      - name: Commit results back to branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f modeltest_results
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "new model round4 results (auto) [skip ci]"
+            git push
+          fi
+          ls -lh modeltest_results/ || true
