@@ -79,8 +79,11 @@ def load_wrapper(seedvc_dir, boot_path=None):
     def log(msg):
         print(msg, flush=True)
         if boot_path:
-            with open(boot_path, "a", encoding="utf-8") as bf:
-                bf.write(msg + "\n")
+            try:
+                with open(boot_path, "a", encoding="utf-8") as bf:
+                    bf.write(msg + "\n")
+            except Exception:
+                pass
 
     sys.path.insert(0, seedvc_dir)
     os.chdir(seedvc_dir)
@@ -111,6 +114,11 @@ def main():
     ap.add_argument("--stage1-dir", required=True)
     ap.add_argument("--out-dir", required=True)
     args = ap.parse_args()
+    # absolute paths everywhere: load_wrapper chdirs into the Seed-VC repo,
+    # so any relative path would silently point at the wrong directory
+    args.seedvc_dir = os.path.abspath(args.seedvc_dir)
+    args.stage1_dir = os.path.abspath(args.stage1_dir)
+    args.out_dir = os.path.abspath(args.out_dir)
 
     os.makedirs(args.out_dir, exist_ok=True)
     mpath = os.path.join(args.out_dir, "stage2_manifest.json")
