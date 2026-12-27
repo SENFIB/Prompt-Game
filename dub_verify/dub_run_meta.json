@@ -1,0 +1,18 @@
+{
+ "audit": {
+  "python": "3.11.18",
+  "torch": "2.6.0+cpu",
+  "cuda_available": false,
+  "cuda_device": null,
+  "chatterbox": "installed",
+  "ram_gb": 16.8,
+  "disk_free_gb": 84.3,
+  "hf_token_env_set": false,
+  "hf_home": "~/.cache/huggingface"
+ },
+ "load_seconds": 55.0,
+ "device": "cpu",
+ "mode": "verify",
+ "total_lines": 8,
+ "valid_lines": 8
+}
