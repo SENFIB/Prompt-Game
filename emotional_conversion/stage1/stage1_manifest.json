@@ -10,7 +10,8 @@
     "cfg_weight": 0.5,
     "temperature": 0.55
    },
-   "gen_seconds": 50.7,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.66,
    "sample_rate": 24000,
    "rms": 0.1715,
@@ -27,7 +28,8 @@
     "cfg_weight": 0.5,
     "temperature": 0.55
    },
-   "gen_seconds": 42.9,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.98,
    "sample_rate": 24000,
    "rms": 0.1949,
@@ -48,7 +50,8 @@
     "temperature": 0.75
    },
    "length_adjust_stage2": 0.92,
-   "gen_seconds": 41.0,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.1,
    "sample_rate": 24000,
    "rms": 0.1418,
@@ -67,7 +70,8 @@
     "temperature": 0.8
    },
    "length_adjust_stage2": 0.85,
-   "gen_seconds": 39.9,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.06,
    "sample_rate": 24000,
    "rms": 0.1469,
@@ -86,7 +90,8 @@
     "temperature": 0.7
    },
    "length_adjust_stage2": 0.95,
-   "gen_seconds": 39.2,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 3.94,
    "sample_rate": 24000,
    "rms": 0.1723,
@@ -105,7 +110,8 @@
     "temperature": 0.75
    },
    "length_adjust_stage2": 0.9,
-   "gen_seconds": 46.6,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.94,
    "sample_rate": 24000,
    "rms": 0.189,
@@ -124,7 +130,8 @@
     "temperature": 0.8
    },
    "length_adjust_stage2": 1.0,
-   "gen_seconds": 41.4,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.26,
    "sample_rate": 24000,
    "rms": 0.1873,
@@ -143,7 +150,8 @@
     "temperature": 0.8
    },
    "length_adjust_stage2": 0.9,
-   "gen_seconds": 49.5,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 5.42,
    "sample_rate": 24000,
    "rms": 0.1624,
@@ -162,7 +170,8 @@
     "temperature": 0.55
    },
    "length_adjust_stage2": 1.15,
-   "gen_seconds": 45.1,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.78,
    "sample_rate": 24000,
    "rms": 0.1628,
@@ -181,7 +190,8 @@
     "temperature": 0.78
    },
    "length_adjust_stage2": 1.0,
-   "gen_seconds": 31.3,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 2.94,
    "sample_rate": 24000,
    "rms": 0.1657,
@@ -200,7 +210,8 @@
     "temperature": 0.55
    },
    "length_adjust_stage2": 1.0,
-   "gen_seconds": 48.0,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 5.18,
    "sample_rate": 24000,
    "rms": 0.1575,
@@ -219,7 +230,8 @@
     "temperature": 0.7
    },
    "length_adjust_stage2": 0.9,
-   "gen_seconds": 47.2,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 5.06,
    "sample_rate": 24000,
    "rms": 0.1594,
@@ -238,7 +250,8 @@
     "temperature": 0.75
    },
    "length_adjust_stage2": 0.92,
-   "gen_seconds": 39.4,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.26,
    "sample_rate": 24000,
    "rms": 0.1837,
@@ -257,7 +270,8 @@
     "temperature": 0.7
    },
    "length_adjust_stage2": 0.95,
-   "gen_seconds": 40.5,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.5,
    "sample_rate": 24000,
    "rms": 0.2184,
@@ -276,7 +290,8 @@
     "temperature": 0.8
    },
    "length_adjust_stage2": 1.0,
-   "gen_seconds": 38.7,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.26,
    "sample_rate": 24000,
    "rms": 0.2081,
@@ -295,7 +310,8 @@
     "temperature": 0.55
    },
    "length_adjust_stage2": 1.15,
-   "gen_seconds": 38.6,
+   "gen_seconds": 0,
+   "note": "restored from previous run",
    "duration_s": 4.14,
    "sample_rate": 24000,
    "rms": 0.2035,
