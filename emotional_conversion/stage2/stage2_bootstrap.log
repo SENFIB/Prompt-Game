@@ -1,0 +1,2 @@
+stage2 start seedvc_dir=/tmp/seed-vc stage1=work/output/tests/evc/stage1
+seedvc exists=True inference_v2=True
