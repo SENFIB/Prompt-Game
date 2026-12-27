@@ -1,0 +1,97 @@
+{
+ "lines": [
+  {
+   "file": "pursuit_urgent_edge.wav",
+   "engine": "edge-dilara-prosody",
+   "segments": 3,
+   "valid": true,
+   "gen_seconds": 4.5
+  },
+  {
+   "file": "pursuit_anxious_edge.wav",
+   "engine": "edge-dilara-prosody",
+   "segments": 3,
+   "valid": true,
+   "gen_seconds": 2.4
+  },
+  {
+   "file": "pullover_angry_edge.wav",
+   "engine": "edge-dilara-prosody",
+   "segments": 2,
+   "valid": true,
+   "gen_seconds": 2.2
+  },
+  {
+   "file": "pursuit_neutral_clone.wav",
+   "engine": "omnivoice-clone",
+   "line_id": "644543",
+   "speed": 1.0,
+   "instruct": null,
+   "tag": null,
+   "instruct_used": false,
+   "gen_seconds": 125.6,
+   "valid": true
+  },
+  {
+   "file": "pursuit_urgent_clone.wav",
+   "engine": "omnivoice-clone",
+   "line_id": "644543",
+   "speed": 1.18,
+   "instruct": "urgent, aggressive, shouting, tense, fast-paced, police radio",
+   "tag": null,
+   "attempt_error": "ValueError(\"Unsupported instruct items found in urgent, aggressive, shouting, tense, fast-paced, police radio:\\n  'urgent' -> 'urgent' (unsupported)\\n  'aggressive' -> 'aggressive' (unsupported)\\n  'shouting' -> 'shouting' (unsupported)\\n  'tense' -> 'tense' (unsupported)\\n  'fast-paced' -> 'fast-pa",
+   "instruct_used": true,
+   "gen_seconds": 117.5,
+   "valid": true
+  },
+  {
+   "file": "pursuit_anxious_clone.wav",
+   "engine": "omnivoice-clone",
+   "line_id": "644543",
+   "speed": 1.12,
+   "instruct": "anxious, panicked, nervous, breathless, urgent",
+   "tag": null,
+   "attempt_error": "ValueError(\"Unsupported instruct items found in anxious, panicked, nervous, breathless, urgent:\\n  'anxious' -> 'anxious' (unsupported)\\n  'panicked' -> 'panicked' (unsupported)\\n  'nervous' -> 'nervous' (unsupported)\\n  'breathless' -> 'breathless' (unsupported)\\n  'urgent' -> 'urgent' (unsupported",
+   "instruct_used": true,
+   "gen_seconds": 119.4,
+   "valid": true
+  },
+  {
+   "file": "pursuit_sad_clone.wav",
+   "engine": "omnivoice-clone",
+   "line_id": "644543",
+   "speed": 0.85,
+   "instruct": "sad, emotional, heavy, slow, affected",
+   "tag": "[sigh] ",
+   "attempt_error": "ValueError(\"Unsupported instruct items found in sad, emotional, heavy, slow, affected:\\n  'sad' -> 'sad' (unsupported)\\n  'emotional' -> 'emotional' (unsupported)\\n  'heavy' -> 'heavy' (unsupported)\\n  'slow' -> 'slow' (unsupported)\\n  'affected' -> 'affected' (unsupported)\\n\\nValid English items: a",
+   "instruct_used": true,
+   "gen_seconds": 144.3,
+   "valid": true
+  },
+  {
+   "file": "pullover_neutral_clone.wav",
+   "engine": "omnivoice-clone",
+   "line_id": "527103",
+   "speed": 1.0,
+   "instruct": null,
+   "tag": null,
+   "instruct_used": false,
+   "gen_seconds": 112.0,
+   "valid": true
+  },
+  {
+   "file": "pullover_angry_clone.wav",
+   "engine": "omnivoice-clone",
+   "line_id": "527103",
+   "speed": 1.08,
+   "instruct": "angry, authoritative, commanding, shouting an order",
+   "tag": null,
+   "attempt_error": "ValueError(\"Unsupported instruct items found in angry, authoritative, commanding, shouting an order:\\n  'angry' -> 'angry' (unsupported)\\n  'authoritative' -> 'authoritative' (unsupported)\\n  'commanding' -> 'commanding' (unsupported)\\n  'shouting an order' -> 'shouting an order' (unsupported)\\n\\nVa",
+   "instruct_used": true,
+   "gen_seconds": 107.1,
+   "valid": true
+  }
+ ],
+ "reference_wav": "samples/ingame_dilara/r6_644491.wav",
+ "reference_text": "مظنون از جاده خارج شد! تکرار می‌کنم، از جاده خارج شده و وارد مسیر خارج از جاده شده! درخواست نیروی کمکی فوری دارم!"
+}
