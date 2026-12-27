@@ -26,6 +26,8 @@ jobs:
   transcribe:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -49,7 +51,18 @@ jobs:
         run: |
           python scripts/transcribe_segments.py wavs --out-dir transcript_out --model "${{ inputs.model || 'small.en' }}"
           ls -lh transcript_out; head -5 transcript_out/segments_transcript_en.txt
+      - name: Commit transcript back to branch
+        run: |
+          mkdir -p transcripts/fc27_stage3b_en
+          cp transcript_out/segments_transcript_en.csv transcript_out/segments_transcript_en.json transcript_out/segments_transcript_en.txt transcripts/fc27_stage3b_en/
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add transcripts/fc27_stage3b_en
+          if git diff --cached --quiet; then echo "no transcript changes"; else git commit -m "Stage3b EN transcript (auto)"; git push; fi
+          ls -lh transcripts/fc27_stage3b_en/
       - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        if: always()
         with:
           name: fc27-stage3b-transcript-en
           path: transcript_out/
