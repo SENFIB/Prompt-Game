@@ -32,7 +32,7 @@ CONVERSIONS = [
     ("female", "fear", "ref_fear_female.wav", 1.00),
     ("female", "sadness", "ref_sadness_female.wav", 1.15),
 ]
-DIFFUSION_STEPS = 20
+DIFFUSION_STEPS = 16
 INTELL_CFG = 0.7
 SIM_CFG = 0.7
 
@@ -97,12 +97,25 @@ def main():
     ap.add_argument("--out-dir", required=True)
     args = ap.parse_args()
 
-    import torch
-    import soundfile as sf
-    import numpy as np
-
     os.makedirs(args.out_dir, exist_ok=True)
     mpath = os.path.join(args.out_dir, "stage2_manifest.json")
+    boot_path = os.path.join(args.out_dir, "stage2_bootstrap.log")
+    with open(boot_path, "w", encoding="utf-8") as bf:
+        bf.write(f"stage2 start seedvc_dir={args.seedvc_dir} stage1={args.stage1_dir}\n")
+        bf.write(f"seedvc exists={os.path.exists(args.seedvc_dir)} "
+                 f"inference_v2={os.path.exists(os.path.join(args.seedvc_dir, 'inference_v2.py'))}\n")
+    try:
+        import torch
+        import soundfile as sf
+        import numpy as np
+    except Exception as e:
+        import traceback
+        with open(boot_path, "a", encoding="utf-8") as bf:
+            bf.write(traceback.format_exc())
+        json.dump({"fatal_error": f"imports: {e!r}"}, open(mpath, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
+        print("FATAL imports:", e, flush=True)
+        return 1
     manifest = []
 
     def dump():
@@ -120,6 +133,8 @@ def main():
     except Exception as e:
         import traceback
         traceback.print_exc()
+        with open(boot_path, "a", encoding="utf-8") as bf:
+            bf.write(traceback.format_exc())
         json.dump({"fatal_error": repr(e)}, open(mpath, "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
         print("FATAL wrapper load:", e, flush=True)
