@@ -1,0 +1,12 @@
+FATAL ModuleNotFoundError("No module named 'numpy'")
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 53, in main
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+ASR FATAL ModuleNotFoundError("No module named 'numpy'")
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 144, in main
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+

@@ -1,0 +1,14 @@
+/tmp/venv_sok/lib/python3.11/site-packages/torch/_subclasses/functional_tensor.py:258: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+FATAL ModuleNotFoundError("No module named 'numpy'")
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 53, in main
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+ASR FATAL ModuleNotFoundError("No module named 'numpy'")
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 144, in main
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
