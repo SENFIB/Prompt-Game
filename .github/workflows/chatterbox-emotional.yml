@@ -1,0 +1,58 @@
+name: Chatterbox Persian emotional A/B/C test (ShEMO refs)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/chatterbox-emotional.yml'
+      - 'scripts/emotional_test.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chatterbox-emotional
+  cancel-in-progress: false
+
+jobs:
+  emotional-test:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pinned CPU PyTorch 2.6.0 (chatterbox-tts pins torch==2.6.0)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install Chatterbox + analysis stack
+        run: |
+          python -m pip install chatterbox-tts safetensors soundfile huggingface_hub librosa num2fawords sentencepiece
+
+      - name: Run emotional test (ShEMO download, refs, A/B/C generation, metrics)
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+          TOKENIZERS_PARALLELISM: "false"
+        run: python scripts/emotional_test.py
+
+      - name: Commit results back to branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f emotional_results
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "emotional test results (auto) [skip ci]"
+            git push
+          fi
+          ls -lh emotional_results/ || true
