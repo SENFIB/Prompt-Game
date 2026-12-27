@@ -1,0 +1,30 @@
+package API synthesize sig: (self, ipa: 'str', *, reference_audio: 'str | Path', reference_ipa: 'str', output: 'str | Path' = 'outputs/output.wav', nfe_step: 'int' = 32, speed: 'float' = 1.0, seed: 'int | None' = None, remove_silence: 'bool' = False, verbose: 'bool' = True) -> 'Path'
+convert sig: (self, text: 'str', *, max_new_tokens: 'int' = 512) -> 'str'
+loading G2P (PersianTextToIPA) ...
+G2P ready
+ref_ipa: 
+loading PersianIPAToSpeechF5 ...
+FATAL ImportError("cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_kia/lib/python3.11/site-packages/huggingface_hub/errors.py)")
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/kia_clone.py", line 52, in main
+    tts = PersianIPAToSpeechF5(device="cpu")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_kia/lib/python3.11/site-packages/persian_ipa_to_speech_f5/model.py", line 44, in __init__
+    from f5_tts.api import F5TTS
+  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/api.py", line 11, in <module>
+    from f5_tts.infer.utils_infer import (
+  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/infer/utils_infer.py", line 31, in <module>
+    from f5_tts.model import CFM
+  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/model/__init__.py", line 5, in <module>
+    from f5_tts.model.trainer import Trainer
+  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/model/trainer.py", line 19, in <module>
+    from f5_tts.model.dataset import DynamicBatchSampler, collate_fn
+  File "/tmp/venv_kia/lib/python3.11/site-packages/f5_tts/model/dataset.py", line 7, in <module>
+    from datasets import Dataset as Dataset_
+  File "/tmp/venv_kia/lib/python3.11/site-packages/datasets/__init__.py", line 17, in <module>
+    from .arrow_dataset import Column, Dataset
+  File "/tmp/venv_kia/lib/python3.11/site-packages/datasets/arrow_dataset.py", line 74, in <module>
+    from huggingface_hub.errors import BucketNotFoundError
+ImportError: cannot import name 'BucketNotFoundError' from 'huggingface_hub.errors' (/tmp/venv_kia/lib/python3.11/site-packages/huggingface_hub/errors.py)
+
+ASR seg1_ref: F1=0.684 :: مرکلز! مظنون از جاده منحرف شده و داره بدون کنسول رانندگی می کنه. سرخواست نیروی کومکی برای تقیب دارم.
