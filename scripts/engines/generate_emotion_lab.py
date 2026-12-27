@@ -68,9 +68,17 @@ def median_f0(x, sr):
 
 
 def split_phrases(text):
-    """تقسیم روی مرزهای جمله؛ نقطه‌گذاری همراه عبارت می‌ماند."""
-    parts = re.split(r"(?<=[.!?…])\s*|(?<=،)\s*", text)
-    return [p.strip() for p in parts if p and p.strip()]
+    """تقسیم روی مرزهای جمله؛ «...» یک نقطه‌گذاری واحد است و همراه عبارت می‌ماند.
+    بعد هر جمله روی ویرگول فارسی هم به عبارت‌های کوتاه‌تر تقسیم می‌شود."""
+    sentences = [s.strip() for s in re.findall(r"[^.!?…]+(?:\.\.\.|[.!?…]+)?", text) if s.strip()]
+    phrases = []
+    for s in sentences:
+        if "،" in s:
+            bits = re.findall(r"[^،]+،?", s)
+            phrases.extend(b.strip() for b in bits if b.strip())
+        else:
+            phrases.append(s)
+    return phrases
 
 
 def pause_after(phrase, scale):
