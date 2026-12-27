@@ -1,0 +1,65 @@
+name: KiaBush Persian F5 Voice-A clone test
+
+on:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/kia-test.yml'
+      - 'scripts/kia_clone.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  HF_HUB_DOWNLOAD_TIMEOUT: "600"
+
+jobs:
+  kia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: System deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libsndfile1
+
+      - name: Clone Voice A with KiaBush Persian F5 (+ ASR check)
+        shell: bash
+        run: |
+          set +e
+          mkdir -p kia_results
+          python3 -m venv /tmp/venv_kia
+          P=/tmp/venv_kia/bin/pip
+          $P install --upgrade pip >> kia_results/pip_log.txt 2>&1
+          echo "== base ==" >> kia_results/pip_log.txt
+          $P install --quiet numpy scipy soundfile >> kia_results/pip_log.txt 2>&1; echo "base=$?" >> kia_results/pip_log.txt
+          echo "== torch ==" >> kia_results/pip_log.txt
+          $P install --quiet torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu >> kia_results/pip_log.txt 2>&1; echo "torch=$?" >> kia_results/pip_log.txt
+          echo "== kia package ==" >> kia_results/pip_log.txt
+          $P install --quiet persian-ipa-to-speech-f5 >> kia_results/pip_log.txt 2>&1; echo "kia=$?" >> kia_results/pip_log.txt
+          echo "== tf/fw ==" >> kia_results/pip_log.txt
+          $P install --quiet "transformers>=4.48,<5" "huggingface_hub>=0.30,<1.0" faster-whisper >> kia_results/pip_log.txt 2>&1; echo "tf=$?" >> kia_results/pip_log.txt
+          /tmp/venv_kia/bin/python -c "import numpy, torch, soundfile; from persian_ipa_to_speech_f5 import PersianIPAToSpeechF5, PersianTextToIPA; print('IMPORTS_OK')" >> kia_results/pip_log.txt 2>&1
+          /tmp/venv_kia/bin/python scripts/kia_clone.py > kia_results/stdout.txt 2>&1
+          echo "exit=$?"
+          tail -30 kia_results/stdout.txt
+          exit 0
+
+      - name: Commit Kia results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add kia_results/
+          if git diff --cached --quiet; then echo "no new files"; exit 0; fi
+          git commit -m "KiaBush Persian F5 Voice-A clone outputs (auto) [skip ci]"
+          git pull --rebase origin arena/14d0f047-game-mod
+          git push origin HEAD:arena/14d0f047-game-mod
