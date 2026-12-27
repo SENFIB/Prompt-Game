@@ -18,7 +18,7 @@
    "seed": 42,
    "status": "ok",
    "file": "MAIN_neutral.wav",
-   "gen_seconds": 33.8,
+   "gen_seconds": 60.2,
    "metrics": {
     "duration_s": 4.8,
     "sample_rate": 24000,
@@ -37,7 +37,7 @@
    "seed": 42,
    "status": "ok",
    "file": "FEM_neutral.wav",
-   "gen_seconds": 21.4,
+   "gen_seconds": 43.5,
    "metrics": {
     "duration_s": 3.98,
     "sample_rate": 24000,

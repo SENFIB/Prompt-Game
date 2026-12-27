@@ -1,10 +1,10 @@
 Traceback (most recent call last):
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 419, in main
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 424, in main
     main_inner()
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 282, in main_inner
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 287, in main_inner
     pipe, save_audio = load_vevo()
                        ^^^^^^^^^^^
-  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 217, in load_vevo
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_stage2.py", line 222, in load_vevo
     pipe = VevoInferencePipeline(
            ^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/Prompt-Game/Prompt-Game/evc_results/work/Amphion/models/vc/vevo/vevo_utils.py", line 201, in __init__
