@@ -57,11 +57,12 @@ jobs:
           python -m venv /tmp/v2
           /tmp/v2/bin/pip install -q --upgrade pip
           /tmp/v2/bin/pip install -q "torch==2.4.0" "torchaudio==2.4.0" --index-url https://download.pytorch.org/whl/cpu
-          /tmp/v2/bin/pip install -q "transformers==4.46.3" "librosa==0.10.2" "soundfile==0.12.1" "numpy==1.26.4" "scipy==1.13.1" hydra-core einops munch pydub huggingface-hub tqdm pyyaml
+          /tmp/v2/bin/pip install -q "transformers==4.46.3" "librosa==0.10.2" "soundfile==0.12.1" "numpy==1.26.4" "scipy==1.13.1" hydra-core einops munch pydub huggingface-hub tqdm pyyaml matplotlib
 
       - name: Stage 2 - Seed-VC v2 emotional conversion of stage 1 WAVs
         env:
           HF_HUB_DOWNLOAD_TIMEOUT: "600"
+          HYDRA_FULL_ERROR: "1"
         run: |
           /tmp/v2/bin/python scripts/engines/run_evc_stage2.py \
             --seedvc-dir /tmp/seed-vc \
