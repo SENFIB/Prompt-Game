@@ -67,6 +67,7 @@ jobs:
           /tmp/venv_vevo/bin/pip install --upgrade pip
           /tmp/venv_vevo/bin/pip install "torch==2.0.1" "torchaudio==2.0.2" --index-url https://download.pytorch.org/whl/cpu
           /tmp/venv_vevo/bin/pip install -r evc_results/work/Amphion/models/vc/vevo/requirements.txt
+          /tmp/venv_vevo/bin/pip install "transformers==4.41.2" "accelerate==0.24.1"
           /tmp/venv_vevo/bin/pip install soundfile speechbrain faster-whisper requests ipython matplotlib pyworld pyyaml safetensors einops six
 
       - name: Stage 2 — Vevo-Style emotion conversion + ASR/SECS validation
