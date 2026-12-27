@@ -84,9 +84,12 @@ def load_wrapper(seedvc_dir, boot_path=None):
 
     sys.path.insert(0, seedvc_dir)
     os.chdir(seedvc_dir)
+    log("load: import hydra/omegaconf...")
     from hydra.utils import instantiate
     from omegaconf import DictConfig
-    log("load: instantiate cfg...")
+    log("load: hydra ok; instantiate cfg...")
+    log("load: cfg keys=" + ",".join(sorted(str(k) for k in
+        (yaml.safe_load(open("configs/v2/vc_wrapper.yaml", encoding="utf-8")) or {}).keys())))
     cfg = DictConfig(yaml.safe_load(open("configs/v2/vc_wrapper.yaml", encoding="utf-8")))
     wrapper = instantiate(cfg)
     log("load: instantiate done; load_checkpoints (HF download)...")
@@ -112,14 +115,44 @@ def main():
     os.makedirs(args.out_dir, exist_ok=True)
     mpath = os.path.join(args.out_dir, "stage2_manifest.json")
     boot_path = os.path.join(args.out_dir, "stage2_bootstrap.log")
+    def blog(msg):
+        try:
+            with open(boot_path, "a", encoding="utf-8") as bf:
+                bf.write(msg + "\n")
+                bf.flush()
+                os.fsync(bf.fileno())
+        except Exception:
+            pass
+        print(msg, flush=True)
+
     with open(boot_path, "w", encoding="utf-8") as bf:
         bf.write(f"stage2 start seedvc_dir={args.seedvc_dir} stage1={args.stage1_dir}\n")
         bf.write(f"seedvc exists={os.path.exists(args.seedvc_dir)} "
                  f"inference_v2={os.path.exists(os.path.join(args.seedvc_dir, 'inference_v2.py'))}\n")
     try:
+        import faulthandler
+        fh = open(boot_path, "a", buffering=1)
+        faulthandler.enable(file=fh)
+    except Exception:
+        pass
+
+    def rss():
+        try:
+            for line in open("/proc/self/status", encoding="utf-8"):
+                if line.startswith("VmRSS:"):
+                    return line.strip()
+        except Exception:
+            pass
+        return "VmRSS: ?"
+
+    try:
+        blog(f"import torch... {rss()}")
         import torch
+        blog(f"torch {torch.__version__} ok {rss()}")
         import soundfile as sf
+        blog(f"soundfile ok {rss()}")
         import numpy as np
+        blog(f"numpy ok {rss()}")
     except Exception as e:
         import traceback
         with open(boot_path, "a", encoding="utf-8") as bf:
