@@ -54,8 +54,9 @@ def build_command(ffmpeg, video, timeline_items, base_dir, out):
         parts.append(f"{delayed[0]}anull[dub]")
     else:
         parts.append("".join(delayed) + f"amix=inputs={n}:normalize=0:duration=longest[dub]")
-    # صدای اصلی: split برای کلید sidechain و مسیر اصلی
-    parts.append("[0:a]aresample=48000,asplit=2[orig][keysrc]")
+    # صدای اصلی مستقیم به sidechaincompress می‌رود (خروجی بلااستفاده split خطای binding می‌دهد)
+    parts.append("[0:a]aresample=48000[aorig]")
+    parts.append("[aorig]anull[orig]")
     parts.append("[dub]asplit=2[dubmix][dubkey]")
     parts.append("[orig][dubkey]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=300:makeup=1[ducked]")
     parts.append("[ducked][dubmix]amix=inputs=2:weights=1 1:normalize=0:duration=first,"
