@@ -5,28 +5,49 @@
    "engine": "edge-dilara-prosody",
    "segments": 3,
    "valid": true,
-   "gen_seconds": 1.0
+   "gen_seconds": 2.2
   },
   {
    "file": "pursuit_anxious_edge.wav",
    "engine": "edge-dilara-prosody",
    "segments": 3,
    "valid": true,
-   "gen_seconds": 1.0
+   "gen_seconds": 2.0
   },
   {
    "file": "pullover_angry_edge.wav",
    "engine": "edge-dilara-prosody",
    "segments": 2,
    "valid": true,
-   "gen_seconds": 0.6
+   "gen_seconds": 1.4
   },
   {
    "file": "pursuit_locked_v2.wav",
    "engine": "edge-dilara-prosody",
    "segments": 3,
    "valid": true,
-   "gen_seconds": 1.8
+   "gen_seconds": 1.9
+  },
+  {
+   "file": "pursuit_urgent_v3.wav",
+   "engine": "edge-dilara-prosody",
+   "segments": 1,
+   "valid": true,
+   "gen_seconds": 2.1
+  },
+  {
+   "file": "pursuit_anxious_v3.wav",
+   "engine": "edge-dilara-prosody",
+   "segments": 1,
+   "valid": true,
+   "gen_seconds": 1.6
+  },
+  {
+   "file": "pullover_angry_v3.wav",
+   "engine": "edge-dilara-prosody",
+   "segments": 1,
+   "valid": true,
+   "gen_seconds": 1.6
   }
  ],
  "reference_wav": "samples/ingame_dilara/r6_644491.wav",
