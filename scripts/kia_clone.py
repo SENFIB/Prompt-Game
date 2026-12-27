@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 """KiaBush Persian-IPA-to-Speech-F5 zero-shot clone of Voice A (seg1 ref).
 
-Persian text -> IPA (persian-text-to-ipa-byt5) -> F5 DiT cloned from
-refs/seg1_first8s.wav -> Vocos 24kHz. Then ASR intelligibility check.
-Outputs kia_results/kia_L1.wav, kia_L2.wav + logs. Always exits 0.
+G2P: try manual fp32 generation with KiaBush/persian-text-to-ipa-byt5;
+fall back to hand-written IPA (following the model card conventions).
+Then ASR intelligibility check. Outputs kia_results/*.wav + logs. Exits 0.
 """
 import os
 import re
 import json
 import traceback
-import inspect
 
 OUT = "kia_results"
 REF = "refs/seg1_first8s.wav"
@@ -18,6 +17,13 @@ REF_TEXT_FA = ("مرکز، مظنون از جاده منحرف شد و داره 
 LINES = {
     "L1": "مرکز، مظنون از جاده منحرف شد و داره بدون کنترل رانندگی می‌کنه، درخواست نیروی کمکی برای تعقیب دارم",
     "L2": "راننده، بزن کنار و ماشین رو متوقف کن. تکرار می‌کنم. بزن کنار و متوقف شو.",
+}
+# Hand-written IPA following KiaBush card conventions
+# (æ for a, ɒː for â, ʔ hamze, ɣ for q/gh, ɾ for r, tʃ/dʒ/ʃ, colloquial forms)
+HAND_IPA = {
+    "ref": "mæɾkæz, mæznun æz dʒɒːde monhæɾef ʃod o dɒːɾe bedune kontrol ɾɒːnændeɡi mikone, dæɾxɒːste niɾuje komæki bɾɒːje tæʔɣib dɒːɾæm.",
+    "L1": "mæɾkæz, mæznun æz dʒɒːde monhæɾef ʃod o dɒːɾe bedune kontrol ɾɒːnændeɡi mikone, dæɾxɒːste niɾuje komæki bɾɒːje tæʔɣib dɒːɾæm.",
+    "L2": "ɾɒːnænde, bezæn kenɒːɾ o mæʃiːn ɾo motævɣef kon. tekɾɒːɾ mikonæm. bezæn kenɒːɾ o motævɣef ʃo.",
 }
 
 
@@ -29,65 +35,82 @@ def log(msg):
         f.write(line + "\n")
 
 
+def manual_g2p(texts):
+    """Load ByT5 G2P in fp32 and generate. Returns dict label->ipa (best effort)."""
+    import torch
+    from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+    rid = "KiaBush/persian-text-to-ipa-byt5"
+    log(f"manual G2P load {rid} (fp32/cpu) ...")
+    tok = AutoTokenizer.from_pretrained(rid)
+    model = AutoModelForSeq2SeqLM.from_pretrained(rid, torch_dtype=torch.float32).to("cpu").eval()
+    log("manual G2P loaded")
+    out = {}
+    for label, text in texts.items():
+        try:
+            enc = tok(text, return_tensors="pt", truncation=True, max_length=512)
+            with torch.inference_mode():
+                gen = model.generate(**enc, max_new_tokens=256, num_beams=2)
+            s = tok.decode(gen[0], skip_special_tokens=True).strip()
+            out[label] = s
+            log(f"manual-g2p[{label}] len={len(s)} :: {s!r}")
+        except Exception as ex:
+            log(f"manual-g2p[{label}] FAILED {ex!r}")
+    return out
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     dump = {}
     try:
-        from persian_ipa_to_speech_f5 import PersianIPAToSpeechF5, PersianTextToIPA
-        log(f"package API synthesize sig: {inspect.signature(PersianIPAToSpeechF5.synthesize)}")
+        from persian_ipa_to_speech_f5 import PersianIPAToSpeechF5
+        # diagnose package G2P convert source (why empty on cpu)
         try:
-            log(f"convert sig: {inspect.signature(PersianTextToIPA.convert)}")
-        except Exception:
-            pass
+            import inspect
+            from persian_ipa_to_speech_f5 import PersianTextToIPA
+            src = inspect.getsource(PersianTextToIPA.convert)
+            log(f"convert source head: {src[:1200]}")
+        except Exception as ex:
+            log(f"convert source unavailable: {ex!r}")
 
-        log("loading G2P (PersianTextToIPA) ...")
-        g2p = PersianTextToIPA(device="cpu")
-        log("G2P ready")
+        texts = {"ref": REF_TEXT_FA, "L1": LINES["L1"], "L2": LINES["L2"],
+                 "test_salam": "سلام، خوبی؟"}
+        g2p_out = {}
+        try:
+            g2p_out = manual_g2p(texts)
+        except Exception as ex:
+            log(f"manual G2P FATAL {ex!r}")
+            log(traceback.format_exc()[-1200:])
 
-        def to_ipa(text, label):
-            outs = {}
-            variants = {
-                "orig": text,
-                "nopunct": re.sub(r"[،,.؟!؛:\-«»\"()]", " ", text),
-            }
-            for vn, vt in variants.items():
-                try:
-                    o = g2p.convert(vt.strip())
-                    outs[vn] = o
-                    log(f"ipa[{label}:{vn}] len={len(o or '')} :: {o!r}")
-                except Exception as ex:
-                    log(f"ipa[{label}:{vn}] FAILED {ex!r}")
-            # tests for debugging empty outputs
-            for t in ["سلام، خوبی؟", "مرکز", "سلام"]:
-                try:
-                    o = g2p.convert(t)
-                    log(f"ipa-test {t!r} -> {o!r}")
-                except Exception as ex:
-                    log(f"ipa-test {t!r} FAILED {ex!r}")
-            return outs.get("orig") or outs.get("nopunct") or ""
+        def pick(label):
+            cand = (g2p_out.get(label) or "").strip()
+            # sanity: must look like IPA (has latin/IPA chars, length>5)
+            if len(cand) > 5 and re.search(r"[a-zæɒʃʒɣɾʔ]", cand):
+                return cand, "g2p"
+            return HAND_IPA[label], "hand"
 
-        ref_ipa = to_ipa(REF_TEXT_FA, "ref")
+        ref_ipa, ref_src = pick("ref")
         dump["ref_ipa"] = ref_ipa
-        log(f"ref_ipa final: {ref_ipa!r}")
+        dump["ref_ipa_source"] = ref_src
+        dump["g2p_all"] = g2p_out
+        log(f"ref_ipa ({ref_src}): {ref_ipa!r}")
 
         log("loading PersianIPAToSpeechF5 ...")
         tts = PersianIPAToSpeechF5(device="cpu")
         log("TTS ready")
 
-        for tag, text in LINES.items():
+        for tag in ("L1", "L2"):
             try:
-                ipa = to_ipa(text, tag)
+                ipa, src = pick(tag)
                 dump[f"{tag}_ipa"] = ipa
-                log(f"{tag} ipa final: {ipa!r}")
+                dump[f"{tag}_ipa_source"] = src
+                log(f"{tag} ipa ({src}): {ipa!r}")
                 out_path = os.path.abspath(os.path.join(OUT, f"kia_{tag}.wav"))
                 log(f"{tag} synthesizing -> {out_path}")
-                try:
-                    tts.synthesize(ipa, reference_audio=os.path.abspath(REF),
-                                   reference_ipa=ref_ipa, output=out_path)
-                except TypeError:
-                    tts.synthesize(ipa, os.path.abspath(REF), ref_ipa, out_path)
+                tts.synthesize(ipa, reference_audio=os.path.abspath(REF),
+                               reference_ipa=ref_ipa, output=out_path,
+                               nfe_step=24, speed=1.0)
                 ok = os.path.exists(out_path) and os.path.getsize(out_path) > 1000
-                log(f"{tag} {'OK' if ok else 'NO FILE'} size={os.path.getsize(out_path) if ok else 0}")
+                log(f"{tag} {'OK' if ok else 'NO FILE'}")
             except Exception as ex:
                 log(f"{tag} FAILED {ex!r}")
                 log(traceback.format_exc()[-1800:])
