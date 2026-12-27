@@ -22,7 +22,7 @@
     "volume": "+0%",
     "display_text": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.",
     "tts_text": "توپ به سمت دروازه می‌رود و بازیکن با پای راست شوت می‌زند.",
-    "gen_seconds": 0.93,
+    "gen_seconds": 0.96,
     "orig_s": 4.728,
     "trimmed_start_s": 0.16,
     "pauses_capped": 0,
@@ -30,9 +30,9 @@
    },
    "metrics": {
     "duration_s": 3.74,
-    "rms_db": -18.4,
-    "logrms_std": 1.0769,
-    "f0_median_hz": 96.5
+    "rms_db": -18.3,
+    "logrms_std": 1.0775,
+    "f0_median_hz": 96.6
    }
   },
   {
@@ -49,7 +49,7 @@
     "volume": "+30%",
     "display_text": "گل! گلللل! توپ رفت توی دروازه!",
     "tts_text": "گل! گلللل! توپ رفت توی دروازه!",
-    "gen_seconds": 0.46,
+    "gen_seconds": 0.31,
     "orig_s": 4.32,
     "trimmed_start_s": 0.15,
     "pauses_capped": 2,
@@ -58,7 +58,7 @@
    "metrics": {
     "duration_s": 2.22,
     "rms_db": -16.0,
-    "logrms_std": 3.0639,
+    "logrms_std": 3.0628,
     "f0_median_hz": 83.3
    }
   },
@@ -76,7 +76,7 @@
     "volume": "+30%",
     "display_text": "این چه دفاعی است؟ چرا توپ را لو می‌دهی؟!",
     "tts_text": "این چه دفاعی است؟ چرا توپ را لو می‌دهی؟!",
-    "gen_seconds": 0.33,
+    "gen_seconds": 0.22,
     "orig_s": 3.672,
     "trimmed_start_s": 0.14,
     "pauses_capped": 1,
@@ -85,7 +85,7 @@
    "metrics": {
     "duration_s": 2.11,
     "rms_db": -16.0,
-    "logrms_std": 2.0586,
+    "logrms_std": 2.0469,
     "f0_median_hz": 132.6
    }
   },
@@ -103,7 +103,7 @@
     "volume": "+10%",
     "display_text": "اوووه... نزدیک بود! توپ به تیر دروازه خورد!",
     "tts_text": "اوووه... نزدیک بود! توپ به تیر دروازه خورد!",
-    "gen_seconds": 0.5,
+    "gen_seconds": 0.32,
     "orig_s": 4.608,
     "trimmed_start_s": 0.12,
     "pauses_capped": 2,
@@ -111,8 +111,8 @@
    },
    "metrics": {
     "duration_s": 2.62,
-    "rms_db": -18.3,
-    "logrms_std": 2.9148,
+    "rms_db": -18.2,
+    "logrms_std": 2.9156,
     "f0_median_hz": 98.3
    }
   },
@@ -130,7 +130,7 @@
     "volume": "-15%",
     "display_text": "گل خوردیم... حیف شد.",
     "tts_text": "گل خوردیم... حیف شد.",
-    "gen_seconds": 0.37,
+    "gen_seconds": 0.33,
     "orig_s": 3.864,
     "trimmed_start_s": 0.2,
     "pauses_capped": 1,
@@ -139,7 +139,7 @@
    "metrics": {
     "duration_s": 1.79,
     "rms_db": -17.1,
-    "logrms_std": 1.8769,
+    "logrms_std": 1.8797,
     "f0_median_hz": 72.4
    }
   },
@@ -157,7 +157,7 @@
     "volume": "+0%",
     "display_text": "تیم میزبان نیمهٔ دوم را خیلی بهتر شروع کرده است.",
     "tts_text": "تیم میزبان نیمهٔ دوم را خیلی بهتر شروع کرده است.",
-    "gen_seconds": 0.49,
+    "gen_seconds": 0.26,
     "orig_s": 4.392,
     "trimmed_start_s": 0.16,
     "pauses_capped": 0,
@@ -166,7 +166,7 @@
    "metrics": {
     "duration_s": 3.35,
     "rms_db": -15.1,
-    "logrms_std": 1.1433,
+    "logrms_std": 1.1434,
     "f0_median_hz": 120.9
    }
   },
@@ -179,22 +179,22 @@
    "info": {
     "voice": "fa-IR-FaridNeural",
     "emotion": "surprise",
-    "rate": "-5%",
-    "pitch": "-6Hz",
+    "rate": "+0%",
+    "pitch": "+0Hz",
     "volume": "+10%",
     "display_text": "وای! این ضربه را باور نمی‌کنم!",
     "tts_text": "وای! این ضربه را باور نمی‌کنم!",
-    "gen_seconds": 0.5,
-    "orig_s": 4.104,
-    "trimmed_start_s": 0.17,
+    "gen_seconds": 1.18,
+    "orig_s": 3.888,
+    "trimmed_start_s": 0.16,
     "pauses_capped": 1,
-    "proc_s": 2.27
+    "proc_s": 2.16
    },
    "metrics": {
-    "duration_s": 2.27,
-    "rms_db": -14.4,
-    "logrms_std": 1.9499,
-    "f0_median_hz": 115.4
+    "duration_s": 2.16,
+    "rms_db": -14.6,
+    "logrms_std": 2.1096,
+    "f0_median_hz": 120.3
    }
   },
   {
@@ -206,22 +206,22 @@
    "info": {
     "voice": "fa-IR-FaridNeural",
     "emotion": "fear",
-    "rate": "-5%",
-    "pitch": "-6Hz",
+    "rate": "+15%",
+    "pitch": "+0Hz",
     "volume": "+10%",
     "display_text": "مواظب باش... مواظب باش، دارد نزدیک می‌شود!",
     "tts_text": "مواظب باش... مواظب باش، دارد نزدیک می‌شود!",
-    "gen_seconds": 0.47,
-    "orig_s": 5.064,
-    "trimmed_start_s": 0.15,
+    "gen_seconds": 0.56,
+    "orig_s": 4.2,
+    "trimmed_start_s": 0.12,
     "pauses_capped": 1,
-    "proc_s": 3.23
+    "proc_s": 2.71
    },
    "metrics": {
-    "duration_s": 3.23,
-    "rms_db": -17.8,
-    "logrms_std": 1.9234,
-    "f0_median_hz": 77.8
+    "duration_s": 2.71,
+    "rms_db": -18.2,
+    "logrms_std": 1.9316,
+    "f0_median_hz": 81.2
    }
   },
   {
@@ -238,7 +238,7 @@
     "volume": "+0%",
     "display_text": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند.",
     "tts_text": "هواداران تیم‌شان را با تمام وجود تشویق می‌کنند.",
-    "gen_seconds": 0.69,
+    "gen_seconds": 0.24,
     "orig_s": 4.176,
     "trimmed_start_s": 0.17,
     "pauses_capped": 0,
@@ -247,8 +247,8 @@
    "metrics": {
     "duration_s": 3.18,
     "rms_db": -13.8,
-    "logrms_std": 1.2302,
-    "f0_median_hz": 194.3
+    "logrms_std": 1.2277,
+    "f0_median_hz": 195.9
    }
   },
   {
@@ -265,7 +265,7 @@
     "volume": "+25%",
     "display_text": "چه بازی هیجانی‌ای شده! گل دوم هم از راه رسید!",
     "tts_text": "چه بازی هیجانی‌ای شده! گل دوم هم از راه رسید!",
-    "gen_seconds": 0.57,
+    "gen_seconds": 0.26,
     "orig_s": 4.272,
     "trimmed_start_s": 0.16,
     "pauses_capped": 1,
@@ -273,9 +273,9 @@
    },
    "metrics": {
     "duration_s": 2.73,
-    "rms_db": -15.6,
-    "logrms_std": 1.9125,
-    "f0_median_hz": 202.5
+    "rms_db": -15.4,
+    "logrms_std": 1.9121,
+    "f0_median_hz": 202.1
    }
   },
   {
@@ -292,7 +292,7 @@
     "volume": "-15%",
     "display_text": "چه حیف... این موقعیت طلایی از دست رفت.",
     "tts_text": "چه حیف... این موقعیت طلایی از دست رفت.",
-    "gen_seconds": 0.52,
+    "gen_seconds": 0.32,
     "orig_s": 5.04,
     "trimmed_start_s": 0.21,
     "pauses_capped": 1,
@@ -301,8 +301,8 @@
    "metrics": {
     "duration_s": 2.89,
     "rms_db": -14.4,
-    "logrms_std": 1.7225,
-    "f0_median_hz": 189.7
+    "logrms_std": 1.7261,
+    "f0_median_hz": 190.5
    }
   }
  ],
@@ -336,9 +336,9 @@
   "metrics": {
    "duration_s": 14.08,
    "rms_db": -17.7,
-   "logrms_std": 3.9433,
-   "f0_median_hz": 93.3
+   "logrms_std": 3.9429,
+   "f0_median_hz": 93.7
   }
  },
- "total_seconds": 7.2
+ "total_seconds": 7.1
 }
