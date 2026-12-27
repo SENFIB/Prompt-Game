@@ -47,8 +47,8 @@ jobs:
           echo "== kia package ==" >> kia_results/pip_log.txt
           $P install --quiet persian-ipa-to-speech-f5 >> kia_results/pip_log.txt 2>&1; echo "kia=$?" >> kia_results/pip_log.txt
           echo "== tf/fw ==" >> kia_results/pip_log.txt
-          $P install --quiet "transformers>=4.48,<5" "huggingface_hub>=0.30,<1.0" faster-whisper >> kia_results/pip_log.txt 2>&1; echo "tf=$?" >> kia_results/pip_log.txt
-          /tmp/venv_kia/bin/python -c "import numpy, torch, soundfile; from persian_ipa_to_speech_f5 import PersianIPAToSpeechF5, PersianTextToIPA; print('IMPORTS_OK')" >> kia_results/pip_log.txt 2>&1
+          $P install --quiet "transformers>=4.48,<5" "huggingface_hub>=0.30,<1.0" datasets faster-whisper >> kia_results/pip_log.txt 2>&1; echo "tf=$?" >> kia_results/pip_log.txt
+          /tmp/venv_kia/bin/python -c "import numpy, torch, soundfile; from persian_ipa_to_speech_f5 import PersianIPAToSpeechF5, PersianTextToIPA; from f5_tts.model import DiT; print('IMPORTS_OK')" >> kia_results/pip_log.txt 2>&1
           /tmp/venv_kia/bin/python scripts/kia_clone.py > kia_results/stdout.txt 2>&1
           echo "exit=$?"
           tail -30 kia_results/stdout.txt

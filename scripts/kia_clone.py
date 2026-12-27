@@ -44,9 +44,31 @@ def main():
         g2p = PersianTextToIPA(device="cpu")
         log("G2P ready")
 
-        ref_ipa = g2p.convert(REF_TEXT_FA)
+        def to_ipa(text, label):
+            outs = {}
+            variants = {
+                "orig": text,
+                "nopunct": re.sub(r"[،,.؟!؛:\-«»\"()]", " ", text),
+            }
+            for vn, vt in variants.items():
+                try:
+                    o = g2p.convert(vt.strip())
+                    outs[vn] = o
+                    log(f"ipa[{label}:{vn}] len={len(o or '')} :: {o!r}")
+                except Exception as ex:
+                    log(f"ipa[{label}:{vn}] FAILED {ex!r}")
+            # tests for debugging empty outputs
+            for t in ["سلام، خوبی؟", "مرکز", "سلام"]:
+                try:
+                    o = g2p.convert(t)
+                    log(f"ipa-test {t!r} -> {o!r}")
+                except Exception as ex:
+                    log(f"ipa-test {t!r} FAILED {ex!r}")
+            return outs.get("orig") or outs.get("nopunct") or ""
+
+        ref_ipa = to_ipa(REF_TEXT_FA, "ref")
         dump["ref_ipa"] = ref_ipa
-        log(f"ref_ipa: {ref_ipa}")
+        log(f"ref_ipa final: {ref_ipa!r}")
 
         log("loading PersianIPAToSpeechF5 ...")
         tts = PersianIPAToSpeechF5(device="cpu")
@@ -54,9 +76,9 @@ def main():
 
         for tag, text in LINES.items():
             try:
-                ipa = g2p.convert(text)
+                ipa = to_ipa(text, tag)
                 dump[f"{tag}_ipa"] = ipa
-                log(f"{tag} ipa: {ipa}")
+                log(f"{tag} ipa final: {ipa!r}")
                 out_path = os.path.abspath(os.path.join(OUT, f"kia_{tag}.wav"))
                 log(f"{tag} synthesizing -> {out_path}")
                 try:
