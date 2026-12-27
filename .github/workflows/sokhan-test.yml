@@ -38,9 +38,19 @@ jobs:
           set +e
           mkdir -p sokhan_results
           python3 -m venv /tmp/venv_sok
-          /tmp/venv_sok/bin/pip install --quiet --upgrade pip
-          /tmp/venv_sok/bin/pip install --quiet torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
-          /tmp/venv_sok/bin/pip install --quiet f5-tts soundfile numpy scipy transformers huggingface_hub faster-whisper
+          P=/tmp/venv_sok/bin/pip
+          $P install --upgrade pip >> sokhan_results/pip_log.txt 2>&1
+          echo "== base ==" >> sokhan_results/pip_log.txt
+          $P install --quiet numpy scipy soundfile >> sokhan_results/pip_log.txt 2>&1; echo "base=$?" >> sokhan_results/pip_log.txt
+          echo "== torch ==" >> sokhan_results/pip_log.txt
+          $P install --quiet torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu >> sokhan_results/pip_log.txt 2>&1; echo "torch=$?" >> sokhan_results/pip_log.txt
+          echo "== f5-tts ==" >> sokhan_results/pip_log.txt
+          $P install --quiet f5-tts >> sokhan_results/pip_log.txt 2>&1; echo "f5=$?" >> sokhan_results/pip_log.txt
+          echo "== transformers/hub ==" >> sokhan_results/pip_log.txt
+          $P install --quiet "transformers==4.48.0" huggingface_hub >> sokhan_results/pip_log.txt 2>&1; echo "tf=$?" >> sokhan_results/pip_log.txt
+          echo "== faster-whisper ==" >> sokhan_results/pip_log.txt
+          $P install --quiet faster-whisper >> sokhan_results/pip_log.txt 2>&1; echo "fw=$?" >> sokhan_results/pip_log.txt
+          /tmp/venv_sok/bin/python -c "import numpy, torch, transformers, f5_tts, soundfile; print('IMPORTS_OK')" >> sokhan_results/pip_log.txt 2>&1
           /tmp/venv_sok/bin/python scripts/sokhan_clone.py > sokhan_results/stdout.txt 2>&1
           echo "exit=$?"
           tail -30 sokhan_results/stdout.txt
