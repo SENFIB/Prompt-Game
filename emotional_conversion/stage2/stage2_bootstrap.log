@@ -1,2 +1,6 @@
 stage2 start seedvc_dir=/tmp/seed-vc stage1=work/output/tests/evc/stage1
 seedvc exists=True inference_v2=True
+import torch... VmRSS:	   12112 kB
+torch 2.4.0+cpu ok VmRSS:	  268800 kB
+soundfile ok VmRSS:	  269760 kB
+numpy ok VmRSS:	  269760 kB
