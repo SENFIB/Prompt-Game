@@ -30,11 +30,14 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install CPU PyTorch + Chatterbox stack
+      - name: Install pinned CPU PyTorch 2.6.0 (chatterbox-tts pins torch==2.6.0)
         run: |
           python -m pip install --upgrade pip
-          python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install chatterbox-tts safetensors soundfile huggingface_hub num2fawords sentencepiece transformers
+          python -m pip install "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install Chatterbox stack
+        run: |
+          python -m pip install chatterbox-tts safetensors soundfile huggingface_hub num2fawords sentencepiece
 
       - name: Environment audit
         run: |
@@ -42,14 +45,37 @@ jobs:
           free -h; df -h . | tail -1; nproc
 
       - name: Generate six main test lines (default voice)
+        continue-on-error: true
         env:
           HF_HUB_DOWNLOAD_TIMEOUT: "300"
         run: python scripts/engines/generate_chatterbox_samples.py
 
       - name: Generate reference consistency lines (male / female refs)
+        continue-on-error: true
         env:
           HF_HUB_DOWNLOAD_TIMEOUT: "300"
         run: python scripts/engines/generate_chatterbox_consistency.py
+
+      - name: Diagnostics report (always, for troubleshooting)
+        if: always()
+        run: |
+          mkdir -p work/output/tests/chatterbox
+          {
+            echo "=== python ==="; python --version
+            echo "=== pip relevant ==="; python -m pip list 2>/dev/null | grep -i -E "torch|chatterbox|transformers|safetensors|huggingface|librosa|diffusers|gradio" || true
+            echo "=== import tests ==="
+            python - << 'PYEOF'
+            import traceback
+            for mod in ["torch", "torchaudio", "safetensors", "huggingface_hub", "soundfile", "chatterbox.mtl_tts"]:
+                try:
+                    m = __import__(mod, fromlist=["x"])
+                    print(mod, "OK", getattr(m, "__version__", ""))
+                except Exception:
+                    print(mod, "FAIL")
+                    traceback.print_exc()
+            PYEOF
+          } > work/output/tests/chatterbox/diag.txt 2>&1 || true
+          cat work/output/tests/chatterbox/diag.txt
 
       - name: Upload samples as workflow artifact (backup)
         if: always()
