@@ -234,14 +234,22 @@ def load_vevo():
 
 
 def convert(pipe, save_audio, src_wav, style_wav, out_path):
-    tmp = str(Path(out_path).with_suffix(".tmp.wav"))
     gen = pipe.inference_ar_and_fm(
         src_wav_path=str(src_wav), src_text=None,
         style_ref_wav_path=str(style_wav),
         timbre_ref_wav_path=str(src_wav),
     )
-    save_audio(gen, output_path=tmp)
-    y = load24k(tmp)
+    # Amphion save_audio relies on torchaudio.save (broken in the latest
+    # torchaudio without TorchCodec) -> write via soundfile ourselves.
+    import numpy as np, soundfile as sf
+    if hasattr(gen, "detach"):
+        y = gen.detach().cpu().float().numpy()
+    else:
+        y = np.asarray(gen)
+    y = np.squeeze(y)
+    if y.ndim > 1:
+        y = y[0] if y.shape[0] <= 2 and y.shape[-1] > 2 else y.reshape(-1)
+    y = np.asarray(y, dtype=np.float32).reshape(-1)
     return save_norm(y, out_path)
 
 
@@ -339,11 +347,13 @@ def main_inner():
         clf = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb",
                                              savedir=str(WORK / "ecapa"))
         def emb(p):
-            y, sr = torchaudio.load(str(p))
+            import soundfile as sf
+            y_np, sr = sf.read(str(p), dtype="float32", always_2d=False)
+            if y_np.ndim > 1:
+                y_np = y_np.mean(axis=1)
+            y = torch.from_numpy(y_np).unsqueeze(0)
             if sr != 16000:
                 y = torchaudio.functional.resample(y, sr, 16000)
-            if y.shape[0] > 1:
-                y = y.mean(dim=0, keepdim=True)
             with torch.no_grad():
                 return clf.encode_batch(y).squeeze().cpu().numpy()
         src_emb = {c: emb(p) for c, p in srcs.items() if p.exists()}
