@@ -1,0 +1,18 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    490 100    490   0      0    878      0                              0100    490 100    490   0      0    878      0                              0100    490 100    490   0      0    878      0                              0
+HTTP:200 SIZE:490
+== file ==
+work/fc27_stage3k_incoming/FC27_Stage3k_LocCollect.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 28 2026 20:11:24, uncompressed size 1030, method=deflate
+total 16
+drwxr-xr-x  2 runner runner 4096 Dec 28 16:46 .
+drwxr-xr-x 20 runner runner 4096 Dec 28 16:46 ..
+-rw-r--r--  1 runner runner  490 Dec 28 16:46 FC27_Stage3k_LocCollect.zip
+-rw-r--r--  1 runner runner  705 Dec 28 16:46 download_log.txt
+
+size=490 expected=490
+sha256=ec1f1f9912aef78ce1d413c1522ae914ebe9c4951661eb42fd1cfb1b5531edc3
+zip entries=1 (expect 1-2)
+  REPORT.txt
+badfile=None
