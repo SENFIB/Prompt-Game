@@ -1,17 +1,15 @@
-﻿# ============================================================
-#  Collect_FC27_TOCs.ps1
-#  EA SPORTS FC 27 - همه فایل های .toc پوشه Data\Win32 را پیدا
-#  می کند، ZIP می سازد و در Dropbox آپلود می کند.
-#  اجرا: روی RUN_COLLECT_TOCS.bat دابل کلیک کن
+# ============================================================
+#  FC27 TOC Collector
+#  1) Finds the game folder
+#  2) Copies ALL *.toc files from Data\Win32
+#  3) Makes FC27_All_TOCs.zip on Desktop
+#  4) Uploads it (Dropbox folder if installed, else you upload)
+#  Run: double-click RUN_COLLECT_TOCS.bat
 # ============================================================
 
 param([string]$GamePath = "")
 
 $ErrorActionPreference = "Stop"
-
-function Write-Step($msg) { Write-Host "`n==> $msg" -ForegroundColor Cyan }
-function Write-Ok($msg)   { Write-Host "[OK] $msg" -ForegroundColor Green }
-function Write-Warn2($msg){ Write-Host "[!] $msg" -ForegroundColor Yellow }
 
 function Find-GamePath {
     param([string]$Hint)
@@ -26,7 +24,16 @@ function Find-GamePath {
         "$env:ProgramFiles\Steam\steamapps\common\EA SPORTS FC 27"
     )
 
-    # مسیرهای نصب Steam (کتابخانه های دیگر)
+    # scan common roots like C:\Games
+    foreach ($root in @("C:\Games", "$env:ProgramFiles\EA Games", "${env:ProgramFiles(x86)}\EA Games")) {
+        if (Test-Path $root) {
+            Get-ChildItem $root -Directory -ErrorAction SilentlyContinue | ForEach-Object {
+                $candidates += $_.FullName
+            }
+        }
+    }
+
+    # other Steam libraries
     try {
         $vdfPaths = @(
             "$env:ProgramFiles\Steam\steamapps\libraryfolders.vdf",
@@ -43,16 +50,7 @@ function Find-GamePath {
         }
     } catch {}
 
-    # اسکن پوشه های رایج مثل C:\Games
-    foreach ($root in @("C:\Games", "$env:ProgramFiles\EA Games", "${env:ProgramFiles(x86)}\EA Games")) {
-        if (Test-Path $root) {
-            Get-ChildItem $root -Directory -ErrorAction SilentlyContinue | ForEach-Object {
-                $candidates += $_.FullName
-            }
-        }
-    }
-
-    # رجیستری (EA App و بقیه نصب کننده ها)
+    # registry (EA App etc.)
     try {
         $unKeys = @(
             "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*",
@@ -74,7 +72,6 @@ function Find-GamePath {
 }
 
 function Find-DropboxFolder {
-    # مسیر پوشه سینک Dropbox روی همین کامپیوتر
     $info = Join-Path $env:LOCALAPPDATA "Dropbox\info.json"
     if (Test-Path $info) {
         try {
@@ -89,21 +86,21 @@ function Find-DropboxFolder {
     return $null
 }
 
-# ---------------- شروع ----------------
-Write-Host "===============================================" -ForegroundColor Magenta
-Write-Host "  FC27 TOC Collector" -ForegroundColor Magenta
-Write-Host "===============================================" -ForegroundColor Magenta
+# ---------------- start ----------------
+Write-Host "========================================"
+Write-Host " FC27 TOC Collector"
+Write-Host "========================================"
 
-Write-Step "گشتن دنبال پوشه بازی..."
+Write-Host "`nStep 1/4: Finding game folder..."
 $game = Find-GamePath $GamePath
 
 if (-not $game) {
-    Write-Warn2 "پوشه بازی اتوماتیک پیدا نشد."
-    $game = Read-Host "مسیر پوشه بازی (همان که FC27.exe آنجاست) را Paste کن و Enter بزن"
+    Write-Host "Game folder NOT found automatically."
+    $game = Read-Host "Paste your game folder path, then press Enter"
     $game = $game.Trim().Trim('"')
 }
 
-# اگر کاربر مسیر فایل exe یا پوشه Data داده باشد، درستش می کنیم
+# fix if user pasted the .exe file or Data / Win32 folder
 if (Test-Path $game -PathType Leaf) { $game = Split-Path $game -Parent }
 $leaf = Split-Path $game -Leaf
 if ($leaf -eq "Win32") {
@@ -114,25 +111,24 @@ if ($leaf -eq "Win32") {
 
 $win32 = Join-Path $game "Data\Win32"
 if (-not (Test-Path $win32)) {
-    Write-Warn2 "پوشه Data\Win32 پیدا نشد:"
-    Write-Host "   $win32"
-    Write-Host "مسیر بازی اینه که دادی: $game"
-    Read-Host "`nEnter بزن تا بسته شود"
+    Write-Host "ERROR: Data\Win32 not found in:"
+    Write-Host "  $win32"
+    Read-Host "`nPress Enter to close"
     exit 1
 }
-Write-Ok "پوشه بازی: $game"
+Write-Host "OK Game folder: $game"
 
-Write-Step "جمع کردن همه فایل های toc..."
+Write-Host "`nStep 2/4: Collecting .toc files..."
 $tocs = @(Get-ChildItem -Path $win32 -Recurse -Filter *.toc -File)
 if ($tocs.Count -eq 0) {
-    Write-Warn2 "هیچ فایل tocی پیدا نشد!"
-    Read-Host "`nEnter بزن تا بسته شود"
+    Write-Host "ERROR: No .toc files found!"
+    Read-Host "`nPress Enter to close"
     exit 1
 }
 $totalMB = [math]::Round(($tocs | Measure-Object Length -Sum).Sum / 1MB, 2)
-Write-Ok "$($tocs.Count) فایل toc پیدا شد (حجم کل: $totalMB MB)"
+Write-Host "OK Found $($tocs.Count) .toc files ($totalMB MB)"
 
-Write-Step "ساختن ZIP..."
+Write-Host "`nStep 3/4: Making ZIP..."
 $desktop = [Environment]::GetFolderPath('Desktop')
 $zipPath = Join-Path $desktop "FC27_All_TOCs.zip"
 if (Test-Path $zipPath) { Remove-Item $zipPath -Force }
@@ -153,67 +149,69 @@ foreach ($f in $tocs) {
 
 Compress-Archive -Path (Join-Path $stage "*") -DestinationPath $zipPath -CompressionLevel Optimal
 $zipMB = [math]::Round((Get-Item $zipPath).Length / 1MB, 2)
-Write-Ok "ZIP ساخته شد: $zipPath ($zipMB MB)"
+Write-Host "OK ZIP ready: $zipPath ($zipMB MB)"
 
-# ---------------- آپلود ----------------
+Write-Host "`nStep 4/4: Upload"
 $uploaded = $false
 
 $dbx = Find-DropboxFolder
 if ($dbx) {
-    Write-Step "پوشه Dropbox پیدا شد؛ ZIP را آنجا می گذارم تا خودش آپلود شود..."
     $targetDir = Join-Path $dbx "Games\FC 27"
     if (-not (Test-Path $targetDir)) {
         New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
     }
     Copy-Item $zipPath (Join-Path $targetDir "FC27_All_TOCs.zip") -Force
-    Write-Ok "گذاشته شد اینجا:"
-    Write-Host "   $targetDir\FC27_All_TOCs.zip"
-    Write-Host "Dropbox خودش آپلودش می کند. چند ثانیه صبر کن تا سینک تمام شود."
+    Write-Host "OK Copied to your Dropbox folder:"
+    Write-Host "  $targetDir\FC27_All_TOCs.zip"
+    Write-Host "Dropbox will upload it by itself in a few seconds."
     $uploaded = $true
 }
 
 if (-not $uploaded) {
-    Write-Step "آپلود مستقیم با توکن Dropbox (اختیاری - می توانی رد شوی)"
-    Write-Host "اگر می خواهی: توکن را اینطوری بگیر:"
-    Write-Host "  1) برو dropbox.com/developers/apps و Create app بزن"
-    Write-Host "     (Scoped access + Full Dropbox)"
-    Write-Host "  2) تب Permissions: تیک files.metadata.write و files.content.write"
-    Write-Host "  3) تب Settings: دکمه Generate کنار Generated access token"
-    Write-Host "نمی خواهی؟ فقط Enter بزن و ZIP روی Desktop را دستی بکش توی Dropbox."
-    try {
-        $secure = Read-Host "توکن را Paste کن (یا Enter برای رد شدن)" -AsSecureString
-        $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure)
-        $token = [Runtime.InteropServices.Marshal]::PtrToStringAuto($bstr)
-        [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr)
-    } catch { $token = "" }
-
-    if ($token) {
+    Write-Host "Your ZIP is on the Desktop: FC27_All_TOCs.zip"
+    Write-Host "Easiest way: open dropbox.com -> Games/FC 27 -> Upload -> pick that file."
+    Write-Host ""
+    Write-Host "OR upload from here with a Dropbox token:"
+    Write-Host "  1) dropbox.com/developers/apps -> Create app (Scoped + Full Dropbox)"
+    Write-Host "  2) Permissions tab: tick files.content.write"
+    Write-Host "  3) Settings tab: Generate token, copy it"
+    $ans = Read-Host "Type TOKEN and press Enter, OR just press Enter to finish now"
+    if ($ans -eq "TOKEN") {
         try {
-            $arg = '{"path":"/Games/FC 27/FC27_All_TOCs.zip","mode":"overwrite","autorename":false,"mute":false}'
-            $headers = @{
-                "Authorization"    = "Bearer $token"
-                "Dropbox-API-Arg"  = $arg
+            $secure = Read-Host "Paste token" -AsSecureString
+            $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure)
+            $token = [Runtime.InteropServices.Marshal]::PtrToStringAuto($bstr)
+            [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr)
+        } catch { $token = "" }
+
+        if ($token) {
+            try {
+                $arg = '{"path":"/Games/FC 27/FC27_All_TOCs.zip","mode":"overwrite","autorename":false,"mute":false}'
+                $headers = @{
+                    "Authorization"   = "Bearer $token"
+                    "Dropbox-API-Arg" = $arg
+                }
+                $bytes = [IO.File]::ReadAllBytes($zipPath)
+                $resp = Invoke-RestMethod -Uri "https://content.dropboxapi.com/2/files/upload" `
+                    -Method Post -Headers $headers `
+                    -ContentType "application/octet-stream" -Body $bytes
+                Write-Host "OK Uploaded: $($resp.name)"
+                $uploaded = $true
+            } catch {
+                Write-Host "Upload failed: $($_.Exception.Message)"
+                Write-Host "Use the manual way (Desktop ZIP -> dropbox.com)."
             }
-            $bytes = [IO.File]::ReadAllBytes($zipPath)
-            $resp = Invoke-RestMethod -Uri "https://content.dropboxapi.com/2/files/upload" `
-                -Method Post -Headers $headers `
-                -ContentType "application/octet-stream" -Body $bytes
-            Write-Ok "آپلود شد! $($resp.name) ($($resp.size) bytes)"
-            $uploaded = $true
-        } catch {
-            Write-Warn2 "آپلود مستقیم نشد: $($_.Exception.Message)"
-            Write-Warn2 "ZIP روی Desktop است؛ دستی بکشش توی Dropbox."
         }
     }
 }
 
-Write-Host "`n===============================================" -ForegroundColor Magenta
+Write-Host "`n========================================"
 if ($uploaded) {
-    Write-Host "  تمام شد! حالا توی چت بگو: رسید" -ForegroundColor Green
+    Write-Host " DONE! Go back to chat and say: done"
 } else {
-    Write-Host "  ZIP روی Desktop آماده است: $zipPath" -ForegroundColor Yellow
-    Write-Host "  آن را بکش توی پوشه Games/FC 27 در Dropbox،" -ForegroundColor Yellow
-    Write-Host "  بعد توی چت بگو: رسید" -ForegroundColor Yellow
+    Write-Host " DONE (manual upload)."
+    Write-Host " ZIP on Desktop -> dropbox.com -> Games/FC 27 -> Upload"
+    Write-Host " Then go back to chat and say: done"
 }
-Write-Host "===============================================" -ForegroundColor Magenta
-Read-Host "`nEnter بزن تا پنجره بسته شود"
+Write-Host "========================================"
+Read-Host "`nPress Enter to close"
