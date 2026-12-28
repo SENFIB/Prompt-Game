@@ -66,7 +66,7 @@ def targeted_rate(line, base_rate):
     tgt = float(line.get("target_duration_s") or 0)
     if prev and tgt > 0:
         pct = base_pct + int(round((float(prev) / tgt - 1.0) * 100))
-        pct = max(-5, min(85, pct))
+        pct = max(-5, min(80, pct))
         return f"{pct:+d}%"
     return base_rate
 
@@ -139,7 +139,7 @@ async def synth_one(sem, line, ff_tmp_dir, results):
     gender = line.get("gender", "F")
     voice = VOICE_M if gender == "M" else VOICE_F
     rate, pitch = EMOTION_PROSODY.get(line.get("emotion", ""), ("+2%", "+1Hz"))
-    # v28: natural emotion rate only (no tempo targeting)
+    rate = targeted_rate(line, rate)  # v29: fit full sentence into original slot
     text = apply_pronunciation(line.get("fa", ""))
     out = os.path.join(OUT, wid + ".wav")
     entry = {"wave_id": wid, "gender": gender, "emotion": line.get("emotion"),
@@ -177,7 +177,7 @@ async def main_async():
         _seen = {str(x.get("wave_id")) for x in lines}
         for _x in json.load(open(_extra_path, encoding="utf-8")):
             if str(_x.get("wave_id")) not in _seen:
-                lines.append({k: _x.get(k) for k in ("wave_id", "fa", "gender", "emotion")})
+                lines.append({**{k: _x.get(k) for k in ("wave_id", "fa", "gender", "emotion")}, "target_duration_s": _x.get("en_dur")})
     os.makedirs(OUT, exist_ok=True)
     tmp = os.path.join(OUT, "_tmp_mp3")
     os.makedirs(tmp, exist_ok=True)
