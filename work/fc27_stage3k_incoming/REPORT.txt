@@ -1,0 +1,38 @@
+﻿Game folder: C:\Games\EA Sports FC 27
+
+===== 1) Legacy loc folders =====
+
+Folder: C:\Games\EA Sports FC 27\Data\loc
+  (not found)
+
+Folder: C:\Games\EA Sports FC 27\loc
+  (not found)
+
+Folder: C:\Games\EA Sports FC 27\Data\Win32\loc
+  files found: 14
+  FILE  br.toc  (620 bytes)
+  FILE  cs.toc  (620 bytes)
+  FILE  da.toc  (620 bytes)
+  FILE  de.toc  (620 bytes)
+  FILE  en.toc  (620 bytes)
+  FILE  es.toc  (620 bytes)
+  FILE  fr.toc  (620 bytes)
+  FILE  it.toc  (620 bytes)
+  FILE  no.toc  (620 bytes)
+  FILE  pl.toc  (620 bytes)
+  FILE  pt.toc  (620 bytes)
+  FILE  ru.toc  (620 bytes)
+  FILE  sv.toc  (620 bytes)
+  FILE  tw.toc  (620 bytes)
+
+Copied 0 files, 0 bytes total.
+
+===== 2) Any .db files under Data (names only) =====
+  (none found under Data)
+
+===== 3) Stage3g FA patch check =====
+Folder: C:\Games\EA Sports FC 27\Data\Win32\superbundlelayout\installpackage_00\en
+  FILE cas_01.cas  size=330323  modified=12/28/2026 5:43:08 PM
+
+===== 4) Data top-level folders =====
+  DIR Win32
