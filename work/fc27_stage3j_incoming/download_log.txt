@@ -1,0 +1,23 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 178.0k 100 178.0k   0      0 402.4k      0                              0100 178.0k 100 178.0k   0      0 402.4k      0                              0100 178.0k 100 178.0k   0      0 402.4k      0                              0
+HTTP:200 SIZE:182324
+== file ==
+work/fc27_stage3j_incoming/FC27_Stage3j_ArabicFonts.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 28 2026 19:36:58, uncompressed size 84841, method=deflate
+total 192
+drwxr-xr-x  2 runner runner   4096 Dec 28 16:10 .
+drwxr-xr-x 19 runner runner   4096 Dec 28 16:10 ..
+-rw-r--r--  1 runner runner 182324 Dec 28 16:10 FC27_Stage3j_ArabicFonts.zip
+-rw-r--r--  1 runner runner    710 Dec 28 16:10 download_log.txt
+
+size=182324 expected=182324
+sha256=6d1f446cc38c2fa311ada2b229b31eeadaf61d7efcd4cb74a518908ac47b02ac
+zip entries=6 (expect 6)
+  slices\001__ui__fontconfig_languageformat_arabicsa.bin
+  slices\002__ui__fontconfig_languageformat_arabicsa.bin
+  slices\003__ui__fontconfig_languageformat_arabicsa.bin
+  slices\004__ui__fontconfig_languageformat_english.bin
+  extraction_report.csv
+  extraction_report.txt
+badfile=None
