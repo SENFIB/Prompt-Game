@@ -1,0 +1,61 @@
+name: Cilla v2 dialogue test (5 project lines)
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/cilla-dialogue-test.yml'
+      - 'scripts/voice_api/generate_cilla_dialogue_test.py'
+      - 'scripts/dubbing/dub_texts.json'
+      - 'scripts/dubbing/dub_script.json'
+permissions:
+  contents: write
+concurrency:
+  group: cilla-dialogue-test
+  cancel-in-progress: false
+jobs:
+  cilla-dialogue-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate 5 Cilla Lite v2 dialogue test lines
+        id: gen
+        continue-on-error: true
+        env:
+          CILLA_API_KEY: ${{ secrets.CILLA_API_KEY }}
+        run: python scripts/voice_api/generate_cilla_dialogue_test.py
+      - name: Commit results to cilla-test-results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/cilla_dialogue/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf cilla_dialogue_samples
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin cilla-test-results >/dev/null 2>&1; then
+            git fetch origin cilla-test-results
+            git checkout -B cilla-test-results origin/cilla-test-results
+          else
+            git checkout -b cilla-test-results
+          fi
+          mkdir -p cilla_dialogue_samples
+          cp -r "$RUNNER_TEMP/gen/." cilla_dialogue_samples/ 2>/dev/null || true
+          git add -f cilla_dialogue_samples
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "Cilla v2 dialogue test results [skip ci]"
+            git push origin cilla-test-results
+          fi
+      - name: Report generation outcome
+        if: steps.gen.outcome == 'failure'
+        run: |
+          echo "Cilla generation step failed (see log above and STATUS.md on the cilla-test-results branch)."
+          echo "Most common cause: repository secret CILLA_API_KEY is not configured."
+          exit 1
