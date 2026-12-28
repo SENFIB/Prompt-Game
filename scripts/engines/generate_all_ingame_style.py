@@ -52,6 +52,10 @@ try:
     PREV_DUR = json.load(open(os.path.join(ROOT, "scripts", "dubbing", "prev_durations.json"), encoding="utf-8"))
 except Exception:
     PREV_DUR = {}
+try:
+    DUB_TEXTS = json.load(open(os.path.join(ROOT, "scripts", "dubbing", "dub_texts.json"), encoding="utf-8"))
+except Exception:
+    DUB_TEXTS = {}
 
 
 def targeted_rate(line, base_rate):
@@ -78,7 +82,7 @@ def apply_pronunciation(text):
     return text
 
 
-def prep_speech(x, sr, thr=0.02, max_pause=0.18, head=0.07, tail=0.15):
+def prep_speech(x, sr, thr=0.02, max_pause=0.22, head=0.07, tail=0.15):
     """عین prep_speech در dub_pipeline: برش سکوت اول/آخر + سقف مکث وسط ۱۸۰ms + فید."""
     fr = int(sr * 0.01)
     n = len(x) // fr
@@ -140,7 +144,8 @@ async def synth_one(sem, line, ff_tmp_dir, results):
     voice = VOICE_M if gender == "M" else VOICE_F
     rate, pitch = EMOTION_PROSODY.get(line.get("emotion", ""), ("+2%", "+1Hz"))
     rate = targeted_rate(line, rate)  # v29: fit full sentence into original slot
-    text = apply_pronunciation(line.get("fa", ""))
+    _fa = DUB_TEXTS.get(wid, line.get("fa", ""))
+    text = apply_pronunciation(_fa)
     out = os.path.join(OUT, wid + ".wav")
     entry = {"wave_id": wid, "gender": gender, "emotion": line.get("emotion"),
              "voice": voice, "rate": rate, "pitch": pitch}
