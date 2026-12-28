@@ -140,3 +140,10 @@ NEXT TEST (Stage3e): 24 largest FE screen prefabs - check if UI text
 lives as EBX prefab string literals (rivalry_menu had 3 sentences).
 If yes: full 16,592-prefab extraction (76.5MiB) with runner-side
 string extraction (avoid committing big zip).
+
+## Stage3e test verdict: prefab literals are NOT display texts (2026-12-28)
+24 FE/FUT screen prefabs parsed: 4407 strings, only 5 "sentences" and
+they are dev comments. Prefab strings = binding expressions, widget/
+property names. Display text comes from loc DB via component
+"localizestringfromlocaldatabase". Stage3f: extract that component
+EBX (1892B) to read its DB reference (imports/file GUID).

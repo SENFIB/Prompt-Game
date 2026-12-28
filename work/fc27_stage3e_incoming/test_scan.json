@@ -1,0 +1,122 @@
+{
+ "perfile": {
+  "001__globals__collectionshub_ecsprefab.bin": {
+   "n_strings": 784,
+   "n_sentences": 0
+  },
+  "002__globals__futoneclicksbc_ecsprefab.bin": {
+   "n_strings": 567,
+   "n_sentences": 4
+  },
+  "003__globals__tutorial_stepcontent_squadsplayerswap_1_ecsprefab.bin": {
+   "n_strings": 144,
+   "n_sentences": 0
+  },
+  "004__globals__subsetscreen_ecsprefab.bin": {
+   "n_strings": 578,
+   "n_sentences": 0
+  },
+  "005__globals__sellscreen_page_3steps_ecsprefab.bin": {
+   "n_strings": 81,
+   "n_sentences": 0
+  },
+  "006__globals__sellscreen_page_2steps_ecsprefab.bin": {
+   "n_strings": 81,
+   "n_sentences": 0
+  },
+  "007__globals__tutorial_stepcontent_playerstyles_3_ecsprefab.bin": {
+   "n_strings": 73,
+   "n_sentences": 0
+  },
+  "008__globals__tutorial_stepcontent_chemistryoverview_4_ecsprefab.bin": {
+   "n_strings": 90,
+   "n_sentences": 0
+  },
+  "009__globals__sellscreen_page_1step_ecsprefab.bin": {
+   "n_strings": 79,
+   "n_sentences": 0
+  },
+  "010__globals__gradingscreen_ecsprefab.bin": {
+   "n_strings": 303,
+   "n_sentences": 0
+  },
+  "011__globals__tutorial_stepcontent_squadsplayerswap_2_ecsprefab.bin": {
+   "n_strings": 89,
+   "n_sentences": 0
+  },
+  "012__globals__tutorial_stepcontent_chemistryoverview_1_ecsprefab.bin": {
+   "n_strings": 90,
+   "n_sentences": 0
+  },
+  "013__globals__sellscreen_stepcontent_ecsprefab.nopolicy.bin": {
+   "n_strings": 97,
+   "n_sentences": 0
+  },
+  "014__globals__sellscreen_page_ecsprefab.nopolicy.bin": {
+   "n_strings": 74,
+   "n_sentences": 0
+  },
+  "015__globals__sellscreen_headeranddescription_ecsprefab.nopolicy.bin": {
+   "n_strings": 67,
+   "n_sentences": 0
+  },
+  "016__globals__sellscreen_base_ecsprefab.nopolicy.bin": {
+   "n_strings": 68,
+   "n_sentences": 1
+  },
+  "017__globals__futtutorial_squadcontinuousswap_ecsprefab.bin": {
+   "n_strings": 57,
+   "n_sentences": 0
+  },
+  "018__globals__futtutorial_transfertarget_ecsprefab.bin": {
+   "n_strings": 57,
+   "n_sentences": 0
+  },
+  "019__globals__futtutorial_sbcgroup_ecsprefab.bin": {
+   "n_strings": 57,
+   "n_sentences": 0
+  },
+  "020__globals__tutorial_stepcontent_squadstraits_1_ecsprefab.bin": {
+   "n_strings": 52,
+   "n_sentences": 0
+  },
+  "021__globals__1csbc_expiredcompensationpopup_ecsprefab.bin": {
+   "n_strings": 252,
+   "n_sentences": 0
+  },
+  "022__globals__tutorial_stepcontent_playeroverview_1_ecsprefab.bin": {
+   "n_strings": 80,
+   "n_sentences": 0
+  },
+  "023__globals__futlgmeventopponentdetails_ecsprefab.bin": {
+   "n_strings": 351,
+   "n_sentences": 0
+  },
+  "024__globals__fccranium_craniumimagecycler_ecsprefab.bin": {
+   "n_strings": 236,
+   "n_sentences": 0
+  }
+ },
+ "sentences": [
+  [
+   "002__globals__futoneclicksbc_ecsprefab.bin",
+   "Should be visible only if the related HoldToConfirm button is fucuseable (enabled)."
+  ],
+  [
+   "002__globals__futoneclicksbc_ecsprefab.bin",
+   "Visibility and input control of this entity are controlled exclusively from the Grid_Section entity schematics to hide and disable the content of this warning while playing the item dissolve animations before granting the user a reward."
+  ],
+  [
+   "002__globals__futoneclicksbc_ecsprefab.bin",
+   "The filter Scrim should be visible only when any of the overlays is visible."
+  ],
+  [
+   "002__globals__futoneclicksbc_ecsprefab.bin",
+   "The entity has to be disabled and hidden when the user navigates to the Transfer Market tab (screen). We don't have information about current Tab available from the backend. We read it from the SelectedIndex field of the Tab_Group_FC_Logic component on the Tabs entity. I.e. the SelectedIndex has to be anything but 0."
+  ],
+  [
+   "016__globals__sellscreen_base_ecsprefab.nopolicy.bin",
+   "This entity holds the spawned page."
+  ]
+ ]
+}
