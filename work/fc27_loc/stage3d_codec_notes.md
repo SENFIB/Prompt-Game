@@ -78,3 +78,25 @@ payloads (needs small runner package) for structural diffing.
   sha256 e85767fb..., Dropbox id:nMUUWxQPPxsAAAAAAAATzw,
   link scl/fi/g61snwkqnrv8n8jjvinvu rlkey 8vqn4ytp0ook97lc9i9g9gev3.
   User to run + upload FC27_Stage3i_FontConfig.zip.
+
+## Font update 2 (Stage3i parsed, 2026-12-28)
+- Stage3i output fetched (run 52322936006, 200443 B): 69 slices, 67 decoded.
+  Manifest region files (file0) are NOT CAS-block framed: parse_manifest
+  directly on raw bytes (native DB; starts 0000xxxx d68e799d...).
+- arabicsa bundle = english bundle + fonts/winsoftpro-med (EBX314/RES55184)
+  + fonts/fc-rimeecs-arabic (EBX324/RES56964). Region files: 1 manifest +
+  EBXs (files1..32 arabicsa / 1..30 english) + RESs (files33..64 / 31..60).
+- All font RES (rtype 0x63994c5) are RAW TTF FILES (sfnt 0x00010000,
+  glyf/cmap/GSUB/post...). Verified on serieabarlow + expanded-heavy +
+  serieamono-digitsbold TTFs.
+- Font EBX (type cf1b9e6d...): strings [Fonts/<Name>, Rime-<Name>];
+  instance has res GUID ref @~80 and float 500.0 (arabic) vs 400.0 (latin) @96.
+  fc-rimeecs-arabic EBX strings: Fonts/FC-RimeECS-Arabic, Rime-WinSoftPro-Med-Arabic.
+- Repo already has Persian font: farsisaz/fonts/Shabnam{,-Bold,-Medium}.ttf.
+- Stage3j package prepared: arabicsa files 48 (jalliya RES), 61 (winsoftpro-med
+  RES), 63 (fc-rimeecs-arabic RES) + english file52 (cruyffsans-regular RES).
+  Zip FC27_Stage3j_ArabicFonts_Package.zip 10795 B sha256 1184a2d3...,
+  Dropbox id:nMUUWxQPPxsAAAAAAAAUGg link 43wc8k44vz328cv941viu rlkey fhbe9zwytmnctidc72a1h4utp.
+  Next: check Arabic TTF cmaps for Persian chars (U+067E,U+0686,U+06AF,U+0698,
+  U+06CC,U+200C,U+060C,U+061F); if missing, merge Shabnam glyphs into WinSoftPro
+  TTF (fontTools) and patch via append-to-cas_03 + ui.toc region offset patch.
