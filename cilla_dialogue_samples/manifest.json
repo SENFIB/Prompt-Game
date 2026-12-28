@@ -1,15 +1,53 @@
 {
- "generated_at_utc": "2026-12-28T14:07:39Z",
+ "generated_at_utc": "2026-12-28T14:10:03Z",
  "model": "cilla-lite",
  "model_display": "cilla-lite (Cilla Lite v2)",
  "auth_env_var": "CILLA_API_KEY",
- "auth_status": "not_configured",
- "usage_before": null,
- "usage_after": null,
- "credits_consumed": null,
+ "auth_status": "ok",
+ "usage_before": {
+  "plan": {
+   "id": "free",
+   "name": "Free",
+   "commercial": false
+  },
+  "period": {
+   "start": "2026-12-28T13:51:03.837894Z",
+   "resets_at": "2027-01-28T13:51:03.837894Z"
+  },
+  "credits": {
+   "limit": 10000,
+   "used": 1648,
+   "remaining": 8352
+  },
+  "concurrency": {
+   "limit": 1,
+   "in_progress": 0
+  }
+ },
+ "usage_after": {
+  "plan": {
+   "id": "free",
+   "name": "Free",
+   "commercial": false
+  },
+  "period": {
+   "start": "2026-12-28T13:51:03.837894Z",
+   "resets_at": "2027-01-28T13:51:03.837894Z"
+  },
+  "credits": {
+   "limit": 10000,
+   "used": 2508,
+   "remaining": 7492
+  },
+  "concurrency": {
+   "limit": 1,
+   "in_progress": 0
+  }
+ },
+ "credits_consumed": 0.0,
  "estimated_credits": 860,
- "ok_count": 0,
- "plan_note": "(CILLA_API_KEY env var is empty in this environment)",
+ "ok_count": 5,
+ "plan_note": "(plan: {'id': 'free', 'name': 'Free', 'commercial': False})",
  "lines": [
   {
    "index": 1,
@@ -32,8 +70,21 @@
    "text": "مظنون داره مقاومت می‌کنه. دارم آسیب می‌بینم.",
    "tagged_text_sent": "مظنون داره مقاومت می‌کنه. دارم آسیب می‌بینم.",
    "characters_sent": 44,
-   "generation_status": "not_configured",
-   "status": "not_configured"
+   "generation_status": "ok",
+   "credits": 0.0,
+   "request_id": "",
+   "cached": false,
+   "wav_ok": true,
+   "wav_channels": 1,
+   "wav_sample_width": 2,
+   "wav_sample_rate": 24000,
+   "wav_frames": 86400,
+   "wav_duration_s": 3.6,
+   "wav_rms_dbfs": -24.5,
+   "wav_sha256": "b1dadb57e4dfda4e",
+   "wav_bytes": 172844,
+   "status": "ok",
+   "duration_s": 3.6
   },
   {
    "index": 2,
@@ -56,8 +107,21 @@
    "text": "تأیید فرماندهی، واحد ویژه سر صحنه‌ست، من عقب‌نشینی می‌کنم.",
    "tagged_text_sent": "تأیید فرماندهی، واحد ویژه سر صحنه‌ست، من عقب‌نشینی می‌کنم.",
    "characters_sent": 58,
-   "generation_status": "not_configured",
-   "status": "not_configured"
+   "generation_status": "ok",
+   "credits": 0.0,
+   "request_id": "",
+   "cached": false,
+   "wav_ok": true,
+   "wav_channels": 1,
+   "wav_sample_width": 2,
+   "wav_sample_rate": 24000,
+   "wav_frames": 96960,
+   "wav_duration_s": 4.04,
+   "wav_rms_dbfs": -19.1,
+   "wav_sha256": "e2c087bd1ffe05f0",
+   "wav_bytes": 193964,
+   "status": "ok",
+   "duration_s": 4.04
   },
   {
    "index": 3,
@@ -80,8 +144,21 @@
    "text": "مرکز کنترل! مظنون از جاده منحرف شده و داره بدون کنترل رانندگی می‌کنه، درخواست نیروی کمکی برای تعقیب دارم!",
    "tagged_text_sent": "[angry:0.9]مرکز کنترل! مظنون از جاده منحرف شده و داره بدون کنترل رانندگی می‌کنه،[/angry] [pause 0.30s] [angry:0.8]درخواست نیروی کمکی برای تعقیب دارم![/angry]",
    "characters_sent": 157,
-   "generation_status": "not_configured",
-   "status": "not_configured"
+   "generation_status": "ok",
+   "credits": 0.0,
+   "request_id": "",
+   "cached": false,
+   "wav_ok": true,
+   "wav_channels": 1,
+   "wav_sample_width": 2,
+   "wav_sample_rate": 24000,
+   "wav_frames": 204960,
+   "wav_duration_s": 8.54,
+   "wav_rms_dbfs": -21.9,
+   "wav_sha256": "430e59c27e7e8066",
+   "wav_bytes": 409964,
+   "status": "ok",
+   "duration_s": 8.54
   },
   {
    "index": 4,
@@ -104,8 +181,21 @@
    "text": "با استفاده از آخرین فناوری توربو درایو ما، یه تزریق درخواستی از قدرت فوق‌العاده رو تحویل می‌ده تا از هر وضعیت ظریف کنترل سرعت بیرونت بیاره.",
    "tagged_text_sent": "[happy:0.85]با استفاده از آخرین فناوری توربو درایو ما، یه تزریق درخواستی از قدرت فوق‌العاده رو تحویل می‌ده تا از هر وضعیت ظریف کنترل سرعت بیرونت بیاره.[/happy]",
    "characters_sent": 159,
-   "generation_status": "not_configured",
-   "status": "not_configured"
+   "generation_status": "ok",
+   "credits": 0.0,
+   "request_id": "",
+   "cached": false,
+   "wav_ok": true,
+   "wav_channels": 1,
+   "wav_sample_width": 2,
+   "wav_sample_rate": 24000,
+   "wav_frames": 278400,
+   "wav_duration_s": 11.6,
+   "wav_rms_dbfs": -21.9,
+   "wav_sha256": "2ffffbeaf86c85d4",
+   "wav_bytes": 556844,
+   "status": "ok",
+   "duration_s": 11.6
   },
   {
    "index": 5,
@@ -128,9 +218,22 @@
    "text": "شهرستان سی‌کرست به جای نهایی سرعت تبدیل شده. زمین بازی محبوب‌ترین ماشین‌ها و راننده‌های دنیاست. اما اینجا بی‌قانون نیست؛ رقابت دائمی باعث ساخته شدن سریع‌ترین نیروی پلیس دنیا شده. پلیس کنترل سرعت سی‌کرست. اس‌سی‌پی‌دی هیچ هزینه‌ای رو برای نهایت سرعت دریغ نمی‌کنه و تو رو مجبور می‌کنه تاوانش رو بدی. هر روز راننده‌های جدید میان تا سی‌کرست رو رام کنن و از قانون فرار کنن. جستجوی نهایت رانندگی از اینجا شروع می‌شه. تو کدوم طرفی؟",
    "tagged_text_sent": "شهرستان سی‌کرست به جای نهایی سرعت تبدیل شده. زمین بازی محبوب‌ترین ماشین‌ها و راننده‌های دنیاست. اما اینجا بی‌قانون نیست؛ رقابت دائمی باعث ساخته شدن سریع‌ترین نیروی پلیس دنیا شده. پلیس کنترل سرعت سی‌کرست. اس‌سی‌پی‌دی هیچ هزینه‌ای رو برای نهایت سرعت دریغ نمی‌کنه و تو رو مجبور می‌کنه تاوانش رو بدی. هر روز راننده‌های جدید میان تا سی‌کرست رو رام کنن و از قانون فرار کنن. جستجوی نهایت رانندگی از اینجا شروع می‌شه. [happy:0.7]تو کدوم طرفی؟[/happy]",
    "characters_sent": 442,
-   "generation_status": "not_configured",
-   "status": "not_configured"
+   "generation_status": "ok",
+   "credits": 0.0,
+   "request_id": "",
+   "cached": false,
+   "wav_ok": true,
+   "wav_channels": 1,
+   "wav_sample_width": 2,
+   "wav_sample_rate": 24000,
+   "wav_frames": 713040,
+   "wav_duration_s": 29.71,
+   "wav_rms_dbfs": -18.4,
+   "wav_sha256": "a2ed69407f3aa29a",
+   "wav_bytes": 1426124,
+   "status": "ok",
+   "duration_s": 29.71
   }
  ],
- "comparison_file": null
+ "comparison_file": "comparison_cilla_dialogue_5.wav"
 }

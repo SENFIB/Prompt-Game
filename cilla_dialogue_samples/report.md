@@ -1,23 +1,23 @@
 # Cilla v2 Dialogue Test — Technical Report
 
-Generated: 2026-12-28T14:07:39Z · Model: **cilla-lite (Cilla Lite v2)** (`cilla-lite`) ·
-Auth env var: `CILLA_API_KEY` (value never logged) · Auth result: **not_configured**
+Generated: 2026-12-28T14:10:03Z · Model: **cilla-lite (Cilla Lite v2)** (`cilla-lite`) ·
+Auth env var: `CILLA_API_KEY` (value never logged) · Auth result: **ok**
 
 ## Summary
-- Real API authentication: **not_configured** (CILLA_API_KEY env var is empty in this environment)
+- Real API authentication: **ok** (plan: {'id': 'free', 'name': 'Free', 'commercial': False})
 - Lines requested: 5 existing project dialogue lines (one per project emotion context)
-- Lines generated & verified: 0/5
-- Credits consumed (sum of per-request `X-Cilla-Credits`): None
-- Usage before: None · after: None
+- Lines generated & verified: 5/5
+- Credits consumed (sum of per-request `X-Cilla-Credits`): 0.0
+- Usage before: {'limit': 10000, 'used': 1648, 'remaining': 8352} · after: {'limit': 10000, 'used': 2508, 'remaining': 7492}
 
 ## Files
 | # | wave | character (gender) | Cilla voice | emotion: project -> API | status | dur s | credits | file |
 |---|------|--------------------|-------------|--------------------------|--------|-------|---------|------|
-| 1 | 921908 | female_formal (F) | parisa | calm_conversation -> neutral (no tag) | not_configured | - | - | `01_calm_neutral_921908_parisa.wav` |
-| 2 | 921547 | male_drama (M) | shahin | confidence_authority -> neutral (no tag) | not_configured | - | - | `02_confidence_authority_921547_shahin.wav` |
-| 3 | 818900 | female_expressive (F) | mana | urgency_tension -> angry | not_configured | - | - | `03_urgency_dispatch_818900_mana.wav` |
-| 4 | 922260 | female_expressive (M) | milad | happiness_excitement -> happy | not_configured | - | - | `04_happiness_excitement_922260_milad.wav` |
-| 5 | 786636 | male_epic (M) | shahin | surprise_shock -> happy on final sentence only | not_configured | - | - | `05_surprise_shock_786636_shahin.wav` |
+| 1 | 921908 | female_formal (F) | parisa | calm_conversation -> neutral (no tag) | ok | 3.6 | 0.0 | `01_calm_neutral_921908_parisa.wav` |
+| 2 | 921547 | male_drama (M) | shahin | confidence_authority -> neutral (no tag) | ok | 4.04 | 0.0 | `02_confidence_authority_921547_shahin.wav` |
+| 3 | 818900 | female_expressive (F) | mana | urgency_tension -> angry | ok | 8.54 | 0.0 | `03_urgency_dispatch_818900_mana.wav` |
+| 4 | 922260 | female_expressive (M) | milad | happiness_excitement -> happy | ok | 11.6 | 0.0 | `04_happiness_excitement_922260_milad.wav` |
+| 5 | 786636 | male_epic (M) | shahin | surprise_shock -> happy on final sentence only | ok | 29.71 | 0.0 | `05_surprise_shock_786636_shahin.wav` |
 
 Comparison file: `comparison_cilla_dialogue_5.wav` (the five samples in order, 0.7 s silence between).
 
