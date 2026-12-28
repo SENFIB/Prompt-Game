@@ -11,26 +11,6 @@
    "duration_s": 2.32
   },
   {
-   "wave_id": "818897",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+17%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 4.25
-  },
-  {
-   "wave_id": "922845",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 5.4
-  },
-  {
    "wave_id": "818299",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -48,7 +28,37 @@
    "rate": "+15%",
    "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 1.81
+   "duration_s": 1.8
+  },
+  {
+   "wave_id": "818306",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "-1%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 7.17
+  },
+  {
+   "wave_id": "922845",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.86
+  },
+  {
+   "wave_id": "818897",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+17%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 4.8
   },
   {
    "wave_id": "962269",
@@ -91,16 +101,6 @@
    "duration_s": 5.24
   },
   {
-   "wave_id": "818306",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "-1%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 7.17
-  },
-  {
    "wave_id": "818330",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -109,16 +109,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 5.56
-  },
-  {
-   "wave_id": "922248",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+3%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.74
   },
   {
    "wave_id": "922254",
@@ -131,14 +121,14 @@
    "duration_s": 11.19
   },
   {
-   "wave_id": "962377",
+   "wave_id": "922248",
    "gender": "F",
    "emotion": "calm_conversation",
    "voice": "fa-IR-DilaraNeural",
    "rate": "+3%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 4.32
+   "duration_s": 2.74
   },
   {
    "wave_id": "922450",
@@ -149,6 +139,16 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 2.84
+  },
+  {
+   "wave_id": "962377",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+3%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.32
   },
   {
    "wave_id": "962333",
@@ -181,6 +181,16 @@
    "duration_s": 1.1
   },
   {
+   "wave_id": "962323",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+6%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.35
+  },
+  {
    "wave_id": "962325",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -201,16 +211,6 @@
    "duration_s": 3.96
   },
   {
-   "wave_id": "962323",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+6%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.35
-  },
-  {
    "wave_id": "922517",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -221,16 +221,6 @@
    "duration_s": 4.98
   },
   {
-   "wave_id": "922516",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 2.02
-  },
-  {
    "wave_id": "962386",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -239,6 +229,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 5.97
+  },
+  {
+   "wave_id": "922516",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 2.02
   },
   {
    "wave_id": "921546",
@@ -261,6 +261,16 @@
    "duration_s": 24.89
   },
   {
+   "wave_id": "818308",
+   "gender": "M",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "-3%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 4.2
+  },
+  {
    "wave_id": "922452",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -269,16 +279,6 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 5.15
-  },
-  {
-   "wave_id": "922263",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+3%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 7.89
   },
   {
    "wave_id": "921911",
@@ -291,6 +291,16 @@
    "duration_s": 3.56
   },
   {
+   "wave_id": "922263",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+3%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 7.89
+  },
+  {
    "wave_id": "962367",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -299,16 +309,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 2.0
-  },
-  {
-   "wave_id": "818308",
-   "gender": "M",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "-3%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 4.2
   },
   {
    "wave_id": "922895",
@@ -321,16 +321,6 @@
    "duration_s": 3.98
   },
   {
-   "wave_id": "922449",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 3.17
-  },
-  {
    "wave_id": "922448",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -339,6 +329,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 3.36
+  },
+  {
+   "wave_id": "922449",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 3.17
   },
   {
    "wave_id": "818291",
@@ -351,16 +351,6 @@
    "duration_s": 5.36
   },
   {
-   "wave_id": "922518",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.47
-  },
-  {
    "wave_id": "962321",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -369,6 +359,16 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 6.26
+  },
+  {
+   "wave_id": "922518",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.47
   },
   {
    "wave_id": "818896",
@@ -381,6 +381,16 @@
    "duration_s": 3.91
   },
   {
+   "wave_id": "818682",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 3.62
+  },
+  {
    "wave_id": "818292",
    "gender": "M",
    "emotion": "confidence_authority",
@@ -389,16 +399,6 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 5.06
-  },
-  {
-   "wave_id": "818301",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+3%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 7.26
   },
   {
    "wave_id": "921912",
@@ -411,6 +411,16 @@
    "duration_s": 2.1
   },
   {
+   "wave_id": "818301",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+3%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 7.26
+  },
+  {
    "wave_id": "962308",
    "gender": "F",
    "emotion": "urgency_tension",
@@ -421,26 +431,6 @@
    "duration_s": 2.69
   },
   {
-   "wave_id": "818682",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.62
-  },
-  {
-   "wave_id": "962332",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+7%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.07
-  },
-  {
    "wave_id": "818263",
    "gender": "M",
    "emotion": "confidence_authority",
@@ -449,6 +439,16 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 3.96
+  },
+  {
+   "wave_id": "962349",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "-5%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 3.12
   },
   {
    "wave_id": "818271",
@@ -479,16 +479,6 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 3.91
-  },
-  {
-   "wave_id": "962349",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "-5%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.12
   },
   {
    "wave_id": "962326",
@@ -561,14 +551,14 @@
    "duration_s": 1.84
   },
   {
-   "wave_id": "922912",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
+   "wave_id": "922238",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 5.41
+   "duration_s": 2.93
   },
   {
    "wave_id": "962445",
@@ -581,24 +571,24 @@
    "duration_s": 4.79
   },
   {
-   "wave_id": "922238",
+   "wave_id": "818298",
    "gender": "M",
    "emotion": "calm_conversation",
    "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
+   "rate": "+3%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 2.93
+   "duration_s": 7.88
   },
   {
-   "wave_id": "922456",
+   "wave_id": "922912",
    "gender": "F",
-   "emotion": "calm_conversation",
+   "emotion": "confidence_authority",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "-5%",
-   "pitch": "+1Hz",
+   "rate": "+9%",
+   "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 2.17
+   "duration_s": 5.88
   },
   {
    "wave_id": "962180",
@@ -611,14 +601,14 @@
    "duration_s": 3.44
   },
   {
-   "wave_id": "962348",
+   "wave_id": "922456",
    "gender": "F",
-   "emotion": "urgency_tension",
+   "emotion": "calm_conversation",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+14%",
-   "pitch": "+5Hz",
+   "rate": "-5%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 3.71
+   "duration_s": 2.17
   },
   {
    "wave_id": "922490",
@@ -629,6 +619,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 4.25
+  },
+  {
+   "wave_id": "962348",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+14%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 3.71
   },
   {
    "wave_id": "962391",
@@ -671,16 +671,6 @@
    "duration_s": 3.41
   },
   {
-   "wave_id": "818298",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+3%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 7.88
-  },
-  {
    "wave_id": "922503",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -701,6 +691,16 @@
    "duration_s": 4.94
   },
   {
+   "wave_id": "818329",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "-4%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.09
+  },
+  {
    "wave_id": "818257",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -719,16 +719,6 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 3.48
-  },
-  {
-   "wave_id": "818329",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "-4%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 4.09
   },
   {
    "wave_id": "962329",
@@ -761,6 +751,26 @@
    "duration_s": 4.6
   },
   {
+   "wave_id": "818326",
+   "gender": "M",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+5%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 4.56
+  },
+  {
+   "wave_id": "818302",
+   "gender": "M",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+7%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 8.55
+  },
+  {
    "wave_id": "922489",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -791,16 +801,6 @@
    "duration_s": 3.39
   },
   {
-   "wave_id": "818326",
-   "gender": "M",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+5%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 4.56
-  },
-  {
    "wave_id": "922470",
    "gender": "F",
    "emotion": "urgency_tension",
@@ -819,16 +819,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 4.89
-  },
-  {
-   "wave_id": "818302",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+7%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 8.55
   },
   {
    "wave_id": "818297",
@@ -891,16 +881,6 @@
    "duration_s": 5.73
   },
   {
-   "wave_id": "922471",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 4.41
-  },
-  {
    "wave_id": "921908",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -911,6 +891,26 @@
    "duration_s": 2.44
   },
   {
+   "wave_id": "818325",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "-5%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 7.31
+  },
+  {
+   "wave_id": "922471",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 4.41
+  },
+  {
    "wave_id": "818270",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -919,6 +919,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 3.6
+  },
+  {
+   "wave_id": "962332",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+7%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.07
   },
   {
    "wave_id": "922255",
@@ -951,14 +961,14 @@
    "duration_s": 7.33
   },
   {
-   "wave_id": "818325",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "-5%",
-   "pitch": "+1Hz",
+   "wave_id": "962089",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+13%",
+   "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 7.31
+   "duration_s": 3.8
   },
   {
    "wave_id": "818269",
@@ -971,16 +981,6 @@
    "duration_s": 2.54
   },
   {
-   "wave_id": "962089",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+13%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 3.8
-  },
-  {
    "wave_id": "921666",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -989,26 +989,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 4.93
-  },
-  {
-   "wave_id": "922820",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 5.42
-  },
-  {
-   "wave_id": "723531",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+7%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 7.42
   },
   {
    "wave_id": "922462",
@@ -1031,6 +1011,16 @@
    "duration_s": 3.91
   },
   {
+   "wave_id": "723531",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+7%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 7.42
+  },
+  {
    "wave_id": "785588",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -1039,6 +1029,16 @@
    "pitch": "+3Hz",
    "valid": true,
    "duration_s": 2.39
+  },
+  {
+   "wave_id": "922820",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+8%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.93
   },
   {
    "wave_id": "818267",
@@ -1051,14 +1051,14 @@
    "duration_s": 3.03
   },
   {
-   "wave_id": "922806",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
+   "wave_id": "818305",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 5.31
+   "duration_s": 4.75
   },
   {
    "wave_id": "962378",
@@ -1071,16 +1071,6 @@
    "duration_s": 7.26
   },
   {
-   "wave_id": "962346",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "-5%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.28
-  },
-  {
    "wave_id": "962090",
    "gender": "F",
    "emotion": "urgency_tension",
@@ -1089,6 +1079,16 @@
    "pitch": "+5Hz",
    "valid": true,
    "duration_s": 5.94
+  },
+  {
+   "wave_id": "962346",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "-5%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.28
   },
   {
    "wave_id": "922258",
@@ -1111,16 +1111,6 @@
    "duration_s": 4.12
   },
   {
-   "wave_id": "818305",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 4.75
-  },
-  {
    "wave_id": "818290",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1128,17 +1118,27 @@
    "rate": "+3%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 5.58
+   "duration_s": 5.57
   },
   {
-   "wave_id": "921549",
+   "wave_id": "922806",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.73
+  },
+  {
+   "wave_id": "818264",
    "gender": "M",
-   "emotion": "calm_conversation",
+   "emotion": "confidence_authority",
    "voice": "fa-IR-FaridNeural",
    "rate": "+7%",
-   "pitch": "+1Hz",
+   "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 2.86
+   "duration_s": 9.26
   },
   {
    "wave_id": "922508",
@@ -1151,6 +1151,16 @@
    "duration_s": 5.29
   },
   {
+   "wave_id": "921549",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+7%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.86
+  },
+  {
    "wave_id": "922451",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -1161,16 +1171,6 @@
    "duration_s": 2.91
   },
   {
-   "wave_id": "962171",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+14%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 4.17
-  },
-  {
    "wave_id": "922493",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -1179,6 +1179,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 4.57
+  },
+  {
+   "wave_id": "962171",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+14%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 4.17
   },
   {
    "wave_id": "962370",
@@ -1211,16 +1221,6 @@
    "duration_s": 1.26
   },
   {
-   "wave_id": "818264",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+7%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 9.26
-  },
-  {
    "wave_id": "922240",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1229,16 +1229,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 2.47
-  },
-  {
-   "wave_id": "922501",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+5%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.53
   },
   {
    "wave_id": "962385",
@@ -1281,26 +1271,6 @@
    "duration_s": 4.12
   },
   {
-   "wave_id": "922239",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.03
-  },
-  {
-   "wave_id": "922930",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 5.44
-  },
-  {
    "wave_id": "922237",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1309,6 +1279,26 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 2.27
+  },
+  {
+   "wave_id": "922501",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+5%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.01
+  },
+  {
+   "wave_id": "922239",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 3.03
   },
   {
    "wave_id": "922269",
@@ -1351,24 +1341,24 @@
    "duration_s": 0.97
   },
   {
-   "wave_id": "922919",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+3Hz",
+   "wave_id": "962179",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+6%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 5.15
+   "duration_s": 3.39
   },
   {
-   "wave_id": "962369",
+   "wave_id": "922930",
    "gender": "F",
    "emotion": "confidence_authority",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+6%",
+   "rate": "+10%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 5.51
+   "duration_s": 5.87
   },
   {
    "wave_id": "962345",
@@ -1381,54 +1371,24 @@
    "duration_s": 4.23
   },
   {
-   "wave_id": "818892",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+18%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 2.9
-  },
-  {
-   "wave_id": "922463",
+   "wave_id": "922919",
    "gender": "F",
    "emotion": "confidence_authority",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
+   "rate": "+8%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 4.55
+   "duration_s": 5.59
   },
   {
-   "wave_id": "962179",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
+   "wave_id": "962369",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
    "rate": "+6%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.39
-  },
-  {
-   "wave_id": "818296",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+0%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.44
-  },
-  {
-   "wave_id": "922802",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 5.3
+   "duration_s": 5.51
   },
   {
    "wave_id": "818309",
@@ -1441,6 +1401,36 @@
    "duration_s": 9.54
   },
   {
+   "wave_id": "922463",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 4.55
+  },
+  {
+   "wave_id": "818892",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+18%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 2.9
+  },
+  {
+   "wave_id": "818296",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+0%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 3.44
+  },
+  {
    "wave_id": "922265",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1451,36 +1441,6 @@
    "duration_s": 3.54
   },
   {
-   "wave_id": "818909",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+4%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 6.28
-  },
-  {
-   "wave_id": "962093",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+13%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 4.68
-  },
-  {
-   "wave_id": "922506",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+6%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 2.45
-  },
-  {
    "wave_id": "922262",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1488,7 +1448,7 @@
    "rate": "-5%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 0.95
+   "duration_s": 0.96
   },
   {
    "wave_id": "818314",
@@ -1501,14 +1461,14 @@
    "duration_s": 7.01
   },
   {
-   "wave_id": "922266",
+   "wave_id": "962093",
    "gender": "F",
-   "emotion": "calm_conversation",
+   "emotion": "urgency_tension",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+5%",
-   "pitch": "+1Hz",
+   "rate": "+13%",
+   "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 4.2
+   "duration_s": 4.68
   },
   {
    "wave_id": "818303",
@@ -1521,14 +1481,34 @@
    "duration_s": 3.74
   },
   {
-   "wave_id": "818313",
-   "gender": "M",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+10%",
-   "pitch": "+5Hz",
+   "wave_id": "922506",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+6%",
+   "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 7.81
+   "duration_s": 2.45
+  },
+  {
+   "wave_id": "818909",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+4%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 7.19
+  },
+  {
+   "wave_id": "922266",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+5%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.2
   },
   {
    "wave_id": "818304",
@@ -1541,14 +1521,14 @@
    "duration_s": 5.73
   },
   {
-   "wave_id": "921654",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+11%",
-   "pitch": "+3Hz",
+   "wave_id": "818313",
+   "gender": "M",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+10%",
+   "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 2.99
+   "duration_s": 7.81
   },
   {
    "wave_id": "922473",
@@ -1561,14 +1541,14 @@
    "duration_s": 1.93
   },
   {
-   "wave_id": "922502",
+   "wave_id": "921654",
    "gender": "F",
-   "emotion": "calm_conversation",
+   "emotion": "confidence_authority",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+4%",
-   "pitch": "+1Hz",
+   "rate": "+11%",
+   "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 4.22
+   "duration_s": 2.99
   },
   {
    "wave_id": "818893",
@@ -1579,6 +1559,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 3.73
+  },
+  {
+   "wave_id": "922502",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+4%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.22
   },
   {
    "wave_id": "962372",
@@ -1611,16 +1601,6 @@
    "duration_s": 1.06
   },
   {
-   "wave_id": "922492",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+3%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.99
-  },
-  {
    "wave_id": "818116",
    "gender": "F",
    "emotion": "urgency_tension",
@@ -1629,6 +1609,16 @@
    "pitch": "+5Hz",
    "valid": true,
    "duration_s": 7.19
+  },
+  {
+   "wave_id": "922492",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+3%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.99
   },
   {
    "wave_id": "818961",
@@ -1651,16 +1641,6 @@
    "duration_s": 3.82
   },
   {
-   "wave_id": "962347",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 4.05
-  },
-  {
    "wave_id": "818295",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -1671,24 +1651,14 @@
    "duration_s": 5.3
   },
   {
-   "wave_id": "818898",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
+   "wave_id": "922260",
+   "gender": "M",
+   "emotion": "happiness_excitement",
+   "voice": "fa-IR-FaridNeural",
    "rate": "+10%",
-   "pitch": "+3Hz",
+   "pitch": "+6Hz",
    "valid": true,
-   "duration_s": 4.97
-  },
-  {
-   "wave_id": "962328",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+1%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.77
+   "duration_s": 9.11
   },
   {
    "wave_id": "922232",
@@ -1701,6 +1671,26 @@
    "duration_s": 2.41
   },
   {
+   "wave_id": "962328",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+1%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.77
+  },
+  {
+   "wave_id": "818898",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.49
+  },
+  {
    "wave_id": "962320",
    "gender": "F",
    "emotion": "urgency_tension",
@@ -1711,14 +1701,14 @@
    "duration_s": 4.23
   },
   {
-   "wave_id": "922260",
-   "gender": "M",
-   "emotion": "happiness_excitement",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+10%",
-   "pitch": "+6Hz",
+   "wave_id": "818117",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 9.11
+   "duration_s": 0.87
   },
   {
    "wave_id": "962350",
@@ -1741,16 +1731,6 @@
    "duration_s": 6.54
   },
   {
-   "wave_id": "818117",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "-5%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 0.87
-  },
-  {
    "wave_id": "818895",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1759,16 +1739,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 1.59
-  },
-  {
-   "wave_id": "922786",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 3.55
   },
   {
    "wave_id": "818923",
@@ -1791,16 +1761,6 @@
    "duration_s": 5.05
   },
   {
-   "wave_id": "818899",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 4.05
-  },
-  {
    "wave_id": "818307",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -1809,16 +1769,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 5.87
-  },
-  {
-   "wave_id": "818300",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 5.59
   },
   {
    "wave_id": "818315",
@@ -1831,24 +1781,14 @@
    "duration_s": 8.22
   },
   {
-   "wave_id": "922259",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "-5%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.52
-  },
-  {
-   "wave_id": "922881",
+   "wave_id": "922786",
    "gender": "F",
    "emotion": "confidence_authority",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
+   "rate": "+8%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 5.16
+   "duration_s": 4.02
   },
   {
    "wave_id": "922267",
@@ -1861,6 +1801,36 @@
    "duration_s": 2.3
   },
   {
+   "wave_id": "818899",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 4.54
+  },
+  {
+   "wave_id": "922259",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "-5%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 2.52
+  },
+  {
+   "wave_id": "922802",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.82
+  },
+  {
    "wave_id": "922257",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -1869,26 +1839,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 4.98
-  },
-  {
-   "wave_id": "818118",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+15%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 2.09
-  },
-  {
-   "wave_id": "922505",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+6%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 1.31
   },
   {
    "wave_id": "818258",
@@ -1901,6 +1851,26 @@
    "duration_s": 6.55
   },
   {
+   "wave_id": "922505",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+6%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 1.31
+  },
+  {
+   "wave_id": "818118",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+15%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 2.09
+  },
+  {
    "wave_id": "922465",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -1911,6 +1881,16 @@
    "duration_s": 3.85
   },
   {
+   "wave_id": "922881",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.69
+  },
+  {
    "wave_id": "922797",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -1918,7 +1898,7 @@
    "rate": "+9%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 4.93
+   "duration_s": 5.5
   },
   {
    "wave_id": "922823",
@@ -1928,7 +1908,17 @@
    "rate": "+9%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 5.2
+   "duration_s": 5.71
+  },
+  {
+   "wave_id": "922261",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 6.13
   },
   {
    "wave_id": "818259",
@@ -1939,6 +1929,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 9.08
+  },
+  {
+   "wave_id": "921665",
+   "gender": "M",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 2.27
   },
   {
    "wave_id": "921548",
@@ -1958,17 +1958,17 @@
    "rate": "+7%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 2.47
+   "duration_s": 3.03
   },
   {
-   "wave_id": "921665",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
+   "wave_id": "962347",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 2.27
+   "duration_s": 4.05
   },
   {
    "wave_id": "962467",
@@ -1981,16 +1981,6 @@
    "duration_s": 5.7
   },
   {
-   "wave_id": "922261",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 6.13
-  },
-  {
    "wave_id": "922861",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -1998,17 +1988,27 @@
    "rate": "+9%",
    "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 5.21
+   "duration_s": 5.75
   },
   {
-   "wave_id": "818320",
-   "gender": "F",
+   "wave_id": "818327",
+   "gender": "M",
    "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
+   "voice": "fa-IR-FaridNeural",
    "rate": "+2%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 9.42
+   "duration_s": 6.61
+  },
+  {
+   "wave_id": "818119",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+13%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 2.84
   },
   {
    "wave_id": "818911",
@@ -2021,14 +2021,14 @@
    "duration_s": 2.02
   },
   {
-   "wave_id": "818119",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+13%",
-   "pitch": "+5Hz",
+   "wave_id": "818319",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "-5%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 2.84
+   "duration_s": 2.36
   },
   {
    "wave_id": "922268",
@@ -2051,36 +2051,6 @@
    "duration_s": 4.53
   },
   {
-   "wave_id": "818319",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "-5%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 2.36
-  },
-  {
-   "wave_id": "818327",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 6.61
-  },
-  {
-   "wave_id": "962384",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 5.36
-  },
-  {
    "wave_id": "818321",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -2101,24 +2071,14 @@
    "duration_s": 2.88
   },
   {
-   "wave_id": "818910",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 5.0
-  },
-  {
-   "wave_id": "921655",
+   "wave_id": "962384",
    "gender": "F",
    "emotion": "calm_conversation",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+4%",
+   "rate": "+2%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 4.6
+   "duration_s": 5.36
   },
   {
    "wave_id": "962373",
@@ -2131,24 +2091,24 @@
    "duration_s": 5.16
   },
   {
-   "wave_id": "818289",
+   "wave_id": "921655",
    "gender": "F",
    "emotion": "calm_conversation",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
+   "rate": "+4%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 7.49
+   "duration_s": 4.6
   },
   {
-   "wave_id": "818120",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+5Hz",
+   "wave_id": "818910",
+   "gender": "M",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 2.01
+   "duration_s": 6.09
   },
   {
    "wave_id": "818294",
@@ -2161,6 +2121,16 @@
    "duration_s": 5.98
   },
   {
+   "wave_id": "818120",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+8%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 2.01
+  },
+  {
    "wave_id": "921007",
    "gender": "M",
    "emotion": "urgency_tension",
@@ -2169,6 +2139,16 @@
    "pitch": "+5Hz",
    "valid": true,
    "duration_s": 1.95
+  },
+  {
+   "wave_id": "818289",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 7.49
   },
   {
    "wave_id": "922928",
@@ -2181,14 +2161,14 @@
    "duration_s": 3.1
   },
   {
-   "wave_id": "922936",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
+   "wave_id": "818331",
+   "gender": "M",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+12%",
+   "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 5.3
+   "duration_s": 4.25
   },
   {
    "wave_id": "922247",
@@ -2201,14 +2181,34 @@
    "duration_s": 7.45
   },
   {
-   "wave_id": "818331",
+   "wave_id": "818300",
    "gender": "M",
-   "emotion": "urgency_tension",
+   "emotion": "calm_conversation",
    "voice": "fa-IR-FaridNeural",
-   "rate": "+12%",
-   "pitch": "+5Hz",
+   "rate": "+2%",
+   "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 4.25
+   "duration_s": 5.59
+  },
+  {
+   "wave_id": "922936",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.85
+  },
+  {
+   "wave_id": "818256",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 8.43
   },
   {
    "wave_id": "818287",
@@ -2221,16 +2221,6 @@
    "duration_s": 3.1
   },
   {
-   "wave_id": "922486",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 3.78
-  },
-  {
    "wave_id": "818323",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -2241,6 +2231,16 @@
    "duration_s": 3.73
   },
   {
+   "wave_id": "922486",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 3.78
+  },
+  {
    "wave_id": "962376",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -2249,16 +2249,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 5.05
-  },
-  {
-   "wave_id": "818256",
-   "gender": "M",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
-   "valid": true,
-   "duration_s": 8.43
   },
   {
    "wave_id": "922243",
@@ -2278,7 +2268,7 @@
    "rate": "+8%",
    "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 1.35
+   "duration_s": 1.36
   },
   {
    "wave_id": "818743",
@@ -2291,16 +2281,6 @@
    "duration_s": 1.74
   },
   {
-   "wave_id": "818715",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+7%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 4.4
-  },
-  {
    "wave_id": "818288",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -2311,14 +2291,14 @@
    "duration_s": 3.39
   },
   {
-   "wave_id": "962390",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
+   "wave_id": "818715",
+   "gender": "M",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+7%",
+   "pitch": "+3Hz",
    "valid": true,
-   "duration_s": 4.3
+   "duration_s": 4.4
   },
   {
    "wave_id": "962375",
@@ -2331,6 +2311,16 @@
    "duration_s": 5.91
   },
   {
+   "wave_id": "962390",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.3
+  },
+  {
    "wave_id": "818324",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -2339,6 +2329,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 9.23
+  },
+  {
+   "wave_id": "818320",
+   "gender": "F",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 9.42
   },
   {
    "wave_id": "922491",
@@ -2358,7 +2358,7 @@
    "rate": "+14%",
    "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 3.25
+   "duration_s": 3.89
   },
   {
    "wave_id": "569761",
@@ -2401,26 +2401,6 @@
    "duration_s": 1.34
   },
   {
-   "wave_id": "921547",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 3.71
-  },
-  {
-   "wave_id": "922888",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "valid": true,
-   "duration_s": 5.22
-  },
-  {
    "wave_id": "922234",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -2429,6 +2409,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 1.3
+  },
+  {
+   "wave_id": "921547",
+   "gender": "M",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 3.71
   },
   {
    "wave_id": "818115",
@@ -2451,6 +2441,16 @@
    "duration_s": 6.02
   },
   {
+   "wave_id": "922888",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "valid": true,
+   "duration_s": 5.7
+  },
+  {
    "wave_id": "922250",
    "gender": "F",
    "emotion": "calm_conversation",
@@ -2459,16 +2459,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 8.53
-  },
-  {
-   "wave_id": "921653",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+13%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 4.02
   },
   {
    "wave_id": "818707",
@@ -2491,6 +2481,16 @@
    "duration_s": 4.28
   },
   {
+   "wave_id": "921653",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+13%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 4.02
+  },
+  {
    "wave_id": "922244",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -2499,16 +2499,6 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 5.0
-  },
-  {
-   "wave_id": "818123",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "-5%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 2.6
   },
   {
    "wave_id": "922246",
@@ -2521,6 +2511,16 @@
    "duration_s": 7.7
   },
   {
+   "wave_id": "818123",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "-5%",
+   "pitch": "+5Hz",
+   "valid": true,
+   "duration_s": 2.6
+  },
+  {
    "wave_id": "922256",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -2529,6 +2529,16 @@
    "pitch": "+1Hz",
    "valid": true,
    "duration_s": 1.3
+  },
+  {
+   "wave_id": "922236",
+   "gender": "M",
+   "emotion": "calm_conversation",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+8%",
+   "pitch": "+1Hz",
+   "valid": true,
+   "duration_s": 4.05
   },
   {
    "wave_id": "921644",
@@ -2551,24 +2561,14 @@
    "duration_s": 6.19
   },
   {
-   "wave_id": "818900",
+   "wave_id": "962383",
    "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+18%",
-   "pitch": "+5Hz",
-   "valid": true,
-   "duration_s": 5.8
-  },
-  {
-   "wave_id": "922236",
-   "gender": "M",
    "emotion": "calm_conversation",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+8%",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+2%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 4.05
+   "duration_s": 3.94
   },
   {
    "wave_id": "818268",
@@ -2578,17 +2578,17 @@
    "rate": "+3%",
    "pitch": "+1Hz",
    "valid": true,
-   "duration_s": 9.79
+   "duration_s": 9.78
   },
   {
-   "wave_id": "962383",
+   "wave_id": "818900",
    "gender": "F",
-   "emotion": "calm_conversation",
+   "emotion": "urgency_tension",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+2%",
-   "pitch": "+1Hz",
+   "rate": "+18%",
+   "pitch": "+5Hz",
    "valid": true,
-   "duration_s": 3.94
+   "duration_s": 7.11
   }
  ],
  "total": 259
