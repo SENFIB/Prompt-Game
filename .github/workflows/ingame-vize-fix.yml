@@ -1,0 +1,54 @@
+name: Regenerate interceptor lines with vizeh text
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/ingame-vize-fix.yml'
+      - 'scripts/engines/generate_vize_fix.py'
+      - 'scripts/dubbing/vize_wave_ids.json'
+permissions:
+  contents: write
+concurrency:
+  group: ingame-vize-fix
+  cancel-in-progress: false
+jobs:
+  vize-fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install edge-tts + ffmpeg binary + numpy
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts imageio-ffmpeg numpy
+      - name: Generate 31 vizeh lines
+        run: python scripts/engines/generate_vize_fix.py
+      - name: Commit WAVs to results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/vize_fix/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf all_ingame_samples
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ingame-vize-results >/dev/null 2>&1; then
+            git fetch origin ingame-vize-results
+            git checkout -B ingame-vize-results origin/ingame-vize-results
+          else
+            git checkout -b ingame-vize-results
+          fi
+          mkdir -p all_ingame_samples
+          cp -r "$RUNNER_TEMP/gen/." all_ingame_samples/ 2>/dev/null || true
+          git add -f all_ingame_samples
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "vizeh lines regenerated natural rate [skip ci]"
+            git push origin ingame-vize-results
+          fi
