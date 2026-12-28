@@ -1,0 +1,38 @@
+﻿EA SPORTS FC 27 - 27 assets extraction report
+
+Mode / result : SUCCESS
+Data folder   : C:\Games\EA Sports FC 27\Data
+Output folder : C:\Users\ESMAIL\Desktop\FC27_Stage3b_Extractor\FC27_Stage3b_Output
+layout.toc    : 99880 bytes; validation OK (root DB node ends exactly at EOF); installChunks=102; superBundles=93
+Slices        : 27 total; SUCCESS=27
+Expected bytes: 81609 (sum of stored sizes)
+ZIP           : C:\Users\ESMAIL\Desktop\FC27_Stage3b_Extractor\FC27_Stage3b_Output\FC27_Stage3b_Assets.zip
+
+Per-slice detail (see extraction_report.csv for the full table):
+001 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=638732709 stored=266 actual=266 file=001__globals__default_settings.bin
+002 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=638836715 stored=248 actual=248 file=002__globals__default_settings.bin
+003 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639041240 stored=263 actual=263 file=003__globals__default_settings.bin
+004 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639075768 stored=274 actual=274 file=004__globals__default_settings.bin
+005 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639125916 stored=266 actual=266 file=005__globals__default_settings.bin
+006 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639150324 stored=273 actual=273 file=006__globals__default_settings.bin
+007 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639247724 stored=276 actual=276 file=007__globals__default_settings.bin
+008 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639320911 stored=266 actual=266 file=008__globals__default_settings.bin
+009 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639321764 stored=261 actual=261 file=009__globals__default_settings.bin
+010 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639334207 stored=262 actual=262 file=010__globals__default_settings.bin
+011 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639339034 stored=248 actual=248 file=011__globals__default_settings.bin
+012 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639348756 stored=264 actual=264 file=012__globals__default_settings.bin
+013 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639388984 stored=264 actual=264 file=013__globals__default_settings.bin
+014 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639448097 stored=264 actual=264 file=014__globals__default_settings.bin
+015 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639500334 stored=263 actual=263 file=015__globals__default_settings.bin
+016 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639500905 stored=264 actual=264 file=016__globals__default_settings.bin
+017 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639533929 stored=248 actual=248 file=017__globals__default_settings.bin
+018 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639599550 stored=260 actual=260 file=018__globals__default_settings.bin
+019 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639647117 stored=264 actual=264 file=019__globals__default_settings.bin
+020 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639652123 stored=264 actual=264 file=020__globals__default_settings.bin
+021 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639784423 stored=248 actual=248 file=021__globals__default_settings.bin
+022 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=639844742 stored=261 actual=261 file=022__globals__default_settings.bin
+023 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=521519198 stored=2737 actual=2737 file=023__globals__telstarmainmenubackground_ecsviewprefab_telstarbackgroundsbrt.bin
+024 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=541189412 stored=12044 actual=12044 file=024__globals__kickoffprematch_teammanagement_ecsviewprefab_fescreensbrt.bin
+025 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=541136113 stored=7882 actual=7882 file=025__globals__kickoffprematch_template_ecsviewprefab_fescreensbrt.bin
+026 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=562927310 stored=39117 actual=39117 file=026__globals__rivalry_menu_ecsviewprefab_fescreensbrt.bin
+027 [SUCCESS] chunk=0xa3a00de1 archive=1 offset=503017304 stored=14062 actual=14062 file=027__globals__careerrealavatarselection_screen_ecsviewprefab_fescreensbrt.bin

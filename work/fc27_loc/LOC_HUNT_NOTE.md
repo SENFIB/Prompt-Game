@@ -57,3 +57,30 @@ verified template as Stage 1.
   per-language DB EBX inside installpackage_00/<lang> superbundle.
   Next: upload of ALL *.toc from Data/win32 + Stage3b test package
   (22 stubs field comparison + FE screen prefab string test).
+
+## Stage3b results (22 stubs + 5 FE prefabs, all decompressed)
+Stub instance fields (data-relative), compared across 22 languages:
+- +32 u32=2 const; +36 bytes 00b10000 const; +40 CString disp=88 (own name)
+- +48 GUID1: varies per language (english 52eb96b8d0657a02bba4716a070d4bcd)
+- +64 GUID2: varies per language (english 552876ba364f9e8b6f9934488e3ed58d)
+- +80 u32=270608 CONST all languages (pool/block size?)
+- +84 u32 = LANGUAGE INDEX (english=0, french=1, german=2, spanish=3,
+  spanishmex=4, italian=5, japanese=6, russian=7, polish=8, dutch=9,
+  portugese=10, traditionalchinese=11, simplifiedchinese=12, korean=13,
+  czech=14, brazilianportuguese=15, arabicsa=16, swedish=17, norwegian=18,
+  danish=19, turkish=20, worstcase=23)
+- +88 u32 = STRING COUNT (english=59691, worstcase=54897, others ~24-28k)
+GUID hunt: all 44 GUIDs (22x2) x 5 byte-variants searched in globals+
+globalsfull TOC chunk tables (103,786 chunks), 984 manifest chunk lists
+(2,895 chunks), Stage2 EBX file GUIDs -> ZERO hits. Conclusion: GUID1/GUID2
+reference per-language DB assets inside installpackage_00/<lang>
+superbundles; their TOCs not yet uploaded (only 6 TOCs on hand).
+FE screen prefabs (mainmenubackground, kickoffprematch x2, rivalry_menu,
+buttonprompt): string sections hold widget/field names + loc keys; only
+sample sentences ("Enter Team Management", "Within 3 next matches, score
+at least 5 goals.", "Won the rivalry and got all the rewards") ->
+Hypothesis B (prefab-embedded labels) REJECTED for main UI; central DB
+(Hypothesis A) confirmed as the text source.
+NEXT: user uploads ALL *.toc from Data/win32 -> parse /en TOC -> locate
+GUID1/GUID2 assets -> Phase C extractor for English DB (~270KB pool,
+59,691 strings) -> translate corpus -> re-import planning.
