@@ -1,0 +1,88 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 195.7k 100 195.7k   0      0 249.0k      0                              0100 195.7k 100 195.7k   0      0 249.0k      0                              0100 195.7k 100 195.7k   0      0 249.0k      0                              0
+HTTP:200 SIZE:200443
+== file ==
+work/fc27_stage3i_incoming/FC27_Stage3i_FontConfig.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 28 2026 18:38:34, uncompressed size 4770, method=deflate
+total 208
+drwxr-xr-x  2 runner runner   4096 Dec 28 15:11 .
+drwxr-xr-x 18 runner runner   4096 Dec 28 15:11 ..
+-rw-r--r--  1 runner runner 200443 Dec 28 15:11 FC27_Stage3i_FontConfig.zip
+-rw-r--r--  1 runner runner    708 Dec 28 15:11 download_log.txt
+
+size=200443 expected=200443
+sha256=594d245c508abda27bcecaff461458162ff4b5f23d465e5a7b8defa0e1401f99
+zip entries=71 (expect 71)
+  slices\001__ui__fontconfig_languageformat_arabicsa.bin
+  slices\002__ui__fontconfig_languageformat_arabicsa.bin
+  slices\003__ui__fontconfig_languageformat_arabicsa.bin
+  slices\004__ui__fontconfig_languageformat_arabicsa.bin
+  slices\005__ui__fontconfig_languageformat_arabicsa.bin
+  slices\006__ui__fontconfig_languageformat_arabicsa.bin
+  slices\007__ui__fontconfig_languageformat_arabicsa.bin
+  slices\008__ui__fontconfig_languageformat_arabicsa.bin
+  slices\009__ui__fontconfig_languageformat_arabicsa.bin
+  slices\010__ui__fontconfig_languageformat_arabicsa.bin
+  slices\011__ui__fontconfig_languageformat_arabicsa.bin
+  slices\012__ui__fontconfig_languageformat_arabicsa.bin
+  slices\013__ui__fontconfig_languageformat_arabicsa.bin
+  slices\014__ui__fontconfig_languageformat_arabicsa.bin
+  slices\015__ui__fontconfig_languageformat_arabicsa.bin
+  slices\016__ui__fontconfig_languageformat_arabicsa.bin
+  slices\017__ui__fontconfig_languageformat_arabicsa.bin
+  slices\018__ui__fontconfig_languageformat_arabicsa.bin
+  slices\019__ui__fontconfig_languageformat_arabicsa.bin
+  slices\020__ui__fontconfig_languageformat_arabicsa.bin
+  slices\021__ui__fontconfig_languageformat_arabicsa.bin
+  slices\022__ui__fontconfig_languageformat_arabicsa.bin
+  slices\023__ui__fontconfig_languageformat_arabicsa.bin
+  slices\024__ui__fontconfig_languageformat_arabicsa.bin
+  slices\025__ui__fontconfig_languageformat_arabicsa.bin
+  slices\026__ui__fontconfig_languageformat_arabicsa.bin
+  slices\027__ui__fontconfig_languageformat_arabicsa.bin
+  slices\028__ui__fontconfig_languageformat_arabicsa.bin
+  slices\029__ui__fontconfig_languageformat_arabicsa.bin
+  slices\030__ui__fontconfig_languageformat_arabicsa.bin
+  slices\031__ui__fontconfig_languageformat_arabicsa.bin
+  slices\032__ui__fontconfig_languageformat_arabicsa.bin
+  slices\033__ui__fontconfig_languageformat_arabicsa.bin
+  slices\034__ui__fontconfig_languageformat_arabicsa.bin
+  slices\035__ui__fontconfig_languageformat_arabicsa.bin
+  slices\036__ui__fontconfig_languageformat_arabicsa.bin
+  slices\037__ui__fontconfig_languageformat_english.bin
+  slices\038__ui__fontconfig_languageformat_english.bin
+  slices\039__ui__fontconfig_languageformat_english.bin
+  slices\040__ui__fontconfig_languageformat_english.bin
+  slices\041__ui__fontconfig_languageformat_english.bin
+  slices\042__ui__fontconfig_languageformat_english.bin
+  slices\043__ui__fontconfig_languageformat_english.bin
+  slices\044__ui__fontconfig_languageformat_english.bin
+  slices\045__ui__fontconfig_languageformat_english.bin
+  slices\046__ui__fontconfig_languageformat_english.bin
+  slices\047__ui__fontconfig_languageformat_english.bin
+  slices\048__ui__fontconfig_languageformat_english.bin
+  slices\049__ui__fontconfig_languageformat_english.bin
+  slices\050__ui__fontconfig_languageformat_english.bin
+  slices\051__ui__fontconfig_languageformat_english.bin
+  slices\052__ui__fontconfig_languageformat_english.bin
+  slices\053__ui__fontconfig_languageformat_english.bin
+  slices\054__ui__fontconfig_languageformat_english.bin
+  slices\055__ui__fontconfig_languageformat_english.bin
+  slices\056__ui__fontconfig_languageformat_english.bin
+  slices\057__ui__fontconfig_languageformat_english.bin
+  slices\058__ui__fontconfig_languageformat_english.bin
+  slices\059__ui__fontconfig_languageformat_english.bin
+  slices\060__ui__fontconfig_languageformat_english.bin
+  slices\061__ui__fontconfig_languageformat_english.bin
+  slices\062__ui__fontconfig_languageformat_english.bin
+  slices\063__ui__fontconfig_languageformat_english.bin
+  slices\064__ui__fontconfig_languageformat_english.bin
+  slices\065__ui__fontconfig_languageformat_english.bin
+  slices\066__ui__fontconfig_languageformat_english.bin
+  slices\067__ui__fontconfig_languageformat_english.bin
+  slices\068__ui__fontconfig_languageformat_english.bin
+  slices\069__ui__fontconfig_languageformat_english.bin
+  extraction_report.csv
+  extraction_report.txt
+badfile=None
