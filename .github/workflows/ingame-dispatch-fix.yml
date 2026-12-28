@@ -1,0 +1,55 @@
+name: Regenerate dispatch (مرکز کنترل) lines enunciated
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/ingame-dispatch-fix.yml'
+      - 'scripts/engines/generate_dispatch_fix.py'
+      - 'scripts/dubbing/dispatch_wave_ids.json'
+      - 'scripts/dubbing/dub_texts.json'
+permissions:
+  contents: write
+concurrency:
+  group: ingame-dispatch-fix
+  cancel-in-progress: false
+jobs:
+  dispatch-fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install edge-tts + ffmpeg binary + numpy
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts imageio-ffmpeg numpy
+      - name: Generate dispatch lines enunciated
+        run: python scripts/engines/generate_dispatch_fix.py
+      - name: Commit WAVs to results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/dispatch_fix/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf all_ingame_samples
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ingame-dispatch-results >/dev/null 2>&1; then
+            git fetch origin ingame-dispatch-results
+            git checkout -B ingame-dispatch-results origin/ingame-dispatch-results
+          else
+            git checkout -b ingame-dispatch-results
+          fi
+          mkdir -p all_ingame_samples
+          cp -r "$RUNNER_TEMP/gen/." all_ingame_samples/ 2>/dev/null || true
+          git add -f all_ingame_samples
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "Dispatch lines regenerated enunciated [skip ci]"
+            git push origin ingame-dispatch-results
+          fi
