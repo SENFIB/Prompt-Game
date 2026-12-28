@@ -373,9 +373,12 @@ def build(lines_raw, out_dir, font_key="shabnam", bold=True):
     return lines
 
 
+DEMO_FONTS = ["shabnam", "samim"]  # user-approved pair (2026-12-28)
+
+
 def demo(out_root="farsisaz/demo_out"):
     sheet_items = []
-    for fk in FONTS:
+    for fk in DEMO_FONTS:
         out_dir = os.path.join(out_root, fk)
         build(DEMO_LINES, out_dir, font_key=fk, bold=True)
         # title card for this font
@@ -384,17 +387,19 @@ def demo(out_root="farsisaz/demo_out"):
         # sheet strip: first line card scaled
         c = Image.open(os.path.join(out_dir, "card_01.png")).resize((960, 540))
         sheet_items.append((fk, c))
-    # contact sheet (2x2) with labels drawn as plain latin text top-left
-    W, Hh = 1920, 1080
+    # contact sheet: two chosen fonts side by side
+    W, Hh = 1920, 600
     sheet = Image.new("RGBA", (W, Hh), (28, 28, 34, 255))
     d = ImageDraw.Draw(sheet)
     small = ImageFont.load_default()
-    pos = [(0, 0), (960, 0), (0, 540), (960, 540)]
+    pos = [(0, 30), (960, 30)]
+    labels = {"shabnam": "SHABNAM (primary)", "samim": "SAMIM (alternate)"}
     for (fk, c), (x, y) in zip(sheet_items, pos):
         paste = Image.new("RGBA", (960, 540), (70, 76, 92, 255))
         paste.alpha_composite(c)
         sheet.alpha_composite(paste, (x, y))
-        d.text((x + 14, y + 10), fk.upper(), font=small, fill=(255, 255, 120, 255))
+        d.text((x + 14, y - 18), labels.get(fk, fk.upper()), font=small,
+               fill=(255, 255, 120, 255))
     sheet_path = os.path.join(out_root, "contact_sheet.png")
     sheet.save(sheet_path)
     print(f"demo done -> {out_root} ; sheet: {sheet_path}")
