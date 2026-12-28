@@ -128,6 +128,7 @@ def sub(sid, pat, fa):
 sub(559117, r'CREATE ONLINE', 'ایجاد آنلاین')
 sub(508921, r'LEFT[\s ]+WINDOWS[\s ]+KEY', 'کلید ویندوز چپ')
 sub(508922, r'RIGHT[\s ]+WINDOWS[\s ]+KEY', 'کلید ویندوز راست')
+sub(743524, r'SELECTED CARS ONLY', 'فقط خودروهای منتخب')
 
 os.makedirs('work/output_pkg_v33/LANGUAGE', exist_ok=True)
 write_bundle('work/output_pkg_v33/LANGUAGE/0001.BNDL', lb, {0: [build_language(lang, ents)]})
