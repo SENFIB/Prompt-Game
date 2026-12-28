@@ -41,7 +41,10 @@ for tag, gkey in (("g1", "en_G1"), ("g2", "en_G2")):
     c = by_guid[SG[gkey]]
     assert c["loc"]["chunk"] == CHDEC and c["loc"]["archive"] == 1, c
     slices.append({
-        "Toc": "superbundlelayout/installpackage_00/en/loc/en.toc",
+        # NOTE: Toc is only a label + part of the output filename.
+        # Keep it FLAT (no slashes): the template turns "/" into "\"
+        # path separators in the output filename, which fails on write.
+        "Toc": "en.toc",
         "Bundle": "loc/en_db_%s_%s" % (tag, SG[gkey][:8]),
         "ChunkHex": "0x%08x" % CHDEC, "ChunkDec": CHDEC,
         "Archive": c["loc"]["archive"], "Offset": c["offset"],

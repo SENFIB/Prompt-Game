@@ -37,7 +37,7 @@ $script:ExtractorVersion = '1.3'
 $script:SliceDataJson = @'
 [
  {
-  "Toc": "superbundlelayout/installpackage_00/en/loc/en.toc",
+  "Toc": "en.toc",
   "Bundle": "loc/en_db_g1_52eb96b8",
   "ChunkHex": "0x873d0085",
   "ChunkDec": 2268921989,
@@ -47,7 +47,7 @@ $script:SliceDataJson = @'
   "ExpectedDir": "superbundlelayout/installpackage_00/en"
  },
  {
-  "Toc": "superbundlelayout/installpackage_00/en/loc/en.toc",
+  "Toc": "en.toc",
   "Bundle": "loc/en_db_g2_552876ba",
   "ChunkHex": "0x873d0085",
   "ChunkDec": 2268921989,
