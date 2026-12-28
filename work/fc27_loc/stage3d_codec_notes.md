@@ -100,3 +100,23 @@ payloads (needs small runner package) for structural diffing.
   Next: check Arabic TTF cmaps for Persian chars (U+067E,U+0686,U+06AF,U+0698,
   U+06CC,U+200C,U+060C,U+061F); if missing, merge Shabnam glyphs into WinSoftPro
   TTF (fontTools) and patch via append-to-cas_03 + ui.toc region offset patch.
+
+## Font update 3 (Stage3j TTF coverage, 2026-12-28)
+- Stage3j output fetched (run 52333595852): arabicsa f48/f61/f63 + english f52
+  decoded (CAS 0x19) -> jalliya.ttf (408292), winsoftpro-med.ttf (55184),
+  fc-rimeecs-arabic.ttf (56964), cruyffsans-regular.ttf (120088). Sizes match manifest.
+- fc-rimeecs-arabic.ttf == winsoftpro-med.ttf content-wise (both "WinSoft Pro
+  Medium", 464 glyphs; arabic one has 319 cmap entries vs 309).
+- COVERAGE of our 43 Persian chars (en00 FA set): BOTH WinSoftPro TTFs miss ONLY
+  U+00AB, U+00BB, U+2026 (guillemets/ellipsis; CruyffSans Latin font has those,
+  fallback expected). ALL Persian-specific letters present: U+067E,U+0686,
+  U+06AF,U+0698,U+06CC,U+06A9,U+200C,U+060C,U+061F,U+0622,U+0623,U+0624,U+0626,
+  U+066A etc. => Persian text should render with the game's own Arabic font
+  via Rime cmap fallback. PENDING user confirmation in Edit Player screen.
+- Jalliya: 31872 glyphs but cmap 346 (no Arabic block) = Latin display font.
+- If prettier font wanted later: swap WinSoftPro TTF res content with Shabnam
+  (farsisaz/fonts/Shabnam.ttf) via append-to-cas_03.cas + ui.toc region offset
+  patch (Stage3g-style). Only if user asks / after main texts work.
+- Dropbox cleanup done this round (user instruction): deleted consumed
+  Stage3f/3h/3i/3j packages+outputs from /Games/FC 27 root; kept Stage3g
+  install zip + 01_Packages/02_Reports/03_User_Outputs/Original_TOCs/04_Production.
