@@ -84,3 +84,24 @@ Hypothesis B (prefab-embedded labels) REJECTED for main UI; central DB
 NEXT: user uploads ALL *.toc from Data/win32 -> parse /en TOC -> locate
 GUID1/GUID2 assets -> Phase C extractor for English DB (~270KB pool,
 59,691 strings) -> translate corpus -> re-import planning.
+
+## BREAKTHROUGH (2026-12-28): English loc DB located in installpackage_00/en
+User uploaded FC27_All_TOCs.zip (110 .toc, 30,910,665 B, sha256
+70639ecb71c0b44e7e00428ae8a1d013d6e5488527c2aeb745d02f9e4e5747a1),
+fetched via workflow fetch-tocs.yml run 52294126591, extracted to
+work/fc27_tocs_incoming/extracted/.
+Stub GUIDs recomputed properly (stub_guids_v2.json; note stub +88 is the
+per-language DB *byte size*, en=59691, NOT a string count).
+Raw search: 30 of 44 GUIDs found (fullrev byte order) in
+superbundlelayout/installpackage_00/<lang>/loc/<lang>.toc @ offsets 628/648.
+ENGLISH DB FOUND - installpackage_00/en/loc/en.toc has exactly 2 chunks:
+  GUID1 52eb96b8d0657a02bba4716a070d4bcd  chunk 2268921989 arch 1 off 0    size 371
+  GUID2 552876ba364f9e8b6f9934488e3ed58d  chunk 2268921989 arch 1 off 371  size 21433
+Stage3c extractor package generated (gen_stage3c_package.py + template):
+work/fc27_loc/stage3c_package/ (ps1, bat, README_FA, table, zip 10650 B),
+uploaded to Dropbox /Games/FC 27/FC27_Stage3c_LocDB_Package.zip.
+NEXT: user runs extractor -> FC27_Stage3c_LocDB_en.zip -> decompress (ooz)
+-> parse string pool (expect ~59691 B decoded) -> translate corpus ->
+re-import plan (CAS re-encode / replace en chunks with Persian DB).
+Other en loc superbundles exist too: installpackage_02 (23 chunks),
+03 (105 chunks, MBs), 05 (12), 09 (1) - investigate after en_00 parse.
