@@ -48,6 +48,28 @@ def load_pron():
 
 PRON_DICT = load_pron()
 
+try:
+    PREV_DUR = json.load(open(os.path.join(ROOT, "scripts", "dubbing", "prev_durations.json"), encoding="utf-8"))
+except Exception:
+    PREV_DUR = {}
+
+
+def targeted_rate(line, base_rate):
+    """سرعت را طوری تنظیم کن که جمله کامل در تایم‌اسلات اصلی بازی جا شود
+    (جلوگیری از قطع‌شدن جمله وسط بازی)."""
+    try:
+        base_pct = int(str(base_rate).rstrip("%"))
+    except Exception:
+        base_pct = 2
+    wid = str(line.get("wave_id", ""))
+    prev = PREV_DUR.get(wid)
+    tgt = float(line.get("target_duration_s") or 0)
+    if prev and tgt > 0:
+        pct = base_pct + int(round((float(prev) / tgt - 1.0) * 100))
+        pct = max(-5, min(85, pct))
+        return f"{pct:+d}%"
+    return base_rate
+
 
 def apply_pronunciation(text):
     for w in sorted(PRON_DICT, key=len, reverse=True):
@@ -117,6 +139,7 @@ async def synth_one(sem, line, ff_tmp_dir, results):
     gender = line.get("gender", "F")
     voice = VOICE_M if gender == "M" else VOICE_F
     rate, pitch = EMOTION_PROSODY.get(line.get("emotion", ""), ("+2%", "+1Hz"))
+    rate = targeted_rate(line, rate)
     text = apply_pronunciation(line.get("fa", ""))
     out = os.path.join(OUT, wid + ".wav")
     entry = {"wave_id": wid, "gender": gender, "emotion": line.get("emotion"),
