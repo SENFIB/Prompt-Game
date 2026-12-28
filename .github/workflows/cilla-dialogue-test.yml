@@ -1,6 +1,7 @@
 # Cilla Lite v2 dialogue test — 5 existing project lines.
 # Re-run after setting the CILLA_API_KEY repo secret: push any change to this
 # file or scripts/voice_api/generate_cilla_dialogue_test.py on this branch.
+# (secret reported configured by user — executing real generation now)
 name: Cilla v2 dialogue test (5 project lines)
 on:
   workflow_dispatch:
