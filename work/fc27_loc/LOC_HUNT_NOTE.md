@@ -44,3 +44,16 @@ verified template as Stage 1.
 3. Parse the blob format (likely: count + offset table + strings, or plain
    NUL-separated pool) → extract ~59,691 English UI strings → translate with
    FarsiSaz corpus → plan re-import (Frosty/.fifamod route).
+
+## Stage 3 results (984 manifests decoded, 309,780 assets)
+- All globals assets stored in base chunk 2745175521; globalsfull in 2745175526.
+  ZERO assets in language chunks (e.g. /en 2268921989) -> language content
+  lives in separate per-language superbundles with their own TOCs (not yet
+  uploaded; only 6 TOCs on hand, en.toc is a 620B stub).
+- GUID1/GUID2 not found in: 984-manifest chunk GUIDs (2,895), globals+
+  globalsfull TOC chunk tables (103,786 chunks), SHA1 windows of stub
+  instance vs 160,708 asset SHA1s. No asset of size 271376.
+- Hypothesis updated: GUID1/GUID2 likely (file_guid, class_guid) of the
+  per-language DB EBX inside installpackage_00/<lang> superbundle.
+  Next: upload of ALL *.toc from Data/win32 + Stage3b test package
+  (22 stubs field comparison + FE screen prefab string test).
