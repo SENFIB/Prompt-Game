@@ -155,3 +155,11 @@ payloads (needs small runner package) for structural diffing.
 ### Next avenues
 - Legacy T3DB loc files (Data\loc\*.db / eng_us.db): db-kit documents FC27 LanguageStrings1 (gFXC) / LanguageStrings2 (dMSI) tables (hashid/sourcetext/stringid). Need user file listing/upload to test if game reads them.
 - Codec likely EA-custom Rime entropy codec; pkg02 record data may need table from pkg03 sections (cross-ref TBD).
+
+## Update 5 (2026-12-28): NO legacy loc DBs in FC27; Stage3g verified installed
+- Stage3k collector ran on user PC (script had R-alias bug: `R` = Invoke-History; fixed Log rename + bat BOM-less, re-uploaded v2 same Dropbox path/link).
+- Findings from user console output (game = C:\Games\EA Sports FC 27):
+  - `Data\loc` NOT FOUND; root `loc` NOT FOUND; `Data\Win32\loc` FOUND: 14 files ×620B = <lang>.toc pointers (br cs da de en es fr it no pl pt ru sv tw). Missing ja/nl/cn/ko/ar/tr/es-mx/wc loc tocs live elsewhere (likely superbundlelayout root loc — minor).
+  - **ZERO `.db` files anywhere under Data** → legacy T3DB LanguageStrings path (db-kit gFXC/dMSI) is DEAD for FC27. Stage3d codec remains the ONLY path to main-UI strings.
+  - Data top-level = only `Win32` folder.
+  - **Stage3g patch VERIFIED INSTALLED**: `Data\Win32\superbundlelayout\installpackage_00\en\cas_01.cas` size=330323 (exact patched size), modified 2026-12-28 17:43.
