@@ -1,0 +1,812 @@
+  0	'S' Shaped
+  1	100%!
+  2	1v1
+  3	1v1 is intense, right?  What have you got? Pace, strength, first touch? Have you got a trick?
+  4	2v2
+  5	3v3
+  6	3v3 is like 11v11 in miniature. Closing down opponents, playing through the press, creating overloads, making runs in on goal.
+  7	5v5. Working together as a team
+  8	Accessories
+  9	Accessorized
+ 10	Acne
+ 11	Active Facial Locks
+ 12	Adam's Apple
+ 13	Advanced Sculpt
+ 14	Ah, that’s the question so many people ask me! What happened next? Well, I had an amazing time in Madrid.
+ 15	Ah, this is absolutely the amazing thing. The greatest privilege. If I can ever inspire a young player, that means I’m passing the torch, right?
+ 16	Ah, we've got a diamond in the rough here, hey, waiting to shine.
+ 17	Alex Hunter
+ 18	Alex said you were interested in learning more about Kickabouts?
+ 19	Alex. Alex Hunter. We might have met before, I think?
+ 20	All good
+ 21	All this is going to help you grow into a next generation footballing icon. So, where have you been spending most of your time?
+ 22	Always with friends
+ 23	Always, always, an inspiration for me.
+ 24	Amazing! I think you look like you’re turning into more than just an ordinary player! I’ve been watching you play.
+ 25	Amber
+ 26	And I’ll see you around!
+ 27	And The Grounds is the perfect playground. If you can do it here, you can do it anywhere.
+ 28	And everyone know what happened next, right? That's how I've always approached football.
+ 29	And maybe pick up some of those player of the match awards along the way. I like what I’m seeing, my friend. Keep it going.
+ 30	And now my path has taken me to the Bernabeu, too. I want to achieve some of what they did. Special, special players.
+ 31	And then Christiano Ronaldo.  I must have watched every single game he ever played for Real.
+ 32	And then, as soon a I was old enough to play they handed me a shirt, even though I was so young.
+ 33	And there are plenty of things I still want to achieve!
+ 34	And turn those games into wins. People are excited to see what you do next!
+ 35	And we still talk about when we used to play in the football cages back in the day.
+ 36	And, like I say, it's the greatest privilege of all now: trying to help the next generation achieve their ambitions and realise their dreams, whatever it is they want to do in their lives. 
+ 37	Angular
+ 38	Any friend of Hunter is a friend of mine. The guy is a legend.
+ 39	Anything that’s going to give me the edge over other players.
+ 40	Anyway, I'll let you get on with it. Keep playing and keep winning. Good luck!
+ 41	Anyway... It's your time now, my friend. Go find a club, play in leagues and tournaments,
+ 42	Aqua
+ 43	Arch
+ 44	Are you ready to take the next big step? Have you got what it takes to join the best of the best and become a Grounds legend now?
+ 45	Are you sure you want to pick a new head? All your changes will be overwritten.
+ 46	Are you sure you want to reset the sculpt sliders?
+ 47	Argentina
+ 48	Arsenal next steps
+ 49	Ash Grey
+ 50	At Roma
+ 51	At first, I didn't want to go, I wanted to join a club straight away. But I talked with my parents and went to the trials,
+ 52	Auburn
+ 53	Awesome! I've got some things I want you to do, when you're done come back and see me...
+ 54	Back
+ 55	Basic Sculpt
+ 56	Begun with Club Football
+ 57	Black
+ 58	Blend
+ 59	Blonde
+ 60	Blue
+ 61	Both Sides
+ 62	Brilliant. The friends I made playing kickabouts growing up are still my friends now.
+ 63	Brown
+ 64	Brows
+ 65	But I know you’ll be ready. You’ve got the skills.
+ 66	But I’ve never forgotten where it all began. Here. On the street. With just a football, and a dream. I’ll be keeping my eyes on you, superstar.
+ 67	But before you get out there and explore, you should go and meet a friend of mine. 
+ 68	But remember, the challenges never stop. When my time at Juventus came to an end, I needed to look to the future.
+ 69	But right now? I am still excited for every game, I'm still happy every time I am on the pitch.
+ 70	But that’s all history, right? We need to talk about your journey. You’re just getting started.
+ 71	But that’s me. I’ve got a question for you now. How far do you think your journey can take you? Everything you’ve done so far,
+ 72	But then, the next day, he called me again! So I think, at that moment, I knew Roma was next.
+ 73	But you have to learn how to play as part of a team as well if you want to win games.
+ 74	But you know football doesn't always come this easy.
+ 75	But you've come past whatever's been put in front of you. Seriously. You've become the player I always knew you could be.
+ 76	Buzzing for you, my friend. This is just the beginning.
+ 77	Can you feel it? You're starting to make an impact, you know!
+ 78	Cancel
+ 79	Canine Tips
+ 80	Canines
+ 81	Can’t wait to hear how you get on!
+ 82	Centre backs, full back and winger, number 9 and number 10. So, that's these games: you and your friend taking on all comers!
+ 83	Changing head preset selection
+ 84	Cheeks
+ 85	Cheeks Inside Lower
+ 86	Cheeks Inside Upper
+ 87	Chin
+ 88	Chin Cleft
+ 89	Chin Sides
+ 90	Chloe Kelly
+ 91	Chloe!  When I'm on the pitch, there's only ever one winner!
+ 92	Choose the face features you would like to keep. 
+ 93	Clairefontaine is an incredible place.  The history, that castle, the pitches: it's an experience any young player will tell you they're lucky to have.
+ 94	Clairefontaine opened my eyes in so many ways, made so many things possible for me. I grew as an individual, and as a team player, too.
+ 95	Clairefontaine was a special experience.  Just a couple of dozen youngsters get taken on each year out of thousands of hopefuls.
+ 96	Clubs
+ 97	Complexion
+ 98	Cool Black
+ 99	Cordoba, Palermo, Juventus, Roma and winning a World Cup with Argentina...
+100	Current
+101	Cuspid Tips
+102	Cuspids
+103	Custom
+104	Custom Cheeks
+105	Custom Chin
+106	Custom Ears
+107	Custom Eyebrows
+108	Custom Eyes
+109	Custom Forehead
+110	Custom Jaw
+111	Custom Mouth
+112	Custom Neck
+113	Custom Nose
+114	Custom Teeth
+115	DEBUG
+116	Dark Brown
+117	Dark Gold
+118	Despite having to deal with the dark times, getting selected made the hard work worth it.
+119	Developed your archetype? At Juventus, every single player had a clear identity on the pitch.
+120	Did everything change when you moved?
+121	Dirty Blonde
+122	Do you have an idea of where you want to play? In attack, like me, in midfield, in defense, or in goal?
+123	Do you still look up to those players you idolised as a kid?
+124	Do you think about being able to inspire young players?
+125	Doing that at the Emirates, with the club I joined at 12 years old would be incredible. It's tough, though.
+126	Don’t forget, though.  Like on the pitches I played on as a kid, you’ve got the chance to show off your individual skills.
+127	Down
+128	Drop in
+129	Ear Inside Bottom
+130	Ear Inside Top
+131	Ear Outside Bottom
+132	Ear Outside Middle
+133	Ear Outside Top
+134	Ear Tragus
+135	Earlobe
+136	Ears
+137	Edit Head Categories
+138	Either keeping my feet on the ground or supporting me when things were toughest.
+139	England next steps
+140	Enough talent to take you wherever you want to go as a footballer. Keep working hard and trust in your own ability. You’ve got all you need, my friend.
+141	Europe
+142	Even if you’re training for your club, Kickabouts are a great way to learn new tricks and develop your skills.
+143	Eventually
+144	Every England player feels like that was a missed opportunity but we're using it to drive us forward.
+145	Every game, every assist, every goal. They all count, you know. Every moment can make a difference for you. So, live with that.
+146	Every new club I joined meant a step up in training and preperation. In learning the game.
+147	Every time I leave the dressing room, I always feel something, whether it's excitement, or happiness or even nervousness.
+148	Every time you've got a football at your feet, you're learning. But you have to make sure you're competing as well.
+149	Everyone wants to pick the fastest, strongest, most skillful players, of course. But everybody wants the hardest workers, the best team players, on their side as well. 
+150	Exit randomize screen
+151	Exit sculpt hub
+152	Eye Colour
+153	Eye Corner Inner
+154	Eye Corner Outer
+155	Eye Sockets
+156	Eyebrow
+157	Eyebrow & Facial Hair Colour
+158	Eyebrow Gap
+159	Eyebrow Hair
+160	Eyebrows
+161	Eyebrows Center
+162	Eyebrows Outside Top
+163	Eyelashes
+164	Eyelid Fold Center
+165	Eyelid Fold Inner
+166	Eyelid Fold Outer
+167	Eyelid Lower
+168	Eyelid Lower Center
+169	Eyelid Lower Inner
+170	Eyelid Lower Outer
+171	Eyelid Upper
+172	Eyelid Upper Center
+173	Eyelid Upper Inner
+174	Eyelid Upper Outer
+175	Eyes
+176	Face
+177	Face Makeup
+178	Facial Hair
+179	Facial Locks
+180	Fast. No time to rest!
+181	Fat
+182	Fiery
+183	Filters
+184	Flat
+185	Flesh
+186	Football but without all the pressure.
+187	Football has given me everything I could have dreamed of. The chance to play at the very top and to be a World Cup winner with my country.
+188	Football in France
+189	Football on those pitches is about fun and about freedom, but it’s super-competitive too!
+190	Football with Bondy
+191	For me, I always knew I was going to play up front, scoring goals and making goals for my team.
+192	Forehead
+193	Forehead Center
+194	Forehead Sides
+195	Forward
+196	Freckles
+197	Free Sculpt
+198	French Football is something special, right?
+199	From The Grounds to the Berabeu, football can be unforgiving. Hard hits, no luck, tough opponents.
+200	From an unknown kid to football’s next best thing: you’ve done great. You deserve all the praise that’s coming your way.
+201	From as young as I can remember, I just loved football and it all started in Bondy.
+202	Full Head
+203	Game by Game
+204	Get yourself sorted.
+205	Getting a serious knee injury changed everything, really knocked me back.
+206	Ginger
+207	Give you a few tips, yeah?
+208	Glasses
+209	Going to Man City was a big step up.
+210	Golden
+211	Good times
+212	Good to see you, my friend. Looks like you're already finding your place in the team. You're making it look so easy! 
+213	Great attitude. Step by step, game by game. But it is never a bad thing to have ambitions. To believe in yourself and in your team.
+214	Great. This is the start you need if you are going to build a career. 
+215	Green
+216	Grey
+217	Had some fun? Made some new friends? What about your competitive edge?
+218	Had the kind of career every young player dreams about. And it's time to share the journey with you now.
+219	Hair
+220	Hair Colour
+221	Hair Style
+222	Hard Angled
+223	Hard work, but fun, right? You have come a long way. You found your identity as a player, on the streets and in the leagues. What comes next is up to you.
+224	Hats
+225	Havana
+226	Have you played any games with your friends yet? Or maybe you've already found some new teammates out there?
+227	Hazel
+228	He thinks you can go far. Let’s find out if he’s right!
+229	Head
+230	Hey!  Top work out there. Looks to me you're ready to take your game to the next level.
+231	Hey! How you doing?
+232	Hey! You Hunter’s friend?
+233	Hey, good to see you again! Respect where it’s due, you’ve been completing objectives.
+234	Hey, good to see you! Are you ready to start your journey?
+235	Hey, how did you get on then? Kickabouts are definitely something different, aren't they?
+236	Hey, you're flying aren't you? Top work!
+237	He’ll show you the ropes, teach you some of the basics you’ll need to get you started.
+238	He’s hanging around in the Montclair District, so go check it out. I’ll catch up with you after.
+239	Hi, you’re Alex’s friend, right? I'm Paulo Dybala.
+240	Hide Hair
+241	High Arch
+242	High Score
+243	Hola my friend! How's it going? I keep hearing good things, people saying you are the new superstar around here.
+244	Hola, you're back! How did you find those drop-in games?
+245	Honey
+246	Hope those new team-mates you’ve met along the way can join you in street football or Clubs next.
+247	How about saving?
+248	How did you get the move to European football?
+249	How did you get through the tough times?
+250	How have you been developing anyway? Have you found your place on the team?
+251	How was it coming back?
+252	How was it, playing in that league?
+253	How you doing?
+254	How’s it going, mate? Looks like you're improving already. That’s great, but you’re not stopping now, are you? There’s still a long way to go.
+255	I always knew I wanted to play up front. But when I was starting out, I tried different positions: striker, winger, attacking midfield.
+256	I am excited to see where your journey will take you next. Catch you later.
+257	I can see you’ve had some fun.
+258	I can still remember Dad shouting at me: "You're not here to show off your Clairefontaine skills. You're here to help the team win!" At AS Bondy, winning was everything.
+259	I can still remember being a kid in Argentina, I started in my home town of Laguna Larga.
+260	I could do with some help.
+261	I ended up going to a sports rehab center to fully focus on recovery.
+262	I even got to play against him for PSG when he was in Madrid. His pace, his athleticism. The best, but he’s never stopped trying to be even better.
+263	I even recieved the number 21 shirt from Andrea Pirlo, a true legend.
+264	I got my dream move but, of course, that was only the start. I had to earn my shirt, fight for my place in the team.
+265	I got scouted when I was about 7 and started going to their development centre.
+266	I grew up playing in Bondy. But then, when I was 12, I got the chance to go to the French national academy at Clairefontaine.
+267	I grew up supporting Queens Park Rangers and going to games with my family.
+268	I guess we'll find out Paulo. We'll take it one game at a time
+269	I had huge highs at City but there were some low times, too. Experiences that made me work even harder to get where I wanted to be.
+270	I had posters in my bedroom of my hero, Cristiano Ronaldo.
+271	I had quite a few football heroes when I was young. But there were two who were just head and shoulders above the rest for me.  Zizou, and then Cristiano.
+272	I had to deal with the injury, too. But you grow from those experiences. They make you a better player.
+273	I have such great memories of those games.  Those pitches are the lifeblood of French football, in Paris and all over the country.
+274	I have. I feel like I know what I'm doing now.
+275	I haven't really started to think about it like that yet
+276	I hope they give you the feeling for being part of a team. Have you found a favorite position to play yet?
+277	I know what I'm doing
+278	I know you're going to love those. So, what are you waiting for? Use the map to find your way about. Oh, and keep an eye out for any info points.
+279	I looked at Zinedine Zidane and I saw football how it was meant to be. First touch, balance, vision.
+280	I love being out there on the pitch with my mates more than anything!
+281	I love the city, I love the people. The move just felt right as the next step in my club career.
+282	I loved playing for our small club, but joining the academy in Cordoba is when it became serious.
+283	I maybe lost sight of what I was there to do, which was play football!  But I soon realised what I needed to focus on.
+284	I mean, walking back into that changing room was amazing: seeing everyone again and knowing that I was ready to make a difference now.
+285	I needed some time to think, and he said it was fine, no rush.
+286	I needed to be at the top of my game, of course. But I needed to understand my role, too.
+287	I never knew where it was all going to lead, but I knew I had to keep going!
+288	I practiced as much as I could. Played as much as I could. I learned about winning and losing, of course, and about how you have to make every moment count on the pitch.
+289	I reckon I must have taught you everything I know about Kickabouts.
+290	I remember back when I moved to Juventus, it was a very big step up. Joining such a historic club, fighting for titles.
+291	I remember playing on the pitch at Loftus Road for the first time and being blown away by the experience.
+292	I think so, should be fun
+293	I think so. I know where I fit in a team.
+294	I thought I'd cracked it when I moved to Machester City. Massive Club. Big Expectations.
+295	I trained hard, came back stronger, and we ended up doing the Double, didn’t we?
+296	I trained harder, learned from the coaches and the older players. Even though we had many challenges, we found a balance in the team.
+297	I want to keep playing, keep helping my team, keep enjoying my football. 
+298	I was already hanging around at my dad’s club when I was little, just kicking the ball around on the side of the pitch!
+299	I was loving it, but then things started to break down for me.
+300	I was now playing in the Champions League and had experienced players around to learn from.
+301	I was ready.  And we challenged for the title and got to the FA Cup final, remember?
+302	I was too eager, should have known not to always believe what I was told. Acting too fast cost me my place in the team, didn’t it?
+303	I'll be honest, Chloe. It's been a bit up and down.
+304	I'll just go anywhere to find a game. Don't mind who I'm playing with or against!
+305	I'll see you around!
+306	I'm all about enjoying the game but being ready to put the extra effort in when it counts.
+307	I'm still finding a position where I can make a difference.
+308	I've been so lucky though, with my national team, we achieved what every player dreams of. We won the World Cup and we made Argentina proud. 
+309	I've been surrounded by players with absolutely top ability, and I thought was could I bring to this team?
+310	Icon
+311	If you are already developing your own, you are on the right path.
+312	In France, so many incredible players have started their careers playing on pitches like the one where I first played.
+313	In my first season in Turin, we won three titles. This set the bar very high.
+314	In the Final, I came on in the 121st minute, and took the second penalty
+315	Inner Incisor Tips
+316	Inner Incisors
+317	Inside Jaw Bottom
+318	Inside Jaw Top
+319	Inspire
+320	Inter, Juventus, Milan. But the secret is to never stop believing, as a team, that one day you can arrive to the top.
+321	It was an important experience, on and off the pitch. Playing in the States got me noticed again.
+322	It was at Clairefontaine that I first understood football was going to be my career. There was so much to learn, and I was hungry for it, you know.
+323	It was hard being away from the team and working by myself, but I'd set myself a goal:
+324	It wasn’t easy, though. Playing in a new league was a challenge: tactics, culture, language, everything. And that was all in just my second season as a pro.
+325	It's a key part of teambuilding, whatever the level.
+326	It's about having fun, enjoying the time with your friends and testing out new skills
+327	It's about making a difference, helping them face their own challenges through their own tough times. And not just footballers, you know?
+328	It's nice to meet you! Alex was telling me you are here because you are a team player, like me.
+329	It's not been easy, but I'll get there
+330	Italy
+331	Italy was very different. At Palermo, there was more focus on tactical play. It was intense. But I was lucky. I had teammates to support me.
+332	It’s High Score for me.  Winning, making a name for myself.
+333	It’s about style. And you need to find yours right away.
+334	It’s like what those legends of Clairefontaine and the superstars at Real Madrid did for me. But it's not about having kids look up to me.
+335	It’s time to find your identity as a player. You’re going to need to move around, play on every pitch, and never turn down the chance of a game.
+336	I’d hang off the crossbar blocking shots, then fire back at the other goal.
+337	I’d learned so much out on loan. I’d grown up as a player. Then, walking out onto the pitch and the crowd shouting my name.
+338	I’ll never forget those moments. We were fighting for the title, going on that amazing FA Cup run. The one trophy my Grandad never won.
+339	I’ll probably have to start coming to you now if I have any questions!
+340	I’m Chloe Kelly.
+341	I’m always looking out for new skills that can boost my scores.
+342	I’m expecting to see you hitting a few hatricks out there too! Catch up with you soon.
+343	I’m going to be watching, waiting to see what you’ve got!
+344	I’m just grateful that the MLS offer came in. I said yes and went, which was the best thing I could have done. I played, got my confidence back, and even won some silverware.
+345	I’m loving Team. With my mates, it's us against them
+346	I’ve been finding drop-in games and making new friends
+347	I’ve ended up being able to play for the biggest club in the world, the club I already had my heart set on when I was just 6 years old.
+348	I’ve played for enough Clubs in my time to understand why you jumped straight in there!
+349	Jaw
+350	Jewelry
+351	Joined some Kickabouts
+352	Jowl
+353	Just me up against my opponent
+354	Just take every opportunity you can to push yourself on.
+355	Juventus fans expect you to win every game.  With players like those in the line up, you can understand why. 
+356	Juventus had a great team, didn't then?
+357	Juventus is a club that is used to winning games and winning titles. There’s an expectation from the fans that the team will always be successful.
+358	Keep doing the right things, my friend. Wish you success. À bientôt!
+359	Kepp pushing your game forward. Keep playing in the league and in tournaments.
+360	Kickabouts
+361	Kylian Mbappé
+362	Larger
+363	Lavender
+364	Layer One
+365	Layer Two
+366	Leaving home
+367	Left Side
+368	Less
+369	Let's see that winning mentality in action. Time to get out there and play. 
+370	Light Blonde
+371	Light Blue
+372	Light Brown
+373	Light Green
+374	Light Grey
+375	Like a legacy thing, helping out where I can.
+376	Like they say: born ready!
+377	Lineup
+378	Lineup Cheeks
+379	Lineup Chin
+380	Lineup Ears
+381	Lineup Eyebrows
+382	Lineup Eyes
+383	Lineup Forehead
+384	Lineup Jaw
+385	Lineup Mouth
+386	Lineup Neck
+387	Lineup Nose
+388	Lineup Teeth
+389	Lip Gap Center
+390	Lip Gap Sides
+391	Lip Makeup
+392	Locked in
+393	Long
+394	Look how things were at a club like Roma. Serie A is full of very strong clubs:
+395	Look, I’ve been lucky. Winning the FA Cup with Manchester City. The Champion’s League with Arsenal. 
+396	Look, you’ve done really well. You just need to find some self-belief. From us first playing together, I knew you had something special.
+397	Looking back it was an incredible time.
+398	Looks like you made a good first impression, my friend. Nice work
+399	Looks like you've tried everything on The Grounds. What's been your favourite so far?
+400	Love the pressure. And be ready. Just take a big breath, get out there, and play!
+401	Low Arch
+402	Lower Cheeks
+403	Lower Forehead
+404	Lower Inner Incisor Tips
+405	Lower Inner Incisors
+406	Lower Inside Cheeks
+407	Lower Lip
+408	Lower Lip Bottom Center
+409	Lower Lip Bottom Corners
+410	Lower Lip Bottom Sides
+411	Lower Lip Fullness
+412	Lower Lip Top Center
+413	Lower Lip Top Sides
+414	Lower Molars
+415	Lower Outer Incisor Tips
+416	Lower Outer Incisors
+417	Lower Outside Cheeks
+418	Lower Teeth
+419	Made a change from the serious business of training and competitive games. Loved my Kickabouts, man!
+420	Magenta
+421	Mainly drop in
+422	Makeup
+423	Making those new connections could mean you find your next teammate to take on the world with!
+424	Masks
+425	Maybe that’s where my shooting power came from. You had to make that second touch count!
+426	Maybe your best friends are the friends you find playing football together.
+427	Medium
+428	Medium Blue
+429	Medium Brown
+430	Medium Grey
+431	Mid Arch
+432	Mine got me to World Cups and finals, picking up winner's medals. Representing my country, my people, and my neighbourhood, Bondy, the place where the whole journey began.
+433	Mixed
+434	Moles
+435	More
+436	More Info...
+437	Mouth
+438	Mouth Corner Grooves
+439	Mouth Corners
+440	Mouth Outside Top
+441	Mouth Sides
+442	Moving to Real
+443	My first season was amazing. I had 30 goal involvements and we won the FA Cup which was my first major Trophy.
+444	Names
+445	Narrow
+446	Neck
+447	Neutral
+448	No
+449	No Arches
+450	No Results
+451	No Shapes
+452	No doubt in my mind, Paulo. We can get to the very top!
+453	No matter the times were good or bad, my close friends and teammates were always there for me.
+454	No matter where you’re playing, you know you’re always developing. Growing as a player. My first season as a pro taught me a lot.
+455	No problem. Any time.
+456	No sliders for the selected layer.
+457	No worries. You know what they say: you win or you learn. Every game should be an experience.
+458	Nobody slacking for even a moment. Everything happens so fast.  Rush is super-competitive!
+459	None
+460	Nose
+461	Nose Bridge Center
+462	Nose Bridge Sides
+463	Nose Bridge Upper
+464	Nose Tip Lower
+465	Nose Tip Under
+466	Nose Tip Upper
+467	Nostril Lower
+468	Nostril Outside Center
+469	Nostril Outside Outer
+470	Nostril Upper
+471	Nostril Upper Center
+472	Nostril Upper Outer
+473	Not really
+474	Not sure
+475	Nothing wrong with that. Testing yourself, trying something different... That will make you a better teammate in the end.
+476	Now it is your time! Get out there, put in top performances, and win games in the League and in The Grounds.
+477	Of course there will always be ups and downs, but this is what it means to be part of a team.
+478	Of course you will, if you believe in yourself. Every career means getting past obstacles.  Mine definitely did!
+479	Of course!  Me too.  That’s how I was when I was a kid.  It’s still how I am now. You play with your team, your friends, and there’s a connection, isn’t there?
+480	Of course!  No time to rest if you want to win 2v2s. Every team's built around partnerships, right?
+481	Oh man. Football is life in Argentina. One time, my father took me to Buenos Aires, to visit La Bombonera, where Boca play.
+482	Oh yeah. It’s me and my mates, morning till night
+483	Oh, and don't forget about those two legends you need to meet!
+484	Oh, and don't sleep on your image too, yeah? There’s always new 'fits to try! I still live for getting out on the pitch, same as you.
+485	Oh, and heads up, Kickabouts can change.
+486	Oh, even then, I was always a boy from Bondy. I'd train all week at the academy, but every weekend I'd be back home,
+487	Oh, man. That was proper, grown-up football! Every game competitive. Saturday, Tuesday, Saturday Tuesday. Relentless!  But it was fantastic.
+488	Oh, okay superstar! Can’t beat a bit of confidence and self-belief. Just remember you need to keep your eye on the ball. Don’t let success go to your head.
+489	Oh, wow! Confidence is great but don't let success go to your head. That first defeat can come out of nowhere.
+490	Okay, so I have one last big challenge for you. I think you know what it takes to win games. I want to see you dominating those games too now.
+491	Okay. For sure, confidence is a very powerful weapon. But it is going to be a tough road,
+492	On penalties. We played really well, and I think we deserved more. But in a shootout, anything can happen. This is part of football. 
+493	One's going to introduce you to playing with Clubs. The other's got something completely fresh for you to try: Kickabouts.
+494	Orange Ginger
+495	Outer Incisor Tips
+496	Outer Incisors
+497	Pastel Pink
+498	Paulo Dybala
+499	People watch on the sidelines, cheering when you win, giving anyone who makes a mistake a hard time.
+500	Perfect. This will have a big impact on what you can achieve.
+501	Periwinkle
+502	Philtrum
+503	Pink
+504	Placeholder
+505	Placeholder6
+506	Placeholder7
+507	Placeholder8
+508	Placeholder9
+509	Player
+510	Playing at home
+511	Playing with our friends, our families, against anyone who’ll give us a game.
+512	Plenty of practice, yeah? You still have lots to learn.
+513	Plum
+514	Presets
+515	Presets for the Accessories category
+516	Presets for the Face category
+517	Presets for the Head category
+518	Presets for the Tattoos category
+519	Presets for the fullhead category
+520	Presets for the hair category
+521	Presets for the skin category
+522	Pure Diamond
+523	Putting in outstanding performances, match after match. I think I know what you’re capable of, my friend. But how about you?
+524	QPR
+525	QPR weren’t the best, but you have to support your local team, right?
+526	Quick passing. Quick thinking!
+527	Quick select image A
+528	Quick select image B
+529	Random
+530	Random Cheeks
+531	Random Chin
+532	Random Ears
+533	Random Eyebrows
+534	Random Eyes
+535	Random Forehead
+536	Random Jaw
+537	Random Mouth
+538	Random Neck
+539	Random Nose
+540	Random Teeth
+541	Randomize
+542	Ready?
+543	Really high-level coaching, the chance to focus everything on football. You think about great players who've been there before you:
+544	Red
+545	Remember that mad season when I played in the Premier League, in MLS, and then in Europe.  So many moves, so many new challenges.
+546	Reset
+547	Right Side
+548	Right there, in the middle of the neighbourhood, you’ll always find football happening.
+549	Right, I’ll leave you to it. Get out there, play games. Let's see you assist and score goals.
+550	Right. Time to go and continue the journey now. More games, more goals, more assists.
+551	Right. You ready to get back out there?  Remember: play every game you can, always give your absolute best.
+552	Rosacea
+553	Round
+554	Rounded
+555	Rush
+556	Saturated Green
+557	Save your changes before exiting?
+558	Save?
+559	Scarring
+560	Sculpt
+561	Sculpt Options
+562	See you a bit later.
+563	Seeing you deal with the pressure and raising your all-round game has been fantastic. It’s like what happened to me when I finally signed for Madrid.
+564	Select
+565	Select the facial features you would like to lock.
+566	Serious footballer! Being part of a Club, being there for your teammates: nothing beats that feeling.
+567	Settle on your identity. This world isn’t just about football, it’s about self-expression.
+568	Shape
+569	Shift Left
+570	Shift Right
+571	Short
+572	Show the world what you and your teammates can do!
+573	Silver
+574	Skeletal
+575	Skills like yours belong on football's biggest stages. Who knows how far you'll go. We've all got dreams, right?
+576	Skin
+577	Skin Complexion
+578	Skin Condition
+579	Skin Surface
+580	Skin Tone
+581	Skin Tone {0:s}
+582	Skull
+583	Skull Back
+584	Skull Crown
+585	Small Sided
+586	Smaller
+587	So how’d they do? See any potential or do we have to let them go already?
+588	So our guy sees potential in you out on the pitch, but this…
+589	So what was your goal there?
+590	So, did you stay?
+591	So, face the challenges, deal with the pressure, and you’ll come out of every game stronger, my friend.
+592	So, get out there, be creative and have some fun. Let's see if you got the game to keep up.
+593	So, of course, I was playing football, thinking about football, watching football all day every day.
+594	So, question for you. Are you ready to become an Icon now? Everybody’s seen your skills. Now show everyone you know how to win, too!
+595	So, the big man asked me to show you the ropes.
+596	So, the world’s right here. At your feet, yeah? This is your journey, my friend. You decide what you want to do next. Where are you going to start?
+597	So, you probably think you've done Kickabouts now!
+598	So, you started local then?
+599	Soft Angled
+600	Started with Small-Sided games
+601	Starting now! I’ll speak to you soon.
+602	Staying at Real
+603	Still some of my best memories!
+604	Still working on things. But I'm going to give it a go!
+605	Straight
+606	Sunflower Blonde
+607	Symmetry
+608	Taking up the right positions, scoring, assisting, winning your duels. Those things all add up. Same goes for playing matches in The Grounds.
+609	Tattoos
+610	Team
+611	Team kickabouts are all about communication and understanding your teammates's strengths.
+612	Teeth
+613	Telstar Speaker
+614	Temples
+615	Texture
+616	Thanks for this, man. Appreciate you.
+617	That identity could be what you need to unlock your full potential
+618	That is where I was noticed, and I had the chance to move to Europe.
+619	That meant taking training and playing to completely new levels. I had to become the best player I could possibly be.
+620	That one day you will be winners and take all the glory.
+621	That stadium. The pitch. The crowd. I knew football was going to be the way forward for me.
+622	That team!
+623	That type of football is where so many greats got started.  You’re walking the same path as those legends, my friend.
+624	That was massive. But I’ve not won a league title yet.
+625	That was the club where I first started training but I'd always rush home after sessions for kickabouts with mates, I loved those games.
+626	That was very different to when I joined a big club in Cordoba. Then everything changed again when I moved on to Italy. 
+627	That's always been my place on the pitch.
+628	That's perfect because football is a team game. You know I have been very lucky in my career.
+629	That's where it all started. There were lots of talented players at the club, every one of them dreaming about making a career in football.
+630	That's why I set up my foundation, Inspired By KM, back in 2020. I've had all my dreams come true. 
+631	That's why kickabouts are such an important step.
+632	That’s great. We used to play those kinds of games round where I lived growing up. Different kind of football, right? Less pressure. More pure enjoyment.
+633	That’s what I’m here for, mate!  Look, in Club and Rush games, it’s all about the level of your match performance. Make sure you’re involved all the time.
+634	That’s what you get when you love the game.  You’re desperate to play any time you can, right?
+635	The Academy
+636	The Championship
+637	The Championship raised all my levels as a player, and I came back feeling ready. Looking back, I owe a lot to that loan and that league.
+638	The Kickabouts we used to play to keep our skills sharp and keep us out of trouble.
+639	The MLS
+640	The Premier League
+641	The Roma fans treat every game like a final. Winning here is not taken for granted. So every game means a lot.
+642	The aim, it was simple, we wanted to win for those supporters, every time we stepped on the pitch.
+643	The future
+644	The games are tough though, winning never comes easy so you'll need to be on top form.
+645	The massive high of getting signed, and then being sent out on loan to the Championship… I thought I’d already made it,
+646	The more you play, the more you'll understand what you need to do if you want to succeed.
+647	The occasional win
+648	The players in that dressing room. The fans at the sadium. Itwas like starting my career all over again.
+649	The standard's only getting higher but we'll keep pushing, keep performaing at our best level, and then who knows?
+650	The team that thinks fastest and finds space always wins!
+651	The year before I arrived, the team won the Europa Conference League. 
+652	Theirry Henry, Nicolas Anelka. And now it was my turn, just starting my journey. 
+653	Then back home I was playing a different kind of football altogether, on a pitch that wasn't perfect, it kept me grounded. 
+654	Then, in my first season, we reached the Europa League Final, but we lost. 
+655	There is a pressure when you play there. You have to play at your best, every game. And be strong in the mind, too.
+656	There was a football cage out in front of home.  Me and my brothers would be there, playing with anyone who showed up.
+657	There'll always be games to play, wherever you look, but maybe now's the time to take your talent to the stadium and compete against the very best opponents.
+658	There'll be new games and new challenges coming round all the time.
+659	There's my teammate! Good to see you again! How's it going?
+660	There's some skillfull players, ready to get the better of you if you get too comfortable.
+661	These experiences help to shape me as a player.
+662	They come to the stadium to see us win and, if we did not, we could hear how unhappy they were.
+663	They definitely helped shape me to become the player I am today.
+664	They'll teach you everything you need to know. I'll see you in a bit, alright?
+665	They’re both still an inspiration for me, and it’s an honour being able to follow in their footsteps.
+666	This feels all wrong. You need to sort out your image.
+667	This is where we prove ourselves. But I won't give you any spoilers.
+668	This journey I’ve been on has been a privilege, but I don’t feel like it’s done yet. I’ve still got plenty to offer as a player.
+669	This next step on the journey’s going to define you as a player. Move you on to bigger and better things.  So, no pressure!
+670	This was always the dream: to follow in the footsteps of the players I looked up to. And become the player I always wanted to be.
+671	This world is yours to explore
+672	Those Fans!
+673	Those days and evenings playing on our little pitch in Bondy. Those months learning the game, surrounded by top talent at Clairefontaine.
+674	Those friendships can take you and your team to new levels.
+675	Those games take me back to when I was a kid, just having a laugh, playing for pure enjoyment!
+676	Time to step out onto the pitch: the whole world’s waiting to see what you can do! Vamos!
+677	To be fair, I can see where that confidence comes from. I see it every time you step out onto the pitch.
+678	To do it for him was something really special.
+679	Together, we won La Liga titles, a Champions League, and I picked up some personal awards, too, that I’ll always be proud of.
+680	Toggle Options
+681	Toggle Sculpt Mode
+682	Totally! That's me too, wanting to set new records.
+683	Tough times
+684	Toughened me up, being surrounded by senior players who were desperate to win. And I was involved every game, right?
+685	Trained hard, stayed humble, learned from the staff and my team-mates. Went from the subs’ bench to the starting line up and earned the right to pull on that legendary shirt.
+686	Trying out new tricks, learning new rules. You found any favorite games yet?
+687	Trying things out
+688	Um, a few rough edges… but nothing practice won’t fix!
+689	Under Chin
+690	Under Jaw
+691	Under-Eye Lower
+692	Up
+693	Upper Cheeks
+694	Upper Chin
+695	Upper Forehead
+696	Upper Inside Cheeks
+697	Upper Lip
+698	Upper Lip Bottom Center
+699	Upper Lip Bottom Sides
+700	Upper Lip Fullness
+701	Upper Lip Top Center
+702	Upper Lip Top Corners
+703	Upper Lip Top Sides
+704	Upper Molars
+705	Upper Neck
+706	Upper Outside Cheeks
+707	Upper Teeth
+708	Upper Throat
+709	Violet
+710	Vitiligo
+711	Warm Black
+712	Was it tough leaving?
+713	Was it tough starting out in Bondy?
+714	Watermelon
+715	We all knew we had to fight for the team like we always had. We had a job to do together. We had to make the neighbourhood proud.
+716	We had our own Kickabout games, like Crossfire.  Two touches and you couldn't go out of your own half.
+717	We used to play together all the time and beating them at anything was the best feeling in the world.
+718	We were tough, we had a great spirit, and we could get promoted back to Serie A. Together, we made it work!
+719	We're there
+720	Well superstar, from what I've seen, I think you've proved to everyone how much talent you've got. Winning isn't easy.
+721	Well, I was always a fan. We were West London, so that was the team we’d go and watch.
+722	Well, that’s enough about me. It’s all about you now. Final set of challenges. 
+723	Well, the more games you play, the more players you'll meet.
+724	We’ll meet up again after, yeah?
+725	What are you waiting for? These are the moments that will make all those sacrifices worthwhile.
+726	What did that move feel like?
+727	What happened with the move to the States?
+728	What happens next? Well, like I said at the very start, that’s up to you. There'll always be more games to play, more trophies to lift, more titles to win. 
+729	What happens now then?  Chasing more glory? 
+730	What was football like in Argentina?
+731	What was it like at the Clairefontaine?
+732	What was it like playing around where you lived?
+733	What were the Juventus fans like?
+734	What will happen next in your career?
+735	Whatever is your role, you will need to bring your best, this is what your team will need from you.
+736	Whatever it takes to win those duels!
+
+737	Whatever it took to improve my game, I was ready.
+738	Whatever the result in a particular game, though, keeping your focus will get you to that top level.
+739	When the day comes that I stop feeling these emotions, maybe this will be the time to finish.
+740	When the time came, I was ready to take my chance at a professional club and then the national team. It’s been amazing: Monaco, PSG and now Real Madrid.
+741	When we won the Euros with England or had success with Arsenal we loved being together, even foudn time for kickabouts,
+742	When you play together with talent like this, you need to be at the top of your game.
+743	Where do I start?  Buffon in goal.  International defenders like Chiellini, Bonucci, Dani Alves. Up front I could play with Higuain, Mandžukić, Cristiano Ronaldo. 
+744	Where would my next move take me? There was a lot to think about. But José Mourinho called me to ask me to come to Roma.
+745	Wherever you are playing I wish you and your club every success. I have been very lucky.
+746	White
+747	Who knows how far you can go now. I'll be watching! See you around.
+748	Who knows, maybe our paths will cross again sooner than we think? See you later
+749	Why don’t you just get out there and try Kickabouts for yourself?
+750	Why not start by joining some drop in matches, get the feeling of being part of a team?
+751	Widen
+752	Winners
+753	Winners Kickabouts for me
+754	Winning is easy
+755	Winning the Euros twice was amazing, but losing to Spain in the World Cup final still stings.
+756	Winning the World Cup would be a dream come true. But it's going to take a lot of hard work to make it happen!
+757	With friends
+758	Would you like to reset your recent changes?
+759	Would you like to save your changes?
+760	Would you like to save?
+761	Wow!  I’ve got to admit I’m impressed. What you’ve been doing out there isn’t easy. Seems like you’ve made amazing progress since we first met.
+762	Yeah, amazing. But, man, it was tough! When I first arrived, a lot of the off-pitch stuff distracted me.
+763	Yeah, that was all of us growing up. Me included! Down the park, in the cages, playing till the sun went down.
+764	Yeah, that wasn’t something I’d been planning for! I thought I had a dream move to Real Madrid on the table, but I got taught a big lesson.
+765	Yeah. There's nothing more enjoyable than working together with your mates to get a win.
+766	Yes
+767	Yes. Yes!  Attacking, defending, all in it together. You've got to be there for your teammates.
+768	You already know Kylian. He'll run you through small-sided games. But there's a couple other people I want you to meet, too. Good friends of mine.
+769	You can’t beat a bit of rivalry. I grew up with 5 brothers, you know.
+770	You had to fight for the ball, fight to stand out, but if I had a football at my feet, I was happy.
+771	You have to win games and turn in performances at the top level every time if you’re going to keep making progress. Now’s when you have to really make your mark as a player.
+772	You improve as an individual, but you also learn so much about football as a team game. And you build new relationships, with coaches and with teammates.
+773	You know what to focus on if you’re going to reach the next level now, don’t you?
+774	You know where to find me if you ever want to team up again. You and me, 2v2, we'll be ready to take on anybody, won't we?
+775	You know, I met Zidane when I was 14 when Real were interested in signing me. He spoke to me in French, and I was so nervous I hardly said a word! But I'll never forget that experience.
+776	You know, after things went well in MLS, people noticed me again. I had a few offers from different European clubs and still think I made the right choice.
+777	You know, all this takes me back! I've been blessed man.
+778	You know, in any football career, moments come when you have to take the next big step. Face the next big challenge.
+779	You know, when I was a kid, our apartment looked out over the pitch at AS Bondy where my dad was a player and a coach, where my older brother played.
+780	You learn the game, of course, but you learn so much else, too: hard work, discipline, humility.
+781	You need that fire burning to be ready for the challenges you'll face. How have your games been going?
+782	You need to start fine-tuning how you play. To find out how you can make the most of our strengths as a footballer.
+783	You should always be looking to learn and improve.
+784	You started winning trophies at City, didn’t you?
+785	You take what you can from the losses and come back stronger in the next one. You'll get there in the end!
+786	You understand each other as people.  You understand what each player can do in the heat of a game, too.
+787	You will lose any unsaved progress on your current head. Would you like to proceed?
+788	You’re going to find your own path, though. Work hard in training, play as many games you can, and believe in yourself.
+789	You’ve earned that respect, my friend. You’ve turned yourself into a proper player. What a journey, eh?
+790	You’ve got everything you need as a player to make it to the top. Now, it’s about focus, attitude, work ethic. You’ve got to walk the walk.  Don’t let me down!
+791	You’ve got the ability, and the attitude to go with it. It looks like you want to reach the very top, am I right?
+792	You’ve got the attitude. Better let you get back out there and play.
+793	You’ve still got targets to aim for haven’t you?
+794	Yup, all ready to go!
+795	and France equalized right at the end of extra time. But even then, we absolutely believed we would win that shootout.
+796	and I should know
+797	and, by the end of the third day, I could see how much I had to learn. I saw that Clairefontaine was the next big opportunity for me.
+798	but I soon found out how much I still had to learn. As a player, and as a person, too. I put the effort in and got recalled from the loan.
+799	but don't forget to keep sharp with games in The Grounds. I will be watching your games. Good luck!
+800	but when it came time for serious competition, every single one of us was ready to step up.
+801	everything we’ve talked about along the way. Are you ready to take all that on and drive yourself forward, achieve everything you possibly can?
+802	in the shootout. I knew what my team needed from me, and I was ready to do it.
+803	make the squad for the Euros. And I got there!
+804	my journey began in streets just like these
+805	playing on that pitch down below our apartment. I think I needed both experiences. I got all the technical work during the week.
+806	so my question for you: how far do you think your club can go with you in the lineup?
+807	there is no limits now
+808	welcome to the grounds
+809	with elite teams standing in your way at every stage. Back in that World Cup final, the game went back and foward,
+810	{0:s} {1:s}
