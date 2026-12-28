@@ -75,8 +75,9 @@ class CillaAdapter(BaseAdapter):
             except Exception:
                 msg = data[:200].decode("utf-8", "ignore")
             raise ProviderError(self.name, status, msg)
-        credits = float(headers.get("X-Cilla-Credits", "0") or 0)
-        return data, "wav", credits, headers.get("X-Request-ID", "")
+        h = {str(k).lower(): v for k, v in (headers or {}).items()}
+        credits = float(h.get("x-cilla-credits", "0") or 0)
+        return data, "wav", credits, h.get("x-request-id", "")
 
     # ---- متدهای کمکی رایگان/اطلاعاتی ----
     def _json(self, method, path, payload=None):
