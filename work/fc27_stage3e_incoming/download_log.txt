@@ -1,0 +1,17 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 809.9k 100 809.9k   0      0  1.42M      0                              0100 809.9k 100 809.9k   0      0  1.42M      0                              0100 809.9k 100 809.9k   0      0  1.42M      0                              0
+HTTP:200 SIZE:829417
+== file ==
+work/fc27_stage3e_incoming/FC27_Stage3e_TestPrefabs.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 28 2026 16:58:14, uncompressed size 241395, method=deflate
+total 824
+drwxr-xr-x  2 runner runner   4096 Dec 28 13:38 .
+drwxr-xr-x 15 runner runner   4096 Dec 28 13:38 ..
+-rw-r--r--  1 runner runner 829417 Dec 28 13:38 FC27_Stage3e_TestPrefabs.zip
+-rw-r--r--  1 runner runner    711 Dec 28 13:38 download_log.txt
+
+size=829417 expected=829417
+sha256=40676003dc52bdf4165a5790b935a76e51998cff6880cf7ca9d294c8454b49fd
+zip entries=26 (expect 26)
+badfile=None
