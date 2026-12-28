@@ -1,0 +1,8 @@
+index,asset_name,kind,size_original,sha1,toc,bundle,chunk_dec,archive,offset,stored_size
+1,fonts/fontcollection-fc-rimeecs-cruyffsans-medium,ebx,1076,9b815f81780f67dd4519fdd7c6dfa4690a2ddf76,globals.toc,win32/fc/fc_gameconfig,2745175521,1,634470443,458
+2,fonts/fontcollection-fc-rimeecs-cruyffsansexpanded-heavy,ebx,1108,fae054130d5d34824bb76e558813b6a2a212601c,globals.toc,win32/fc/fc_gameconfig,2745175521,1,634549263,483
+3,fonts/fontcollection-fc-rimeecs-cruyffsans-regular,ebx,1096,b1bef0e53d6f89a843a56b047c69f15747c0a640,globals.toc,win32/fc/fc_gameconfig,2745175521,1,634904320,476
+4,fonts/fontcollection-fc-rimeecs-cruyffsansexpanded-light,ebx,1088,80750ab9fdaf52016c0a53af0c5252211aa37d83,globals.toc,win32/fc/fc_gameconfig,2745175521,1,635065571,467
+5,fonts/fontcollection-fc-rimeecs-cruyffsanscondensed-medium,ebx,1094,f2667b906fe7e384ece86711b9566cf3b5aba71a,globals.toc,win32/fc/fc_gameconfig,2745175521,1,635284766,469
+6,fonts/fontcollection-fc-rimeecs-cruyffsansexpanded-bold,ebx,1076,fbedf0ca1b40a2ed0497c592c991be0a3505e029,globals.toc,win32/fc/fc_gameconfig,2745175521,1,635817824,449
+7,fonts/fontcollection-fc-rimeecs-cruyffsans-bold,ebx,1060,cb6033b8135efacd9ac312b6b312ff114068368d,globals.toc,win32/fc/fc_gameconfig,2745175521,1,636035536,445
