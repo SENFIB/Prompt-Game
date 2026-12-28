@@ -35,15 +35,16 @@ def targeted_rate(line, base_rate):
     prev=PREV_DUR.get(wid)
     tgt=float(line.get("target_duration_s") or line.get("en_dur") or 0)
     if prev and tgt>0:
-        pct=base_pct+int(round((float(prev)/tgt-1.0)*100))-10  # -10%: enunciated, not rushed
-        pct=max(-5,min(80,pct))
+        pct=base_pct+int(round((float(prev)/tgt-1.0)*100))  # fluent: fit slot, but cap speed-up (less robotic)
+        pct=max(-5,min(40,pct))
         return f"{pct:+d}%"
     return base_rate
 def apply_pronunciation(text):
+    text=text.replace('مرکز کنترل','\x00')  # callsign spoken naturally, no marked-up syllables
     for w in sorted(PRON_DICT,key=len,reverse=True):
         if w in text: text=text.replace(w,PRON_DICT[w])
-    return text
-def prep_speech(x,sr,thr=0.02,max_pause=0.5,head=0.07,tail=0.15):
+    return text.replace('\x00','مرکز کنترل')
+def prep_speech(x,sr,thr=0.02,max_pause=0.35,head=0.07,tail=0.15):
     fr=int(sr*0.01); n=len(x)//fr
     if n==0: return x
     rms=np.array([np.sqrt(np.mean((x[i*fr:(i+1)*fr].astype(np.float64)/32768.0)**2)) for i in range(n)])
