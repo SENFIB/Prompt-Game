@@ -1,136 +1,15 @@
 {
  "lines": [
   {
-   "wave_id": "922919",
+   "wave_id": "922501",
    "gender": "F",
-   "emotion": "confidence_authority",
+   "emotion": "calm_conversation",
    "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در دره اوکمونت به کمک نیاز دارن!",
+   "rate": "+5%",
+   "pitch": "+1Hz",
+   "text": "مرکز کنترل به واحد ویژه یک، یه مأموریت فوق‌امنیتی برات داریم.",
    "valid": true,
-   "duration_s": 5.58
-  },
-  {
-   "wave_id": "922802",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده کارسون ریج به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.81
-  },
-  {
-   "wave_id": "922845",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه هوپ کنیون به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.8
-  },
-  {
-   "wave_id": "818898",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "text": "مرکز کنترل، در تعقیب یه آستون مارتین نقره‌ای وان هفتاد و هفت توی مسیر خلیج مرجانی هستیم.",
-   "valid": true,
-   "duration_s": 5.73
-  },
-  {
-   "wave_id": "818899",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "text": "مرکز کنترل، در تعقیب یه آستون مارتین نقره‌ای توی مسیر خلیج مرجانی هستیم.",
-   "valid": true,
-   "duration_s": 4.81
-  },
-  {
-   "wave_id": "922786",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+3Hz",
-   "text": "مرکز کنترل به همه واحدها، افسرها در بر هالو به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 4.02
-  },
-  {
-   "wave_id": "922912",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در خیابان ساوت فیس به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.95
-  },
-  {
-   "wave_id": "922447",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+7%",
-   "pitch": "+3Hz",
-   "text": "مرکز کنترل تأیید می‌کنه، بذار ویژه دستش بگیره.",
-   "valid": true,
-   "duration_s": 2.99
-  },
-  {
-   "wave_id": "922820",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+8%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در گذرگاه فاکس لیر به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.92
-  },
-  {
-   "wave_id": "922806",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در خیابان کورال بی به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.7
-  },
-  {
-   "wave_id": "818910",
-   "gender": "M",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "text": "مرکز کنترل، داریم یه بوگاتی ویرون رو ردیابی می‌کنیم که با سرعت بالای دویست مایل توی ساحل مأموریت در حرکته.",
-   "valid": true,
-   "duration_s": 6.56
-  },
-  {
-   "wave_id": "922797",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده بولدر به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.49
+   "duration_s": 4.08
   },
   {
    "wave_id": "922936",
@@ -144,28 +23,6 @@
    "duration_s": 5.82
   },
   {
-   "wave_id": "922930",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+10%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه ایست گورج به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.84
-  },
-  {
-   "wave_id": "922501",
-   "gender": "F",
-   "emotion": "calm_conversation",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+5%",
-   "pitch": "+1Hz",
-   "text": "مرکز کنترل به واحد ویژه یک، یه مأموریت فوق‌امنیتی برات داریم.",
-   "valid": true,
-   "duration_s": 4.08
-  },
-  {
    "wave_id": "922881",
    "gender": "F",
    "emotion": "confidence_authority",
@@ -175,61 +32,6 @@
    "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده میستیک لیک به کمک نیاز دارن!",
    "valid": true,
    "duration_s": 5.66
-  },
-  {
-   "wave_id": "818921",
-   "gender": "M",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-FaridNeural",
-   "rate": "+14%",
-   "pitch": "+5Hz",
-   "text": "مرکز کنترل، در تعقیب یه ماشین مظنون توی کاسکید تراس هستیم.",
-   "valid": true,
-   "duration_s": 3.82
-  },
-  {
-   "wave_id": "922888",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده راکینگهام به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.73
-  },
-  {
-   "wave_id": "922823",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده ایگل کرست به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.67
-  },
-  {
-   "wave_id": "818897",
-   "gender": "F",
-   "emotion": "urgency_tension",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+17%",
-   "pitch": "+5Hz",
-   "text": "مرکز کنترل، در تعقیب یه استون مارتین وان هفتاد و هفت توی خیابان کورال بی هستیم.",
-   "valid": true,
-   "duration_s": 4.76
-  },
-  {
-   "wave_id": "922861",
-   "gender": "F",
-   "emotion": "confidence_authority",
-   "voice": "fa-IR-DilaraNeural",
-   "rate": "+9%",
-   "pitch": "+3Hz",
-   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده لاست هورس به کمک نیاز دارن!",
-   "valid": true,
-   "duration_s": 5.74
   },
   {
    "wave_id": "818900",
@@ -243,6 +45,28 @@
    "duration_s": 7.08
   },
   {
+   "wave_id": "922888",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده راکینگهام به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.73
+  },
+  {
+   "wave_id": "818897",
+   "gender": "F",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+17%",
+   "pitch": "+5Hz",
+   "text": "مرکز کنترل، در تعقیب یه استون مارتین وان هفتاد و هفت توی خیابان کورال بی هستیم.",
+   "valid": true,
+   "duration_s": 4.76
+  },
+  {
    "wave_id": "818909",
    "gender": "M",
    "emotion": "calm_conversation",
@@ -252,6 +76,182 @@
    "text": "مرکز کنترل، داریم یه بوگاتی ویرون گرند اسپورت رو ردیابی می‌کنیم که سرعتی بالای دویست مایل داره، توی میشن بیچ.",
    "valid": true,
    "duration_s": 7.04
+  },
+  {
+   "wave_id": "922861",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده لاست هورس به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.74
+  },
+  {
+   "wave_id": "922802",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده کارسون ریج به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.81
+  },
+  {
+   "wave_id": "818898",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "text": "مرکز کنترل، در تعقیب یه آستون مارتین نقره‌ای وان هفتاد و هفت توی مسیر خلیج مرجانی هستیم.",
+   "valid": true,
+   "duration_s": 5.73
+  },
+  {
+   "wave_id": "922919",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+8%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در دره اوکمونت به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.58
+  },
+  {
+   "wave_id": "922845",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه هوپ کنیون به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.86
+  },
+  {
+   "wave_id": "922786",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+8%",
+   "pitch": "+3Hz",
+   "text": "مرکز کنترل به همه واحدها، افسرها در بر هالو به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 4.02
+  },
+  {
+   "wave_id": "818899",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "text": "مرکز کنترل، در تعقیب یه آستون مارتین نقره‌ای توی مسیر خلیج مرجانی هستیم.",
+   "valid": true,
+   "duration_s": 4.81
+  },
+  {
+   "wave_id": "922912",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در خیابان ساوت فیس به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.95
+  },
+  {
+   "wave_id": "922806",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در خیابان کورال بی به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.7
+  },
+  {
+   "wave_id": "922447",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+7%",
+   "pitch": "+3Hz",
+   "text": "مرکز کنترل تأیید می‌کنه، بذار ویژه دستش بگیره.",
+   "valid": true,
+   "duration_s": 2.99
+  },
+  {
+   "wave_id": "922797",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده بولدر به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.49
+  },
+  {
+   "wave_id": "818921",
+   "gender": "M",
+   "emotion": "urgency_tension",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+14%",
+   "pitch": "+5Hz",
+   "text": "مرکز کنترل، در تعقیب یه ماشین مظنون توی کاسکید تراس هستیم.",
+   "valid": true,
+   "duration_s": 3.82
+  },
+  {
+   "wave_id": "922820",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+8%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در گذرگاه فاکس لیر به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.92
+  },
+  {
+   "wave_id": "922823",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+9%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده ایگل کرست به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.67
+  },
+  {
+   "wave_id": "818910",
+   "gender": "M",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-FaridNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "text": "مرکز کنترل، داریم یه بوگاتی ویرون رو ردیابی می‌کنیم که با سرعت بالای دویست مایل توی ساحل مأموریت در حرکته.",
+   "valid": true,
+   "duration_s": 6.56
+  },
+  {
+   "wave_id": "922930",
+   "gender": "F",
+   "emotion": "confidence_authority",
+   "voice": "fa-IR-DilaraNeural",
+   "rate": "+10%",
+   "pitch": "+3Hz",
+   "text": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه ایست گورج به کمک نیاز دارن!",
+   "valid": true,
+   "duration_s": 5.84
   }
  ],
  "total": 23
