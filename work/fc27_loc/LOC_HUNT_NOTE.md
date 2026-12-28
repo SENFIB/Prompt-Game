@@ -105,3 +105,21 @@ NEXT: user runs extractor -> FC27_Stage3c_LocDB_en.zip -> decompress (ooz)
 re-import plan (CAS re-encode / replace en chunks with Persian DB).
 Other en loc superbundles exist too: installpackage_02 (23 chunks),
 03 (105 chunks, MBs), 05 (12), 09 (1) - investigate after en_00 parse.
+
+## Stage3c parsed: en_00 loc DB format cracked (2026-12-28)
+Slices decompressed (ooz): G1 371->270608 B (== stub +80 const),
+G2 21433->59691 B (== stub +88 en). So stub fields are DECODED SIZES.
+G2 format: 20B header [u32 type|0x39000, u32 size-8, u32 n_entries=966,
+u32 table_off=140, u32 table_end=7868], "Default\0" + zero pad to 140,
+entry table @140: 966 x (u32 key_hash sorted asc, u32 pool_off),
+entry0=(0,0); string pool @7868 (51823 B, ~Latin1, 0x81=' right quote).
+Entry pool_off points INSIDE the intended string (mostly 7 chars before
+its end); intended text = maximal NUL-terminated pool string containing
+the offset (runtime scans back). 965 entries, 771 distinct texts,
+len 2..189. Corpus: work/fc27_loc/en00_corpus.csv/.json.
+G1: 99.9% zeros; sparse clusters; last 60B = Huffman freq text fragment
+"Entry = 0x2026 Char = '_' Frequency = 3 (0.01%)" - role TBD (only 189
+nonzero bytes; NOT a per-entry index). Rebuild plan: keep entry hashes
++ G1, rebuild pool with Persian texts, entry offsets recomputed.
+Stage3d package: 141 remaining en loc chunks (02:23/1.0MiB, 03:105/39.1MiB,
+05:12/6.5MiB, 09:1/0.3MiB = 46.9MiB) - gen_stage3d_package.py, uploaded.
