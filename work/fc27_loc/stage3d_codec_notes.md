@@ -56,3 +56,25 @@ NEXT: (1) user runs Stage3h, uploads output -> parse fontcollection imports;
 (2) Stage3d: consider ANS/Huffman-coded string-table format (header small ints,
 c0-density bitstream) or Frostbite-native DB container; compare de/fr pkg02
 payloads (needs small runner package) for structural diffing.
+
+## Font update (Stage3h/3i, 2026-12-28)
+- Stage3h output fetched (run 52320348985): 7 FontCollection EBXs decoded OK
+  (CAS codec 0x19). Each lists font names: FC-RimeECS-CruyffSans-* (Latin),
+  Japanese, TraditionalChinese (ARHeiti2BoldB5/ARNewcuheiGBBold), SimplifiedChinese
+  (EAMediumSC/EAMedium), **FC-RimeECS-Arabic**, Korean, Turkish(EAExpandedHeavy_Turkish).
+  => Game ships an Arabic-script font; Persian glyphs likely covered (U+0600 block).
+- FontCollections live in bundle win32/fc/fc_gameconfig (globals.toc). Parsed
+  instance: ~27 entries of [u32,u32=0,i32 disp,u32=0] string pointers.
+- Actual font data: ui.toc bundles win32/fonts/fontconfig_languageformat_<lang>
+  (21 bundles, chunk 2745175521 arch3). Each: 61 region files; file0=manifest
+  (4512 B, arabicsa 4770), files1-30 per-language small (192-281 B),
+  files31-58 SHARED across languages (identical CAS offsets, 26-85 KB each =
+  glyph/texture data), file59 3352 B, file60.
+- TOC inline manifests are all external (parse_toc manifest=None for 97180
+  bundles) — asset names must come from CAS region-file-0 manifests via runner.
+- Stage3i package prepared: arabicsa+english files {0,1..30,59,60} + shared
+  31/32/46 from arabicsa = 69 slices.
+  Zip work/fc27_loc/FC27_Stage3i_FontConfig_Package.zip 12312 B
+  sha256 e85767fb..., Dropbox id:nMUUWxQPPxsAAAAAAAATzw,
+  link scl/fi/g61snwkqnrv8n8jjvinvu rlkey 8vqn4ytp0ook97lc9i9g9gev3.
+  User to run + upload FC27_Stage3i_FontConfig.zip.
