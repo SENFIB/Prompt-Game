@@ -1,0 +1,57 @@
+name: v34 full redub from scratch (259 lines)
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/ingame-v34.yml'
+      - 'scripts/engines/generate_all_v34.py'
+      - 'scripts/dubbing/dub_texts.json'
+      - 'scripts/dubbing/dub_script.json'
+      - 'scripts/dubbing/extra_waves.json'
+      - 'scripts/dubbing/pronunciation_dict.json'
+permissions:
+  contents: write
+concurrency:
+  group: ingame-v34
+  cancel-in-progress: false
+jobs:
+  v34-redub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install edge-tts + ffmpeg binary + numpy
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts imageio-ffmpeg numpy
+      - name: Generate all 259 lines from scratch
+        run: python scripts/engines/generate_all_v34.py
+      - name: Commit WAVs to results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/all_v34/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf all_ingame_samples
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ingame-v34-results >/dev/null 2>&1; then
+            git fetch origin ingame-v34-results
+            git checkout -B ingame-v34-results origin/ingame-v34-results
+          else
+            git checkout -b ingame-v34-results
+          fi
+          mkdir -p all_ingame_samples
+          cp -r "$RUNNER_TEMP/gen/." all_ingame_samples/ 2>/dev/null || true
+          git add -f all_ingame_samples
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "v34 full redub from scratch [skip ci]"
+            git push origin ingame-v34-results
+          fi
