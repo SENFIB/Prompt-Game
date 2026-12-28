@@ -120,3 +120,38 @@ payloads (needs small runner package) for structural diffing.
 - Dropbox cleanup done this round (user instruction): deleted consumed
   Stage3f/3h/3i/3j packages+outputs from /Games/FC 27 root; kept Stage3g
   install zip + 01_Packages/02_Reports/03_User_Outputs/Original_TOCs/04_Production.
+
+## Update 4 (2026-12-28): pkg02/pkg09 container CRACKED; pkg03/05 structure; codec still unknown
+
+### pkg02/pkg09 record format (VERIFIED tiling to EOF, pkg02#001 + pkg09)
+- File = groups. Group = [0x48 hdr record][0x44 data records][0x45 end record].
+- Record = [u8 tag][u24 BE total_len incl 4B header][payload len-4].
+- 0x48 payload (8B): `40 00`-ish params; e.g. `1e 00 bb 80 40 00 ba af` / `1e 00 bb 80 40 01 3f d7` (byte5 = group idx 0,1,2...; bytes6-7 = checksum-like; `bb 80` const across pkg02/03/09).
+- 0x44 payload = [BE u32 dstSize][u8 flag/stream0][data]. dstSize: 960 dominant (8328×), 648 (138×), rare others (312/591/103/632/952..., min27 max14976). payload[4]: 0x78 (4429×) / 0xf8 (4175×) — differ only bit7; rare 0x62/0x66. payload[0:2] always 0000.
+- 0x45 payload: 1-3 zero bytes.
+- pkg02#001: 141 records (2×48, 137×44, 2×45) exact EOF. Group1 dst sum 47791 (hdr `bb 80`=48000=50×960 rounded).
+
+### Codec negatives NEW (do not rerun)
+- Raw quanta at payload+4..+8: Kraken6/Mermaid10/Leviathan12 all -1; LZNA assert `n<=8` (2nd stream hdr byte `f5`>>4=15) at p4/p5/p6/p8; Bitknit per-record + continuous (state-carry, clamped harness /tmp/bkcont2 + bitknit_safe) = noise.
+- refpack-rs port (raw, zero-window lenient): garbage/index errors at p0/p2/p4/p5/p6. First Short/Medium commands have offset>pos at every offset.
+- LZO1X (faithful port of kernel lzo1x_decompress_safe.c): p4 0x78>17 literal-run 103 > avail 98 → EOF; p5 lookbehind error @13.
+- LZSS Okumura variants (fill 00/20, msb/lsb, inv, r0=N-F/0): input exhausted at ~367/960 → wrong.
+- Per-record XOR sweep: single-byte XOR ×256 + repeating keys (`000003c0`, `03c0`, ...) × {deflate raw/zlib, brotli, lz4block@960/648/4096, zstd} = NO HITS. (brotli/zstandard/lz4 pip-installed OK.)
+- Bit-reversed / nibble-swapped / byte-reversed / global-bitrev deflate: fail.
+- LZ4 first-token offset invalid even with dict (rec12 needs 23KB dict at stream start). Snappy len-varint mismatch (120 vs 648). Zstd block headers impossible sizes.
+
+### pkg03/pkg05 structure
+- Header 16B BE u32s: [0x011006c0][20][word2 var 144..604][0x1614bb80]. Files diverge from @10 (word2) — no shared table; `04 00 03 00 01 00 f0 05 bc c3 c0 02 06 00` substring near-shared but offset-shifted (pkg03@22 vs pkg05@23).
+- Section1 @16..word2: c0/c1/c2/c3-token regime (~@48 onward in #024). Section2 @word2..~380: BE u16 tokens mostly [0x500..0x8ff] (71+ tokens, dup symbols → NOT (len,sym) Huffman table; Kraft 0.887 @71 toks).
+- Sparse region @~512..14336: 99% zeros, motif `c9 16 00 09 00 10 d6 00 00 03 48 00 00 00 40 00 00 69 00 00 00 08` every ~2326B (positions 401,2727,5053,7388,9715,12042 in #024).
+- Dense region @14336+: motif core `\x03\x48\x00\x00\x00\x40\x00\x00\x69\x00\x00\x00\x08` ×2867 in #024; gaps: 18 (735×), 19 (734×), ~141-160 common, max 2335. LE u32 motif fields: 0x4803=18435, 0x4000=16384, 0x69=105.
+- pkg09 = pkg02 format (1187 records exact EOF) but rec@12 payload has ~260 zero bytes trailing inside record (data ends ~@166, record len 414).
+
+### Asset archaeology
+- FsLocalizationAsset (`167__...fc_fslocalizationasset.bin`, 1296B): imports = 22 FsUITextDatabase stubs ONLY (incl. bd73f616 English). Does NOT reference pkg02/03 chunks. Instance array @128: u32 pairs (lang/import idx permuted odds/evens) — parse TBD if needed.
+- Slice454 (ui.toc default_settings bundle) manifest: 3832 files; assets `globals/localization/databases/fc_fsuitextdatabase_<lang>` ×22 + `..._worstcase` + `globals/localization/fc_fslocalizationasset`. English stub sha1 7422d3fa (340B = stub22).
+- `bundle_assets_984.csv` was LOST in a reset; regenerated partially (74-index CSVs in work/fc27_slices_incoming/decoded/ via decode_manifests main). 984 join can be regenerated with join_stage3.py + /tmp/st3man slices if needed.
+
+### Next avenues
+- Legacy T3DB loc files (Data\loc\*.db / eng_us.db): db-kit documents FC27 LanguageStrings1 (gFXC) / LanguageStrings2 (dMSI) tables (hashid/sourcetext/stringid). Need user file listing/upload to test if game reads them.
+- Codec likely EA-custom Rime entropy codec; pkg02 record data may need table from pkg03 sections (cross-ref TBD).
