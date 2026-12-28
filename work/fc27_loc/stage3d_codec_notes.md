@@ -197,3 +197,39 @@ payloads (needs small runner package) for structural diffing.
 2. Try LZ4/deflate frame decode WITH dictionary (sparse type12 concatenated data as dict; also previous-frame output chaining) at data starts 11/12/18/19, dst 192/576/2304.
 3. Build Huffman decoder candidate from section1/2 (test if section2 tokens = code lengths for a 256-symbol alphabet in some packing).
 4. Check majomix/frostbite-localization-tools + Localicer repos for Rime-frame awareness.
+
+## Update 7 (2026-12-28): frame-codec trials — ALL standard candidates NEGATIVE (with dict where relevant)
+
+### Frame census (all pkg03/05, 15646 records, NEVER mixed-type within a record)
+- type4: 757,725 frames, len 18..511 (len18: 258,778; len19: 258,645 — the two "empty" variants; data frames ~114+).
+- type0: 8,974 frames, len 11..351 (typical ~117). Only in files 117 (pkg03), 137, 140 (pkg05) — 17-frame dst9792 records only there (525).
+- type12: 684 frames (stored; total-byte1 = 2304 ALWAYS => dataLen 2304 const, headerLen = byte1).
+- type8: 6 frames (1167..1355), in file117.
+- dst9792 records: type4x51 (=>192B/frame if dst=bytes) or type0x17 (=>576B/frame). Sparse dst576: type12x3. Frame decompressed size still not pinned (192 vs 576 vs 2304; last-record dst3051/18frames fits none cleanly => possibly variable sizes from header fields).
+- Header tail (after `03 48`): [b0,00,00,b3] correlates with frameLen bucket: (00,40)->len18-51; (00,43)->114-147; (00/38,44)->146-179; (00/28/38,45)+(30,05)->178-211; (30,06)->210-243; (30,07)->242-271. Buckets ~34B wide, step ~32B. b0 in {00,28,30,38}, b3 in {40,41,43,44,45,05,06,07}.
+- Pre-field (byte2..`03 48`): `d60000` x40552, `d6ff8000` x40525 (the two empty variants), `d40000` x15433, `d4f80000` x10542, `d4800000` x3017, `d4fa0000`, `d4f90000`, `d4f88000`, `d4ff8000`... As SLEB128: [86,0],[16342],[84,0],[15444,0],[84,0 noncanon]... (sometimes canonical, sometimes +1 redundant 0x80 group) — or a bitstream. `03 48` vs variant `03 fc` at same position.
+- Type12 data (#025 frame0, after header33): sparse entries; nonzero runs include `ffff 0000 ffff` repeats ~28B stride from ~931. #024 type12 data all-zero.
+
+### NEW negatives at FRAME level (do not rerun)
+- RefPack CORRECT decoder (ported from refpack-rs source: Short off=(((b&0x60)<<3)|b2)+1 len=((b&0x1C)>>2)+3 lit=b&3; Medium off=(((b2&0x3F)<<8)|b3)+1 len=(b&0x3F)+4 lit=b2>>6; Long off=(((b&0x10)<<12)|(b2<<8)|b3)+1 len=(((b&0xC)<<6)|b4)+5; Literal lit=((b&0x1F)<<2)+4; Stop lit=b&3): all frames/starts{0,2,7,11,12,18,19} x dict{sparse-concat,none} FAIL at cmd1-2 (offset>pos or src exhausted way below dst size). Empty frame stream cannot reach 192B.
+- LZ4 block (python lz4, dict=sparse-concat supported) starts{0,2,7,11,12,18,19} dst{192,576,2304}: FAIL/empty.
+- Deflate raw + zdict=sparse: garbage zero-runs only (false positives from zero dict).
+- Snappy raw (cramjam): FAIL all starts 0..24 (exceptions).
+- LZMA1 raw (python, lc/lp/pb subsets, starts where byte==0): FAIL.
+- Zstd fake-frame (magic+desc0x00+window0x60+data as blocks; also FCS variants): garbage 111KB run / errors. Block headers at offsets have impossible sizes mostly.
+- LZMA2 chunk parse: control at byte2 (0xd4) gives unpacked size 1310721+ impossible.
+- Oodle LZNA/Bitknit with dict (/tmp/rawdict, /tmp/rawdict2 modes0/1, starts0/2, dst192/576/2304): Bitknit garbage patterns (ret>>srclen = reads zero pad), LZNA assert/fail.
+- Oodle Kraken6/Mermaid10/Leviathan12 with dict (rawdict2 modes2/3/4): ret=-1 all.
+- LZO1X C driver (/tmp/lzodriver, kernel lzo1x_decompress_safe.c patched TEST_LB for dict13824): no ret=0 hits any start/dst.
+- Deflate dynamic-header parse of section1/2 (starts@0/16/20, LSB): BTYPE!=2 always. Section1/2 is NOT a deflate dynamic header at byte-aligned starts.
+- External: FET=FIFA Editor Tool (closed source; RefPack = CAS BigFile, not loc). majomix/frostbite-localization-tools + Localicer: no Rime/frame codec (grep). FrostyToolsuite clone: no FsUITextDatabase/BinaryChunk handling found.
+
+### Drivers/tools built (in /tmp, ephemeral — recipes):
+- /tmp/rawdict2 (Oodle quanta 0-4 with dict window), /tmp/lzodriver (LZO1X dict), /tmp/frametry, /tmp/dicttrial2.
+- RefPack python decoder (correct, from refpack-rs) — in chat history; re-derive from /tmp/refpack-rs/src/data/control/mod.rs read_* functions if needed.
+
+### Remaining hypotheses / next
+1. Custom EA Rime entropy codec (Huffman/FSE/arithmetic + LZ) with per-file tables in section1/2 (custom packing, NOT deflate). Need: identify table format (section1 c0-c3 bitstream regime; section2 BE u16 0x05xx-0x08xx tokens — interp TBD: (len,sym) dups unresolved, maybe two interleaved tables or bit-packed fields).
+2. Decompressed-size field in frame header (pre-SLEB and/or tail b0/b3) — pin via correlation with dst/frames across record types (type0 x576 vs type4 x192 vs type12 stored2304).
+3. Game binary contains the decoder — would need user exe upload (deferred; user wants no interruptions).
+4. pkg02 (dst960, no frames/tables) same codec without framing? pkg02 stream first bytes 0x78/0xf8. If codec identified for pkg03 frames, retry pkg02 records (maybe 1 frame/record with different header byte).
