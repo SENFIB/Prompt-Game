@@ -1,6 +1,6 @@
 # Cilla v2 Dialogue Test — Technical Report
 
-Generated: 2026-12-28T14:00:04Z · Model: **cilla-lite (Cilla Lite v2)** (`cilla-lite`) ·
+Generated: 2026-12-28T14:07:39Z · Model: **cilla-lite (Cilla Lite v2)** (`cilla-lite`) ·
 Auth env var: `CILLA_API_KEY` (value never logged) · Auth result: **not_configured**
 
 ## Summary
