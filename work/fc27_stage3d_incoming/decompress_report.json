@@ -1,0 +1,566 @@
+{
+ "001__en02__en02_291c22d6.bin": {
+  "stored": 18684,
+  "decoded": 18676
+ },
+ "002__en02__en02_3a5d4d27.bin": {
+  "stored": 37724,
+  "decoded": 37716
+ },
+ "003__en02__en02_d68cfec3.bin": {
+  "stored": 33600,
+  "decoded": 33592
+ },
+ "004__en02__en02_7bc070a8.bin": {
+  "stored": 25008,
+  "decoded": 25000
+ },
+ "005__en02__en02_2f4dbd0e.bin": {
+  "stored": 31352,
+  "decoded": 31344
+ },
+ "006__en02__en02_860c726c.bin": {
+  "stored": 53212,
+  "decoded": 53204
+ },
+ "007__en02__en02_8b970d5c.bin": {
+  "stored": 113972,
+  "decoded": 113964
+ },
+ "008__en02__en02_162918d0.bin": {
+  "stored": 28772,
+  "decoded": 28764
+ },
+ "009__en02__en02_38de4302.bin": {
+  "stored": 24840,
+  "decoded": 24832
+ },
+ "010__en02__en02_357cd6c9.bin": {
+  "stored": 20740,
+  "decoded": 20732
+ },
+ "011__en02__en02_af854a4a.bin": {
+  "stored": 67504,
+  "decoded": 67496
+ },
+ "012__en02__en02_c476d074.bin": {
+  "stored": 16016,
+  "decoded": 16008
+ },
+ "013__en02__en02_3cc606e0.bin": {
+  "stored": 61492,
+  "decoded": 61484
+ },
+ "014__en02__en02_b189154d.bin": {
+  "stored": 26248,
+  "decoded": 26240
+ },
+ "015__en02__en02_ab17d3cd.bin": {
+  "stored": 48064,
+  "decoded": 48056
+ },
+ "016__en02__en02_4d4ebae5.bin": {
+  "stored": 29152,
+  "decoded": 29144
+ },
+ "017__en02__en02_ae13ff0e.bin": {
+  "stored": 35332,
+  "decoded": 35324
+ },
+ "018__en02__en02_c6223ba9.bin": {
+  "stored": 102048,
+  "decoded": 102040
+ },
+ "019__en02__en02_1776e784.bin": {
+  "stored": 48500,
+  "decoded": 48492
+ },
+ "020__en02__en02_d7d5de4b.bin": {
+  "stored": 30412,
+  "decoded": 30404
+ },
+ "021__en02__en02_2124e12a.bin": {
+  "stored": 87120,
+  "decoded": 87112
+ },
+ "022__en02__en02_fe798ddf.bin": {
+  "stored": 26252,
+  "decoded": 26244
+ },
+ "023__en02__en02_838d9500.bin": {
+  "stored": 48096,
+  "decoded": 48088
+ },
+ "024__en03__en03_dbb56185.bin": {
+  "stored": 264700,
+  "decoded": 264684
+ },
+ "025__en03__en03_5c4e2960.bin": {
+  "stored": 157500,
+  "decoded": 157492
+ },
+ "026__en03__en03_8d0ce06c.bin": {
+  "stored": 937244,
+  "decoded": 937212
+ },
+ "027__en03__en03_e574227b.bin": {
+  "stored": 156484,
+  "decoded": 156476
+ },
+ "028__en03__en03_ee9c9dc3.bin": {
+  "stored": 514600,
+  "decoded": 514584
+ },
+ "029__en03__en03_efc076cd.bin": {
+  "stored": 539232,
+  "decoded": 539208
+ },
+ "030__en03__en03_c5284fcf.bin": {
+  "stored": 390576,
+  "decoded": 390560
+ },
+ "031__en03__en03_21975dd6.bin": {
+  "stored": 1756196,
+  "decoded": 1756140
+ },
+ "032__en03__en03_23dd4e8c.bin": {
+  "stored": 248028,
+  "decoded": 248020
+ },
+ "033__en03__en03_3344207f.bin": {
+  "stored": 604600,
+  "decoded": 604576
+ },
+ "034__en03__en03_235516c5.bin": {
+  "stored": 277428,
+  "decoded": 277412
+ },
+ "035__en03__en03_c385ac67.bin": {
+  "stored": 644168,
+  "decoded": 644144
+ },
+ "036__en03__en03_987e2dea.bin": {
+  "stored": 335516,
+  "decoded": 335500
+ },
+ "037__en03__en03_2cc76868.bin": {
+  "stored": 148612,
+  "decoded": 148604
+ },
+ "038__en03__en03_9af3a613.bin": {
+  "stored": 179360,
+  "decoded": 179352
+ },
+ "039__en03__en03_5f700877.bin": {
+  "stored": 285748,
+  "decoded": 285732
+ },
+ "040__en03__en03_a117aaaf.bin": {
+  "stored": 500744,
+  "decoded": 500728
+ },
+ "041__en03__en03_fbccb633.bin": {
+  "stored": 605688,
+  "decoded": 605664
+ },
+ "042__en03__en03_4d7fead4.bin": {
+  "stored": 316564,
+  "decoded": 316548
+ },
+ "043__en03__en03_ee22b723.bin": {
+  "stored": 491476,
+  "decoded": 491460
+ },
+ "044__en03__en03_fb98c5a2.bin": {
+  "stored": 212108,
+  "decoded": 212100
+ },
+ "045__en03__en03_3fb1aeda.bin": {
+  "stored": 313376,
+  "decoded": 313360
+ },
+ "046__en03__en03_19ffa973.bin": {
+  "stored": 393240,
+  "decoded": 393224
+ },
+ "047__en03__en03_fe94d074.bin": {
+  "stored": 211644,
+  "decoded": 211636
+ },
+ "048__en03__en03_9d3289a4.bin": {
+  "stored": 563868,
+  "decoded": 563844
+ },
+ "049__en03__en03_70517ef5.bin": {
+  "stored": 369896,
+  "decoded": 369880
+ },
+ "050__en03__en03_9ad4bc7f.bin": {
+  "stored": 170904,
+  "decoded": 170896
+ },
+ "051__en03__en03_9d6d3e50.bin": {
+  "stored": 357364,
+  "decoded": 357348
+ },
+ "052__en03__en03_9a6e3963.bin": {
+  "stored": 396896,
+  "decoded": 396880
+ },
+ "053__en03__en03_f8289e35.bin": {
+  "stored": 165584,
+  "decoded": 165576
+ },
+ "054__en03__en03_0031405d.bin": {
+  "stored": 468520,
+  "decoded": 468504
+ },
+ "055__en03__en03_66eb3efc.bin": {
+  "stored": 904924,
+  "decoded": 904892
+ },
+ "056__en03__en03_2ab56d2a.bin": {
+  "stored": 431740,
+  "decoded": 431724
+ },
+ "057__en03__en03_7a77880c.bin": {
+  "stored": 195500,
+  "decoded": 195492
+ },
+ "058__en03__en03_ababcda1.bin": {
+  "stored": 395380,
+  "decoded": 395364
+ },
+ "059__en03__en03_1acb2a72.bin": {
+  "stored": 228528,
+  "decoded": 228520
+ },
+ "060__en03__en03_a181899f.bin": {
+  "stored": 168224,
+  "decoded": 168216
+ },
+ "061__en03__en03_f7fd9ad7.bin": {
+  "stored": 145556,
+  "decoded": 145548
+ },
+ "062__en03__en03_44def5fd.bin": {
+  "stored": 251712,
+  "decoded": 251704
+ },
+ "063__en03__en03_38dabe9c.bin": {
+  "stored": 80072,
+  "decoded": 80064
+ },
+ "064__en03__en03_150457c1.bin": {
+  "stored": 175400,
+  "decoded": 175392
+ },
+ "065__en03__en03_061e3335.bin": {
+  "stored": 218108,
+  "decoded": 218100
+ },
+ "066__en03__en03_758c2e44.bin": {
+  "stored": 574800,
+  "decoded": 574776
+ },
+ "067__en03__en03_24e877ed.bin": {
+  "stored": 433796,
+  "decoded": 433780
+ },
+ "068__en03__en03_1597cfa7.bin": {
+  "stored": 185716,
+  "decoded": 185708
+ },
+ "069__en03__en03_11b36d31.bin": {
+  "stored": 457308,
+  "decoded": 457292
+ },
+ "070__en03__en03_3fff9966.bin": {
+  "stored": 212264,
+  "decoded": 212256
+ },
+ "071__en03__en03_3ab76f50.bin": {
+  "stored": 598652,
+  "decoded": 598628
+ },
+ "072__en03__en03_884d3e9f.bin": {
+  "stored": 235732,
+  "decoded": 235724
+ },
+ "073__en03__en03_93ddf7fb.bin": {
+  "stored": 250996,
+  "decoded": 250988
+ },
+ "074__en03__en03_5a79b691.bin": {
+  "stored": 289052,
+  "decoded": 289036
+ },
+ "075__en03__en03_5d11472b.bin": {
+  "stored": 231236,
+  "decoded": 231228
+ },
+ "076__en03__en03_d13fb862.bin": {
+  "stored": 207228,
+  "decoded": 207220
+ },
+ "077__en03__en03_f69e997b.bin": {
+  "stored": 155936,
+  "decoded": 155928
+ },
+ "078__en03__en03_51626081.bin": {
+  "stored": 335552,
+  "decoded": 335536
+ },
+ "079__en03__en03_33584af9.bin": {
+  "stored": 442796,
+  "decoded": 442780
+ },
+ "080__en03__en03_7fe0ddca.bin": {
+  "stored": 320276,
+  "decoded": 320260
+ },
+ "081__en03__en03_3afef3d9.bin": {
+  "stored": 179836,
+  "decoded": 179828
+ },
+ "082__en03__en03_0c1bebee.bin": {
+  "stored": 370536,
+  "decoded": 370520
+ },
+ "083__en03__en03_23a13c95.bin": {
+  "stored": 648364,
+  "decoded": 648340
+ },
+ "084__en03__en03_59be3ff5.bin": {
+  "stored": 442732,
+  "decoded": 442716
+ },
+ "085__en03__en03_0dd9a16a.bin": {
+  "stored": 349700,
+  "decoded": 349684
+ },
+ "086__en03__en03_8b132f08.bin": {
+  "stored": 972472,
+  "decoded": 972440
+ },
+ "087__en03__en03_ba7b8f54.bin": {
+  "stored": 382768,
+  "decoded": 382752
+ },
+ "088__en03__en03_cc3bdf21.bin": {
+  "stored": 453708,
+  "decoded": 453692
+ },
+ "089__en03__en03_59c456fa.bin": {
+  "stored": 621472,
+  "decoded": 621448
+ },
+ "090__en03__en03_b5fa0ba3.bin": {
+  "stored": 518408,
+  "decoded": 518392
+ },
+ "091__en03__en03_9fe0040d.bin": {
+  "stored": 303140,
+  "decoded": 303124
+ },
+ "092__en03__en03_32f94875.bin": {
+  "stored": 344436,
+  "decoded": 344420
+ },
+ "093__en03__en03_0747c7fa.bin": {
+  "stored": 238840,
+  "decoded": 238832
+ },
+ "094__en03__en03_6a8a515d.bin": {
+  "stored": 286784,
+  "decoded": 286768
+ },
+ "095__en03__en03_23a3fa8f.bin": {
+  "stored": 496036,
+  "decoded": 496020
+ },
+ "096__en03__en03_950de74d.bin": {
+  "stored": 482560,
+  "decoded": 482544
+ },
+ "097__en03__en03_13b74288.bin": {
+  "stored": 204428,
+  "decoded": 204420
+ },
+ "098__en03__en03_4fea776e.bin": {
+  "stored": 237572,
+  "decoded": 237564
+ },
+ "099__en03__en03_96c94e17.bin": {
+  "stored": 538780,
+  "decoded": 538756
+ },
+ "100__en03__en03_eeb9f30d.bin": {
+  "stored": 2058792,
+  "decoded": 2058728
+ },
+ "101__en03__en03_ea9d9524.bin": {
+  "stored": 792128,
+  "decoded": 792096
+ },
+ "102__en03__en03_81aa23fe.bin": {
+  "stored": 394356,
+  "decoded": 394340
+ },
+ "103__en03__en03_1f034ce8.bin": {
+  "stored": 144556,
+  "decoded": 144548
+ },
+ "104__en03__en03_7bddd560.bin": {
+  "stored": 202284,
+  "decoded": 202276
+ },
+ "105__en03__en03_2269fc1e.bin": {
+  "stored": 215360,
+  "decoded": 215352
+ },
+ "106__en03__en03_5876adae.bin": {
+  "stored": 682516,
+  "decoded": 682492
+ },
+ "107__en03__en03_e4b0a30c.bin": {
+  "stored": 233148,
+  "decoded": 233140
+ },
+ "108__en03__en03_5f0e1d5d.bin": {
+  "stored": 318196,
+  "decoded": 318180
+ },
+ "109__en03__en03_4a76a7a6.bin": {
+  "stored": 303160,
+  "decoded": 303144
+ },
+ "110__en03__en03_72474154.bin": {
+  "stored": 219280,
+  "decoded": 219272
+ },
+ "111__en03__en03_ddfe94fb.bin": {
+  "stored": 324804,
+  "decoded": 324788
+ },
+ "112__en03__en03_1eb56724.bin": {
+  "stored": 248636,
+  "decoded": 248628
+ },
+ "113__en03__en03_73487bab.bin": {
+  "stored": 377068,
+  "decoded": 377052
+ },
+ "114__en03__en03_17dc0864.bin": {
+  "stored": 164688,
+  "decoded": 164680
+ },
+ "115__en03__en03_6dfe2fc5.bin": {
+  "stored": 185940,
+  "decoded": 185932
+ },
+ "116__en03__en03_142cbc56.bin": {
+  "stored": 190452,
+  "decoded": 190444
+ },
+ "117__en03__en03_888ee6d6.bin": {
+  "stored": 226796,
+  "decoded": 226788
+ },
+ "118__en03__en03_0323f78c.bin": {
+  "stored": 237980,
+  "decoded": 237972
+ },
+ "119__en03__en03_2dbcbbf4.bin": {
+  "stored": 465400,
+  "decoded": 465384
+ },
+ "120__en03__en03_6b9337b5.bin": {
+  "stored": 903244,
+  "decoded": 903212
+ },
+ "121__en03__en03_15bbb6f4.bin": {
+  "stored": 281772,
+  "decoded": 281756
+ },
+ "122__en03__en03_9df88559.bin": {
+  "stored": 408764,
+  "decoded": 408748
+ },
+ "123__en03__en03_091d8571.bin": {
+  "stored": 310076,
+  "decoded": 310060
+ },
+ "124__en03__en03_97f570e8.bin": {
+  "stored": 412988,
+  "decoded": 412972
+ },
+ "125__en03__en03_9c9c280e.bin": {
+  "stored": 211496,
+  "decoded": 211488
+ },
+ "126__en03__en03_bad46c81.bin": {
+  "stored": 153124,
+  "decoded": 153116
+ },
+ "127__en03__en03_04da6fa2.bin": {
+  "stored": 359032,
+  "decoded": 359016
+ },
+ "128__en03__en03_0c318bf4.bin": {
+  "stored": 824300,
+  "decoded": 824268
+ },
+ "129__en05__en05_837cbd4d.bin": {
+  "stored": 378372,
+  "decoded": 378356
+ },
+ "130__en05__en05_96d476dc.bin": {
+  "stored": 364232,
+  "decoded": 364216
+ },
+ "131__en05__en05_9e5e598c.bin": {
+  "stored": 316088,
+  "decoded": 316072
+ },
+ "132__en05__en05_d8aa70a5.bin": {
+  "stored": 311232,
+  "decoded": 311216
+ },
+ "133__en05__en05_e31ef5c2.bin": {
+  "stored": 373824,
+  "decoded": 373808
+ },
+ "134__en05__en05_ca08c3c5.bin": {
+  "stored": 995512,
+  "decoded": 995480
+ },
+ "135__en05__en05_35749d94.bin": {
+  "stored": 1048628,
+  "decoded": 1048588
+ },
+ "136__en05__en05_34074568.bin": {
+  "stored": 349576,
+  "decoded": 349560
+ },
+ "137__en05__en05_60e2d5f4.bin": {
+  "stored": 568264,
+  "decoded": 568240
+ },
+ "138__en05__en05_7be46805.bin": {
+  "stored": 903668,
+  "decoded": 903636
+ },
+ "139__en05__en05_f9907ce6.bin": {
+  "stored": 850500,
+  "decoded": 850468
+ },
+ "140__en05__en05_4f772bca.bin": {
+  "stored": 313068,
+  "decoded": 313052
+ },
+ "141__en09__en09_8eac95dd.bin": {
+  "stored": 312308,
+  "decoded": 312292
+ }
+}

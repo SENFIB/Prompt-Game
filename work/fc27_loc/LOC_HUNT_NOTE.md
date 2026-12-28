@@ -123,3 +123,20 @@ nonzero bytes; NOT a per-entry index). Rebuild plan: keep entry hashes
 + G1, rebuild pool with Persian texts, entry offsets recomputed.
 Stage3d package: 141 remaining en loc chunks (02:23/1.0MiB, 03:105/39.1MiB,
 05:12/6.5MiB, 09:1/0.3MiB = 46.9MiB) - gen_stage3d_package.py, uploaded.
+
+## Stage3d result: 141 chunks are bit-packed binary, NOT plain DBs (2026-12-28)
+All 141 decompressed OK (CAS codec 0 = raw stored). NONE has G2 header.
+Heads are bit-packed (pkg02/09 w0=0x0C000048, pkg03/05 w0=0xC0061001),
+no readable text (longest ASCII = gibberish). Not XOR (artifact), not
+Kraken/Leviathan (ooz fails), Bitknit_Decode segfaults. LZNA quantum
+walk drifts. 0 GUID hits in Stage2 EBX corpus. Verdict: probably
+bit-packed mesh/texture/other assets of those superbundles, or packed
+loc DBs in an unidentified Frostbite bitstream format - OPEN.
+Note pkg03: en=105 chunks vs de/fr=2 chunks (~640KB ea) - en toc also
+registers shared assets; de/fr pairs may be packed pkg03 loc DBs.
+bundle_assets_984.csv regenerated locally (108MB, NOT committed -
+regenerate via join_stage3.py from Stage3 zip).
+NEXT TEST (Stage3e): 24 largest FE screen prefabs - check if UI text
+lives as EBX prefab string literals (rivalry_menu had 3 sentences).
+If yes: full 16,592-prefab extraction (76.5MiB) with runner-side
+string extraction (avoid committing big zip).
