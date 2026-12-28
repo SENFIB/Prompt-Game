@@ -163,3 +163,37 @@ payloads (needs small runner package) for structural diffing.
   - **ZERO `.db` files anywhere under Data** → legacy T3DB LanguageStrings path (db-kit gFXC/dMSI) is DEAD for FC27. Stage3d codec remains the ONLY path to main-UI strings.
   - Data top-level = only `Win32` folder.
   - **Stage3g patch VERIFIED INSTALLED**: `Data\Win32\superbundlelayout\installpackage_00\en\cas_01.cas` size=330323 (exact patched size), modified 2026-12-28 17:43.
+
+## Update 6 (2026-12-28): pkg03/pkg05 container + FRAME layer CRACKED; codec still unknown
+
+### pkg03/pkg05 = same record container as pkg02 (VERIFIED all 117 files tile to EOF)
+- File = [16B header][section1][section2][records...]. Header BE u32s: [0x011006c0][20][word2][1614bb80-ish id]. word2 = section2 start offset (144..604).
+- First record at `start` (e.g. #024:372, #025:240, #026:1236): tag48 len12, payload = [header id word][40][??][checksum16] (e.g. `1614bb80 400c772b`). Then tag44 records, final tag45. Records tile EXACTLY to EOF in all 105 pkg03 + 12 pkg05 files.
+- Record payload = [BE u32 dstField][frame stream]. dstField: 576 (sparse recs, first 2 per file), 9792 dominant dense, others multiples-ish (13248,15552,19008,16128,17856,2432,10368...), last record arbitrary (e.g. 3051 in #024).
+
+### FRAME layer (inside record stream) — VERIFIED tiling
+- Frame header bytes0-1: byte0 = [type:4 (high nibble)][lenHi:4 (low nibble)], byte1 = lenLo. FrameLen = byte1 | (lenHi<<8). Frames tile the record stream EXACTLY (verified #024 recs#1,#2,#3 + #025 recs#1,#2,#3, and frame-count census over all pkg03/05 records).
+- Types: 4 = compressed frames (byte0 0x40..0x4f; len<256 when byte0=0x40; len264 example byte0=0x41,lenLo=8). 12 = stored/sparse frames (byte0 0xc9 in samples; len e.g. 2326 = 0x916).
+- Type12 frames: exactly 3 per sparse record (228 records) in samples; several records have 1 huge type12 frame. Data after 22B header = sparse binary table (mostly zeros; #024 all-zero, #025 frame0 has 418 nonzero bytes scattered). Header22 examples: `c9 16 00 09 00 10 d6 00 00 03 48 00 00 00 40 00 00 69 00 00 00 08` (#024), `c9 21 00 09 00 1b d4 00 00 03 48 00 00 00 40 59 00 d7 f0 00 00 08` (#025).
+- Type4 frames: header = [2B len][pre-varint bytes ending `00 00`][`03 48`][tail]. Pre-field examples: `d6 00 00`, `d6 ff 80 00`, `d4 00 00`, `d4 80 00 00`, `d4 f8 00 00`. Tail4B after `03 48`: `00 00 00 40` (empty/sparse), `30 00 00 05/06/07` (big frames), `28 00 00 41` (len56 frame), `38 00 00 43/44` variants. Empty frames (total 18/19B) end `...00 00 69 00 00 00 08` (variant B: `03 fc ... 00 00 7f 80 00 00 08`).
+- Decompressed size per frame: dstField/frames — dense dst9792 records have 51 frames (14664 recs, =>192B/frame) or 17 frames (525 recs, =>576B/frame); sparse dst576: 3 frames (=>192) or 1 frame. dst13248: 69 or 23 frames. So frame decompressed size is 192 or 576 (or variable per header field — TBD; last record #024 dst3051 has 18 frames, neither 192 nor 576 divides cleanly).
+- Frame data start candidates: header11/12B (after tail4B) vs header18/19B (after tail11B `...00 08`). Ambiguous; sparse type12 header is 22B (data all-zero in #024 at offset22) supporting longer-header interpretation, but type4 empty frames total only 18B.
+
+### Codec trials on FRAME data (all NEGATIVE, do not rerun as-is)
+- Standard codecs (deflate/zlib/gzip/brotli/zstd-frame/lzma-alone/bz2/lz4block@576..9792) on frame data at starts {0,5,6,7,8,11,12,18,19}: NO hits.
+- Oodle quanta via /tmp/rawtest2 (Bitknit/LZNA/Kraken6/Mermaid10/Leviathan12) on frame data starts {11,12,18,19} dst192: Kraken-family all ret-1; LZNA asserts (rc-6) or garbage; Bitknit produces garbage (ret=consumed, output noise, some segfaults rc-11). NOT Oodle quanta at these offsets.
+- GitHub search: no RimeTtfAsset/FET codec source (VNNCC/FbLocalization = legacy BRT only; majomix/frostbite-localization-tools, gideon-pol/Localicer unchecked, likely legacy).
+
+### Section1/2 (file pre-table, #024 bytes16..372 example)
+- Section1 @16..word2: byte regime with frequent c0/c1/c2/c3 bytes (looks like bitstream or LE u16 tokens ending c0-c3).
+- Section2 @word2..start: BE u16 tokens mostly 0x0500..0x08ff (len5-8 in high byte?) — still unresolved; dup symbols if parsed (len,sym).
+- These tables likely parameterize the frame codec (per-file Huffman/FSE tables) — frame data probably cannot decode without them, OR sparse type12 frames act as dictionary.
+
+### pkg02/pkg09 status
+- pkg02 streams do NOT parse as above frames (first byte 0x78/0xf8 = type7/15 with lenHi 8/8 impossible; `03 48` motif ~absent). pkg02 dst960 dominant (960=5x192). pkg02 may be one codec stream per record (no frames) or frames with different header. Unresolved.
+
+### Next steps
+1. Pin frame decompressed size: inspect 17-frame vs 51-frame dst9792 records (which files/positions), correlate header tail fields (b0=0x30/0xb3=5..7 etc.) with frameLen -> identify decompressed-size field.
+2. Try LZ4/deflate frame decode WITH dictionary (sparse type12 concatenated data as dict; also previous-frame output chaining) at data starts 11/12/18/19, dst 192/576/2304.
+3. Build Huffman decoder candidate from section1/2 (test if section2 tokens = code lengths for a 256-symbol alphabet in some packing).
+4. Check majomix/frostbite-localization-tools + Localicer repos for Rime-frame awareness.
