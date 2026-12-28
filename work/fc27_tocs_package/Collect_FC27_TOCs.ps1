@@ -18,6 +18,7 @@ function Find-GamePath {
     if ($Hint) { return $Hint }
 
     $candidates = @(
+        "C:\Games\EA Sports FC 27",
         "$env:ProgramFiles\EA Games\EA SPORTS FC 27",
         "${env:ProgramFiles(x86)}\EA Games\EA SPORTS FC 27",
         "$env:ProgramFiles\EA SPORTS FC 27",
@@ -41,6 +42,15 @@ function Find-GamePath {
             }
         }
     } catch {}
+
+    # اسکن پوشه های رایج مثل C:\Games
+    foreach ($root in @("C:\Games", "$env:ProgramFiles\EA Games", "${env:ProgramFiles(x86)}\EA Games")) {
+        if (Test-Path $root) {
+            Get-ChildItem $root -Directory -ErrorAction SilentlyContinue | ForEach-Object {
+                $candidates += $_.FullName
+            }
+        }
+    }
 
     # رجیستری (EA App و بقیه نصب کننده ها)
     try {
