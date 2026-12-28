@@ -233,3 +233,40 @@ payloads (needs small runner package) for structural diffing.
 2. Decompressed-size field in frame header (pre-SLEB and/or tail b0/b3) — pin via correlation with dst/frames across record types (type0 x576 vs type4 x192 vs type12 stored2304).
 3. Game binary contains the decoder — would need user exe upload (deferred; user wants no interruptions).
 4. pkg02 (dst960, no frames/tables) same codec without framing? pkg02 stream first bytes 0x78/0xf8. If codec identified for pkg03 frames, retry pkg02 records (maybe 1 frame/record with different header byte).
+
+## Update 8 (2026-12-28, Stage3L)
+
+### Codec trials this round (ALL NEGATIVE, do not rerun as-is)
+- **LZVN**: cloned Piker-Alpha/LZVN, built C driver `/tmp/lzvndriver` (stub `libkern/OSByteOrder.h` in `/tmp/stublz`). Frames #024/#025 at starts 0-24, dst 192/576/2304 -> 0 hits.
+- **Brotli custom dict**: system `/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1.0.9` exports only 29 symbols — NO `BrotliDecoderSetCustomDictionary`. ctypes route dead unless brotli built from source.
+- **Bit-shifted deflate/brotli with PARTIAL output** (method fix: `zlib.decompressobj` / `brotli.Decompressor` instead of one-shot, which discards truncated-stream output): dense frames at bit offsets 0-219, pkg02 records at 0-64, E18 at 0-127 -> 0 real hits. The one "hit" family (bitrev deflate producing long runs of one byte) is spurious backref loops.
+
+### Frame structure breakthroughs
+- E18/E19 (type4 len18/19) are PURE 127-bit headers: bit-length field F=0, output generated from header fields alone (sparse descriptor). 257,727x E18 / 257,594x E19 dominant; only 13 distinct variants each.
+- **Entropy start located**: rem = total_payload_bits - F clusters in [127,134] (moff5) / [135,142] (moff6) over ~14k frames -> entropy starts at bit 127 (moff5) / 135 (moff6) from byte2 (LSB-first), pad 0-7 bits at end. (Ambiguity: start=128 with F=bits+1 also fits; bit127 vs bit128 start both tried with standard codecs, negative.)
+- **F field**: `((byte[mi+5]&0x1f)<<8)|byte[mi+6]` where mi = offset of `03 48` motif; approximates entropy bit count. Bits69-71 between F-hi and F-lo are a 3-bit flag field (byte10 pattern 0x40|v: flags=`010`; byte10=0x05: flags=0).
+- **Variant field B duplicated**: byte7>>3 == byte14&7 in {0,5,6,7} across all E18 variants and dense frames. Plus flags at bit1 (d6/d4), bit70, bit103, bit123; byte13 in {0x69,0x7f,...}; byte6 in {0x48,0xfc}.
+- E18 at record frame indices ==1,2 mod 6; E19 at ==4,5 mod 6 (sparse template records).
+- **Big frames (>271B) are a different regime**: no `03 48` motif at ANY bit offset, byte2 always d4, entropy-like bytes from byte3 (zero-frac 0.00). Rare (5 frames in 6 files). F-field formula does not apply. Suggests token bitstream where header tokens vary; the fixed-offset F field is an artifact of sparse frames' fixed token prefix.
+
+### Sections (file header @0: magic 011006c0, w4=20, w8=sec2off, const 1614bb80, field5 @16 echoed in 0x48 record payload)
+- sec1 @20..w8-1: bitstream, zero-heavy. NOT deflate (only spurious 152-zero decode at @20 shift0), NOT gamma codes (parses consume bits but counts/max meaningless: #025 ~430 vals max274; #026 ~1900 max1050), NOT nibble code-lengths (Kraft ~19). Format still unknown. Sizes scale with records (~15-19 bits/record) — possibly per-record bit-packed params or FSE-compressed table.
+- sec2 (u16 BE tokens 0x22b..0x9eb, count = type4-records - 1): per-record params aligned at shift 0 (corr 0.945 with record len, 0.952 with sumbl). NOT checksums: sum&fff/crc32&fff/adler&fff/xor/sumu16 all 0-1 exact matches of 315. Token formula unknown (content-derived; may need decoded data). Possibly coder init/final states. PARKED — may be skippable for decoding.
+- en02/pkg02 files tile records from offset 0 (no sections): [0x48 len12][0x44 dst records][0x45]. Sumdst(en02)=7,075,813 (23 files, 7432 recs). Streams start 0x78/0xf8 (7-bit common prefix) — same custom codec, no framing.
+- en03 sumdst=128,095,900 (dst semantics may overstate true output; do not trust as DB size).
+
+### eafc-db-kit template (KNOWN PLAINTEXT asset)
+- Cloned ViniMacacari/eafc-db-kit, `npm install --ignore-engines && npm run build` OK (node v22).
+- `templates/FC 27/loc/eng_us.db` (8,537,808B, legacy DB format): parsed via `readEaFile({version:'FC 27',database:'localization'})` -> LanguageStrings1 65,535 + LanguageStrings2 50,308 = **115,843 strings**. Saved `work/fc27_loc/template_eng_us_corpus.json` (hashid/sourcetext/stringid). Overlap: 688/811 en00 strings verbatim in template.
+- Kit can also WRITE .db (`writeEaFile`/`serializeEaFile`) — round-trip verified.
+
+### Stage3L marker test (awaiting user PC verdict)
+- Built marker DB: 392 records' sourcetext (Close/Save/Settings/Cancel/Play/Quit/OK/Yes/No/Continue/Exit/Options/Help/Menu/Load/Team/Player/Club/Next/Done/Confirm/Delete/Edit/Remove/Add/Search/Filter/Sort exact matches) -> 'Z'*len. Output 7,505,808B.
+- Zip `FC27_Stage3L_DbMarkerTest.zip` 5,523,489B sha256 `ac1280c7...` uploaded to Dropbox `/Games/FC 27/` id `id:nMUUWxQPPxsAAAAAAAAUMw`; link https://www.dropbox.com/scl/fi/uqdlyf5x6y2iml9v1h1o1/FC27_Stage3L_DbMarkerTest.zip?rlkey=vfwjmzkj4cr8f1mtyb1dw4hgx&dl=0
+- Test: user creates `Data\loc\`, copies eng_us.db, launches game (Settings/Pause screens) — ZZZZZ visible? Also retests Stage3g Edit Player in same run. If .db loads -> Persianize template DB (115k strings; mass translation needed) bypassing Rime codec. If not -> codec RE continues (section1 format + frame bitstream grammar; corpus now available for validation).
+
+### Open threads
+1. User PC verdicts: (a) Stage3g Edit Player render, (b) Stage3L .db marker.
+2. Section1 format identification (per-file entropy table? FSE weights? per-record params?).
+3. Frame bitstream token grammar (127-bit header fields: prefield varint/unary, B-duplication, pair field bytes13-14).
+4. Brotli-from-source custom-dict test (low priority; all dict trials negative so far).
