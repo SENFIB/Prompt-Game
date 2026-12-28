@@ -139,7 +139,7 @@ async def synth_one(sem, line, ff_tmp_dir, results):
     gender = line.get("gender", "F")
     voice = VOICE_M if gender == "M" else VOICE_F
     rate, pitch = EMOTION_PROSODY.get(line.get("emotion", ""), ("+2%", "+1Hz"))
-    rate = targeted_rate(line, rate)
+    # v28: natural emotion rate only (no tempo targeting)
     text = apply_pronunciation(line.get("fa", ""))
     out = os.path.join(OUT, wid + ".wav")
     entry = {"wave_id": wid, "gender": gender, "emotion": line.get("emotion"),
@@ -172,6 +172,12 @@ async def main_async():
     lines = json.load(open(SCRIPT, encoding="utf-8"))
     if isinstance(lines, dict):
         lines = lines.get("lines", [])
+    _extra_path = os.path.join(ROOT, "scripts", "dubbing", "extra_waves.json")
+    if os.path.exists(_extra_path):
+        _seen = {str(x.get("wave_id")) for x in lines}
+        for _x in json.load(open(_extra_path, encoding="utf-8")):
+            if str(_x.get("wave_id")) not in _seen:
+                lines.append({k: _x.get(k) for k in ("wave_id", "fa", "gender", "emotion")})
     os.makedirs(OUT, exist_ok=True)
     tmp = os.path.join(OUT, "_tmp_mp3")
     os.makedirs(tmp, exist_ok=True)
