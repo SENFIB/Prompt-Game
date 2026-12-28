@@ -1,0 +1,174 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 66 29.47M  66 19.60M   0      0 19.10M      0   00:01   00:01         19.13M100 29.47M 100 29.47M   0      0 20.40M      0   00:01   00:01         19.13M100 29.47M 100 29.47M   0      0 20.40M      0   00:01   00:01         19.13M100 29.47M 100 29.47M   0      0 20.39M      0   00:01   00:01         19.13M
+HTTP:200 SIZE:30910665
+== file ==
+work/fc27_tocs_incoming/FC27_All_TOCs.zip: Zip archive data, at least v2.0 to extract, compression method=store
+total 30200
+drwxr-xr-x  2 runner runner     4096 Dec 28 12:23 .
+drwxr-xr-x 12 runner runner     4096 Dec 28 12:23 ..
+-rw-r--r--  1 runner runner 30910665 Dec 28 12:23 FC27_All_TOCs.zip
+-rw-r--r--  1 runner runner      708 Dec 28 12:23 download_log.txt
+
+size=30910665 expected=30910665
+sha256=70639ecb71c0b44e7e00428ae8a1d013d6e5488527c2aeb745d02f9e4e5747a1
+zip entries=157 (expect 110)
+  content\cinematic\
+  content\cinematic\scenes\
+  content\cinematic\scenes\career\
+  content\cinematic\scenes\career\f24_cm_dm_award_poty\f24_cm_dm_award_poty.toc
+  fc\fcgame\fcgame.toc
+  loc\br.toc
+  loc\cs.toc
+  loc\da.toc
+  loc\de.toc
+  loc\en.toc
+  loc\es.toc
+  loc\fr.toc
+  loc\it.toc
+  loc\no.toc
+  loc\pl.toc
+  loc\pt.toc
+  loc\ru.toc
+  loc\sv.toc
+  loc\tw.toc
+  superbundlelayout\installpackage_00\
+  superbundlelayout\installpackage_02\
+  superbundlelayout\installpackage_03\
+  superbundlelayout\installpackage_05\
+  superbundlelayout\installpackage_09\
+  superbundlelayout\installpackage_00\br\
+  superbundlelayout\installpackage_00\cs\
+  superbundlelayout\installpackage_00\da\
+  superbundlelayout\installpackage_00\de\
+  superbundlelayout\installpackage_00\en\
+  superbundlelayout\installpackage_00\es\
+  superbundlelayout\installpackage_00\fr\
+  superbundlelayout\installpackage_00\it\
+  superbundlelayout\installpackage_00\no\
+  superbundlelayout\installpackage_00\pl\
+  superbundlelayout\installpackage_00\pt\
+  superbundlelayout\installpackage_00\ru\
+  superbundlelayout\installpackage_00\sv\
+  superbundlelayout\installpackage_00\tw\
+  superbundlelayout\installpackage_00\wc\
+  superbundlelayout\installpackage_00\br\loc\br.toc
+  superbundlelayout\installpackage_00\cs\loc\cs.toc
+  superbundlelayout\installpackage_00\da\loc\da.toc
+  superbundlelayout\installpackage_00\de\loc\de.toc
+  superbundlelayout\installpackage_00\en\loc\en.toc
+  superbundlelayout\installpackage_00\es\loc\es.toc
+  superbundlelayout\installpackage_00\fr\loc\fr.toc
+  superbundlelayout\installpackage_00\it\loc\it.toc
+  superbundlelayout\installpackage_00\no\loc\no.toc
+  superbundlelayout\installpackage_00\pl\loc\pl.toc
+  superbundlelayout\installpackage_00\pt\loc\pt.toc
+  superbundlelayout\installpackage_00\ru\loc\ru.toc
+  superbundlelayout\installpackage_00\sv\loc\sv.toc
+  superbundlelayout\installpackage_00\tw\loc\tw.toc
+  superbundlelayout\installpackage_00\wc\loc\wc.toc
+  superbundlelayout\installpackage_02\br\
+  superbundlelayout\installpackage_02\de\
+  superbundlelayout\installpackage_02\en\
+  superbundlelayout\installpackage_02\es\
+  superbundlelayout\installpackage_02\fr\
+  superbundlelayout\installpackage_02\it\
+  superbundlelayout\installpackage_02\pl\
+  superbundlelayout\installpackage_02\ru\
+  superbundlelayout\installpackage_02\br\loc\br.toc
+  superbundlelayout\installpackage_02\de\loc\de.toc
+  superbundlelayout\installpackage_02\en\loc\en.toc
+  superbundlelayout\installpackage_02\es\loc\es.toc
+  superbundlelayout\installpackage_02\fr\loc\fr.toc
+  superbundlelayout\installpackage_02\it\loc\it.toc
+  superbundlelayout\installpackage_02\pl\loc\pl.toc
+  superbundlelayout\installpackage_02\ru\loc\ru.toc
+  superbundlelayout\installpackage_03\br\
+  superbundlelayout\installpackage_03\de\
+  superbundlelayout\installpackage_03\en\
+  superbundlelayout\installpackage_03\es\
+  superbundlelayout\installpackage_03\fr\
+  superbundlelayout\installpackage_03\it\
+  superbundlelayout\installpackage_03\pl\
+  superbundlelayout\installpackage_03\ru\
+  superbundlelayout\installpackage_03\br\loc\br.toc
+  superbundlelayout\installpackage_03\de\loc\de.toc
+  superbundlelayout\installpackage_03\en\loc\en.toc
+  superbundlelayout\installpackage_03\es\loc\es.toc
+  superbundlelayout\installpackage_03\fr\loc\fr.toc
+  superbundlelayout\installpackage_03\it\loc\it.toc
+  superbundlelayout\installpackage_03\pl\loc\pl.toc
+  superbundlelayout\installpackage_03\ru\loc\ru.toc
+  superbundlelayout\installpackage_05\br\
+  superbundlelayout\installpackage_05\de\
+  superbundlelayout\installpackage_05\en\
+  superbundlelayout\installpackage_05\es\
+  superbundlelayout\installpackage_05\fr\
+  superbundlelayout\installpackage_05\it\
+  superbundlelayout\installpackage_05\pl\
+  superbundlelayout\installpackage_05\br\loc\br.toc
+  superbundlelayout\installpackage_05\de\loc\de.toc
+  superbundlelayout\installpackage_05\en\loc\en.toc
+  superbundlelayout\installpackage_05\en\loc\nl.toc
+  superbundlelayout\installpackage_05\es\loc\es.toc
+  superbundlelayout\installpackage_05\fr\loc\fr.toc
+  superbundlelayout\installpackage_05\it\loc\it.toc
+  superbundlelayout\installpackage_05\pl\loc\pl.toc
+  superbundlelayout\installpackage_09\en\
+  superbundlelayout\installpackage_09\en\loc\en.toc
+  careermodestorysba.toc
+  careersba.toc
+  chantspreviewsb.toc
+  chants_dlc.toc
+  chants_full.toc
+  chants_install.toc
+  chants_preview.toc
+  choreosb.toc
+  commentaryfull_eng_us.toc
+  commentaryfull_fre_fr.toc
+  commentaryfull_ger_de.toc
+  commentaryfull_ita_it.toc
+  commentaryfull_pol_pl.toc
+  commentaryfull_por_br.toc
+  commentaryfull_spa_es.toc
+  commentarylaunch_eng_us.toc
+  commentarylaunch_fre_fr.toc
+  commentarylaunch_ger_de.toc
+  commentarylaunch_ita_it.toc
+  commentarylaunch_pol_pl.toc
+  commentarylaunch_por_br.toc
+  commentarylaunch_spa_es.toc
+  commentarylicensed_eng_us.toc
+  commentarywc_ara_sa.toc
+  commentarywc_chs_cn.toc
+  commentarywc_dut_nl.toc
+  commentarywc_eng_us.toc
+  commentarywc_fre_fr.toc
+  commentarywc_ger_de.toc
+  commentarywc_ita_it.toc
+  commentarywc_jpn_jp.toc
+  commentarywc_pol_pl.toc
+  commentarywc_por_br.toc
+  commentarywc_spa_es.toc
+  commentarywc_spa_mx.toc
+  contentlaunchsb.toc
+  contentsb.toc
+  conversationperformances.toc
+  cranium_sb.toc
+  fbmorph_appearance_level.toc
+  futsb.toc
+  globals.toc
+  globalsfull.toc
+  globalslicensed.toc
+  matchcinematicssba.toc
+  presentationsb.toc
+  presprematchsba.toc
+  storycharsb.toc
+  storyingamesba.toc
+  storysba.toc
+  telstar_sba.toc
+  ui.toc
+  worldcupsb.toc
+  worldssb.toc
+badfile=None
