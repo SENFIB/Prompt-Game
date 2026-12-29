@@ -270,3 +270,14 @@ payloads (needs small runner package) for structural diffing.
 2. Section1 format identification (per-file entropy table? FSE weights? per-record params?).
 3. Frame bitstream token grammar (127-bit header fields: prefield varint/unary, B-duplication, pair field bytes13-14).
 4. Brotli-from-source custom-dict test (low priority; all dict trials negative so far).
+
+### Update 9 (2026-12-29): Stage3L FAILED + remaining codec trials negative
+- **User PC verdicts: Stage3L marker NEGATIVE (no ZZZZZ) AND Stage3g Edit Player Persian NEGATIVE.** Loose `Data\loc\eng_us.db` is NOT loaded (install has zero .db under Data) — legacy .db bypass route DEAD. Stage3g en00/G1/G2 patch does not drive Edit Player UI. **Rime/custom codec RE is now the only identified path** to main-UI Persianization.
+- Corpus static Huffman (package-merge lengths clamped to 15 from template byte freqs, canonical codes, 3 orders × MSB/LSB) on pkg02 rec0: gibberish (words=0; Kraft repair ended invalid at 1.125, but output structure is noise regardless). NEGATIVE.
+- LZMA1 raw, all lc/lp/pb (lc+lp<=4), pkg02 rec0 continuous feed: 0 outputs >=100B. NEGATIVE.
+- NFSToolHB (Punpude) cloned: only legacy 0x39000 BinaryChunk/HistogramChunk export/import; no Rime frame codec. NEGATIVE lead.
+- Sec1 unary-coded code-length parse (both polarities, +0/+1): Kraft sums 23-131 across 256 values — wildly invalid. NEGATIVE.
+- Brotli built from source with gcc (no cmake in sandbox; /tmp/libbrotlidec.so): `BrotliDecoderAttachDictionary` (type 0 = raw) IS exported. Dicts tested (none / file sec1+sec2 / 256K template corpus / 64K zeros) on dense frames at bit starts 127/128/120/136 + pkg02 rec0: 0 hits. NEGATIVE.
+- Reverse transforms (full bit-reverse, byte-reverse, full-reverse) × deflate+brotli on 3 dense frames + pkg02 rec0: 0 hits. NEGATIVE.
+- Deflate bit-shift sweep (LSB+MSB) pkg02 rec0 (78B stream) and dense frame0: 0 hits (others earlier did full 0-219 sweeps). NEGATIVE.
+- Open threads unchanged: sec1 format, frame bitstream grammar (127-bit header + entropy coding). Next ideas queued: identify sec1 via known-plaintext correlation against corpus record boundaries; 127-bit header field semantics; check whether 51-frame tiling per dst9792 record maps to fixed-size slices of one stream.
