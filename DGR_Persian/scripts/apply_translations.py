@@ -102,7 +102,7 @@ def main() -> int:
                      "status": "ok" if not issues else "review"}
                 )
             else:
-                converted = ""
+                converted = source  # fallback: keep English so the game never shows blank text
                 missing += 1
                 missing_rows.append((item.get("key", ""), source))
                 report_rows.append(
