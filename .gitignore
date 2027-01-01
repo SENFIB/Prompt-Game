@@ -1,0 +1,5 @@
+build/
+dist/
+*.pak
+*.locres
+__pycache__/

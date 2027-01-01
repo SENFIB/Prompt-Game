@@ -1,0 +1,515 @@
+ui_mainmenu_challenges	CHALLENGES
+ui_mainmenu_continue	CONTINUE
+ui_mainmenu_create_save	CREATE NEW SAVE
+ui_mainmenu_demo	DEMO
+ui_mainmenu_extras	EXTRAS
+ui_mainmenu_import_ps4_save	IMPORT PLAYSTATION®4 SAVE DATA
+ui_mainmenu_import_ps4_save_failed	Warning: Importing PlayStation®4 Save Data Failed
+ui_mainmenu_import_ps4_save_warning	Warning: No PlayStation®4 Save Data Found
+ui_mainmenu_load_game	LOAD GAME
+ui_mainmenu_newgame	NEW GAME
+ui_mainmenu_overwrite_save	OVERWRITE SAVE GAME
+ui_mainmenu_overwrite_save_warning	WARNING: This will overwite the previous save game. 
+ui_mainmenu_pressanybutton	PRESS ANY BUTTON
+ui_mainmenu_pressanykey	PRESS ANY KEY
+ui_mainmenu_quit_to_desktop	QUIT TO DESKTOP
+ui_mainmenu_quit_to_desktop_prompt	QUIT TO DESKTOP
+ui_mainmenu_quit_to_desktop_warning	WARNING: You will lose any unsaved progress.
+ui_menu_am	AM
+ui_menu_bikeskin	CUSTOM ACCENT
+ui_menu_chain	CHAIN
+ui_menu_challenge_description	CHALLENGE DESCRIPTION
+ui_menu_character	CHARACTER
+ui_menu_checkpoint	CHECKPOINT
+ui_menu_combo	COMBO
+ui_menu_complete_challenge	CHALLENGE COMPLETE
+ui_menu_complete_objective	CHALLENGE COMPLETE
+ui_menu_complete_subobjective	SUB-CHALLENGE COMPLETE
+ui_menu_display_trust	TRUST
+ui_menu_events	CHALLENGES
+ui_menu_high_score	HIGH SCORE
+ui_menu_high_score_new	NEW HIGH SCORE!
+ui_menu_inv_boost_acceleration	BOOST ACCELERATION
+ui_menu_inv_boost_duration	BOOST DURATION
+ui_menu_inv_boost_focus	FOCUS DURATION
+ui_menu_inv_boost_health	BOOST HEALTH
+ui_menu_inv_boost_stamina	BOOST STAMINA
+ui_menu_inv_gear_desc	Deacon's weapon and equipment loadout
+ui_menu_inv_gear_title	GEAR
+ui_menu_inv_materials_desc	Crafting components used to make finished supplies
+ui_menu_inv_materials_title	MATERIALS
+ui_menu_inv_supplies_desc	Crafted items for combat and survival
+ui_menu_inv_supplies_title	SUPPLIES
+ui_menu_journal_collectibles_discovered	DISCOVERED
+ui_menu_journal_collectibles_title	COLLECTIBLES
+ui_menu_journal_complete_title	COMPLETE
+ui_menu_journal_craftable_supplies	CRAFTABLE SUPPLIES
+ui_menu_journal_crafting_title	CRAFTING
+ui_menu_journal_materialsneeded_title	MATERIALS NEEDED
+ui_menu_journal_missionlog_title	MISSION LOG
+ui_menu_launch_challenge	LAUNCH
+ui_menu_leaderboard	LEADERBOARDS
+ui_menu_leaderboard_best_score	BEST SCORE
+ui_menu_leaderboard_best_time	BEST TIME
+ui_menu_leaderboard_compare_friend	{PLRRANK_FRIEND} of {PLRRNK_FRIENDTOTAL}
+ui_menu_leaderboard_compare_global	{PLRRANK_GLOBAL} of {PLRRNK_GLOBALTOTAL}
+ui_menu_leaderboard_friend_rank	FRIENDS RANK
+ui_menu_leaderboard_friend_score	GLOBALLY RANKED FRIENDS SCORE (TOP 300K)
+ui_menu_leaderboard_friend_view	VIEW GLOBAL
+ui_menu_leaderboard_global_rank	GLOBAL RANK
+ui_menu_leaderboard_global_view	VIEW FRIENDS
+ui_menu_leaderboard_rank_v_friends	RANK VS FRIENDS
+ui_menu_leaderboard_rank_v_global	RANK VS GLOBAL
+ui_menu_level_unlocked	LEVEL UNLOCKED
+ui_menu_level_upgrade_requirement	LEVEL {LEVEL} UPGRADE REQUIRES REP LEVEL {RANK}
+ui_menu_loadout	LOADOUT
+ui_menu_map_currentobjective	CURRENT OBJECTIVE
+ui_menu_map_focus	DEACON
+ui_menu_map_ft_title	FAST TRAVEL
+ui_menu_map_ft_title_cost	FAST TRAVEL COST
+ui_menu_map_ft_warn_bad_state	CANNOT FAST TRAVEL IN CURRENT STATE.
+ui_menu_map_ft_warn_broken	CANNOT FAST TRAVEL. BIKE IS BROKEN.
+ui_menu_map_ft_warn_clear_nests	FAST TRAVEL BLOCKED. CLEAR INFESTATIONS TO TRAVEL TO THIS LOCATION.
+ui_menu_map_ft_warn_combat	CANNOT FAST TRAVEL WHILE IN COMBAT.
+ui_menu_map_ft_warn_generic	CANNOT FAST TRAVEL.
+ui_menu_map_ft_warn_loading	CANNOT FAST TRAVEL WHILE LOADING.
+ui_menu_map_ft_warn_mission	CANNOT FAST TRAVEL WHILE IN A MISSION.
+ui_menu_map_ft_warn_no_capacity	CANNOT FAST TRAVEL. BIKE HAS INSUFFICIENT FUEL CAPACITY.
+ui_menu_map_ft_warn_no_capacity_broken	CANNOT FAST TRAVEL. BIKE HAS INSUFFICIENT FUEL CAPACITY AND IS BROKEN.
+ui_menu_map_ft_warn_no_capacity_broken_too_far	CANNOT FAST TRAVEL. BIKE IS TOO FAR, HAS INSUFFICIENT FUEL CAPACITY, AND IS BROKEN.
+ui_menu_map_ft_warn_no_capacity_too_far	CANNOT FAST TRAVEL. BIKE IS TOO FAR AND HAS INSUFFICIENT FUEL CAPACITY.
+ui_menu_map_ft_warn_no_fuel	CANNOT FAST TRAVEL. BIKE HAS INSUFFICIENT FUEL.
+ui_menu_map_ft_warn_no_fuel_broken	CANNOT FAST TRAVEL. BIKE HAS INSUFFICIENT FUEL AND IS BROKEN.
+ui_menu_map_ft_warn_saving	CANNOT FAST TRAVEL WHILE SAVING.
+ui_menu_map_ft_warn_too_close	CANNOT FAST TRAVEL. TOO CLOSE TO DESTINATION.
+ui_menu_map_ft_warn_too_far	CANNOT FAST TRAVEL. BIKE IS TOO FAR.
+ui_menu_map_ft_warn_too_far_broken	CANNOT FAST TRAVEL. BIKE IS TOO FAR AND IS BROKEN.
+ui_menu_map_ft_warn_too_far_no_fuel	CANNOT FAST TRAVEL. BIKE IS TOO FAR AND HAS INSUFFICIENT FUEL.
+ui_menu_map_ft_warn_too_far_no_fuel_broken	CANNOT FAST TRAVEL. BIKE IS TOO FAR, HAS INSUFFICIENT FUEL, AND IS BROKEN.
+ui_menu_map_marker	SET MARKER
+ui_menu_map_missionrequirements_title	MISSION REQUIREMENTS
+ui_menu_map_progress	ACTIVE STORYLINES
+ui_menu_map_recover_badstate	CANNOT RECOVER IN CURRENT STATE.
+ui_menu_map_recover_tooclose	CANNOT RECOVER. BIKE IS TOO CLOSE.
+ui_menu_map_recover_toofar	CANNOT RECOVER. BIKE IS TOO FAR.
+ui_menu_map_set_marker	SET MARKER
+ui_menu_map_storyline	STORYLINE PROGRESS
+ui_menu_map_terrain_visibility	TERRAIN VISIBILITY
+ui_menu_map_viewobjectives	VIEW STORYLINES
+ui_menu_map_zoom	ZOOM IN/OUT
+ui_menu_map_zoom_in	ZOOM IN
+ui_menu_map_zoom_out	ZOOM OUT
+ui_menu_maxtrust	MAX
+ui_menu_mechanic_accent	ACCENT PAINT
+ui_menu_mechanic_accent_desc	A fresh coat of paint for your tank and other accents
+ui_menu_mechanic_base	FRAME PAINT
+ui_menu_mechanic_base_desc	A fresh coat of paint for your bike frame
+ui_menu_mechanic_categories_title	CATEGORIES
+ui_menu_mechanic_controls_hidemenu	HIDE MENU
+ui_menu_mechanic_custom_tank	CUSTOM ACCENTS
+ui_menu_mechanic_decals	DECALS
+ui_menu_mechanic_engine_title	ENGINE
+ui_menu_mechanic_gas_title	GASOLINE
+ui_menu_mechanic_glossy	GLOSSY
+ui_menu_mechanic_items_title	ITEMS
+ui_menu_mechanic_matte	MATTE
+ui_menu_mechanic_metalic	METALLIC
+ui_menu_mechanic_paint_title	PAINT
+ui_menu_mechanic_performance_title	PERFORMANCE
+ui_menu_mechanic_retrieve_bike_title	WOULD YOU LIKE US TO RETRIEVE YOUR BIKE?
+ui_menu_mechanic_service_title	SERVICE COMPLETE
+ui_menu_mechanic_tank	DECALS
+ui_menu_mechanic_tank_desc	Decals for your tank
+ui_menu_mechanic_visual_title	VISUAL
+ui_menu_nomissionorjob	UNDISCOVERED
+ui_menu_objectives	SUB-CHALLENGES
+ui_menu_patch_unlock_requirement	REQUIRES {RANK} MEDAL IN {CHALLENGE_NAME} TO UNLOCK
+ui_menu_patch_upgrade_requirement	REQUIRES {RANK} MEDAL IN {CHALLENGE_NAME} TO UPGRADE
+ui_menu_patches	PATCHES
+ui_menu_pm	PM
+ui_menu_price_upgrade_level	{PRICE} UPGRADE TO LEVEL {LEVEL}
+ui_menu_purchase_gunclip	MAGAZINE UPGRADE ATTACHED
+ui_menu_rank	RANK {VALUE}
+ui_menu_rank_bronze	BRONZE
+ui_menu_rank_gold	GOLD
+ui_menu_rank_silver	SILVER
+ui_menu_rank_top_percent	TOP {VALUE}
+ui_menu_rep	REP
+ui_menu_require_bronze_patch	REQUIRES BRONZE MEDAL IN {CHALLENGE_NAME}
+ui_menu_require_credit	REQUIRES {VALUE}
+ui_menu_require_medals_challenge	REQUIRES {VALUE} CHALLENGE MEDALS
+ui_menu_require_medals_subchallenge	REQUIRES {VALUE} SUB-CHALLENGE MEDALS
+ui_menu_requires_rank	REQUIRES REP LEVEL {RANK}
+ui_menu_ring_criticalmelee_requirement	REQUIRES {CHALLENGE_NAME}
+ui_menu_ring_criticalmelee_upgrade_02	UPGRADE TO LEVEL 2
+ui_menu_ring_criticalmelee_upgrade_03	UPGRADE TO LEVEL 3
+ui_menu_rings	RINGS
+ui_menu_skill_tier	SKILL TIER
+ui_menu_skipsequence	SKIP CURRENT SEQUENCE
+ui_menu_start	START
+ui_menu_streak	STREAK
+ui_menu_total_score	TOTAL SCORE
+ui_menu_unequip	UNEQUIP
+ui_menu_unequip_ring	UNEQUIP RING
+ui_menu_unlocked	UNLOCKED
+ui_menu_unlocked_character	CHARACTER UNLOCKED
+ui_menu_unlocked_patch	PATCH UNLOCKED
+ui_menu_unlocked_ring	RING UNLOCKED
+ui_menu_unlocked_skill	SKILL UNLOCKED
+ui_menu_unlocked_skills	SKILLS UNLOCKED
+ui_menu_view_challenge_description	VIEW CHALLENGE DESCRIPTION
+ui_menu_view_leaderboard_friend	VIEW FRIENDS LEADERBOARD
+ui_menu_view_leaderboard_global	VIEW GLOBAL LEADERBOARD
+ui_menu_view_score_friend	VIEW FRIENDS SCORES
+ui_menu_view_subchallenges	VIEW SUB-CHALLENGES
+ui_menu_week_combat_01	CHALLENGE WEEK 1
+ui_menu_week_combat_02	CHALLENGE WEEK 2
+ui_menu_week_combat_03	CHALLENGE WEEK 3
+ui_menu_week_combat_04	CHALLENGE WEEK 4
+ui_menu_week_combat_05	CHALLENGE WEEK 5
+ui_menu_week_combat_06	CHALLENGE WEEK 6
+ui_menu_week_combat_07	CHALLENGE WEEK 7
+ui_menu_week_combat_08	CHALLENGE WEEK 8
+ui_menu_week_combat_09	CHALLENGE WEEK 9
+ui_menu_week_combat_10	CHALLENGE WEEK 10
+ui_menu_week_combat_11	CHALLENGE WEEK 11
+ui_menu_week_combat_12	CHALLENGE WEEK 12
+ui_menu_week_combat_13	CHALLENGE WEEK 13
+ui_menus_ambush_camps_cleared	AMBUSH CAMPS CLEARED
+ui_menus_ammo	AMMO
+ui_menus_ammo_full	AMMO FULL
+ui_menus_ammo_on_bike	AMMO ON BIKE
+ui_menus_cantpurchaseammo	CANNOT PURCHASE AMMO FOR THIS WEAPON
+ui_menus_category_collectibles	COLLECTIBLES
+ui_menus_category_crafting	CRAFTING
+ui_menus_category_gear	GEAR
+ui_menus_category_materials	MATERIALS
+ui_menus_category_melee_combat	MELEE COMBAT
+ui_menus_category_mission_log	MISSION LOG
+ui_menus_category_ranged_combat	RANGED COMBAT
+ui_menus_category_supplies	SUPPLIES
+ui_menus_category_survival	SURVIVAL
+ui_menus_crafting_description	Make progress through Storylines to unlock new crafting recipes. Once unlocked, you can find them on the Survival Wheel.
+ui_menus_credits_required	CREDITS REQUIRED
+ui_menus_current_objective	CURRENT OBJECTIVE
+ui_menus_currently_equipped	CURRENTLY EQUIPPED
+ui_menus_endurance	ENDURANCE
+ui_menus_equip	EQUIP
+ui_menus_equipment	EQUIPMENT
+ui_menus_fill	FILL AMMO
+ui_menus_focus	FOCUS
+ui_menus_full	FULL
+ui_menus_fully_repaired	FULLY REPAIRED
+ui_menus_health	HEALTH
+ui_menus_infestation_zones_cleared	INFESTATION ZONES CLEARED
+ui_menus_inventory_full	INVENTORY FULL
+ui_menus_locker_notownedyet	WEAPON NOT PERMANENTLY OWNED
+ui_menus_mastered	MASTERED
+ui_menus_materials_description	Collect Materials and unlock Recipes to craft survival Supplies in the field. Deacon can carry a few of each Material type.
+ui_menus_max_capacity_warning	! MAX CAPACITY
+ui_menus_minimum	MINIMUM
+ui_menus_more	MORE
+ui_menus_nero_checkpoints_cleared	NERO CHECKPOINTS LOOTED
+ui_menus_no_parts_available	NO PARTS AVAILABLE
+ui_menus_not_enough_credits	NOT ENOUGH CREDITS
+ui_menus_optional_objective	OPTIONAL OBJECTIVE
+ui_menus_owned	OWNED
+ui_menus_partially_fill	PARTIALLY FILL AMMO
+ui_menus_partialrefuel	PARTIAL REFUEL
+ui_menus_pause	STOP
+ui_menus_play	PLAY
+ui_menus_primary	PRIMARY
+ui_menus_primary_input	PRIMARY
+ui_menus_purchase	PURCHASE
+ui_menus_refuel	REFUEL
+ui_menus_repair	REPAIR
+ui_menus_required	REQUIRED
+ui_menus_saddlebag_required	SADDLEBAG REQUIRED
+ui_menus_secondary	SECONDARY
+ui_menus_select	SELECT
+ui_menus_select_an_objective	SELECT AN OBJECTIVE
+ui_menus_side_missions_completed	SIDE MISSIONS COMPLETED
+ui_menus_sidearm	SIDEARM<tts>Side arm
+ui_menus_special	SPECIAL
+ui_menus_stamina	STAMINA
+ui_menus_story_items	STORY ITEMS
+ui_menus_story_missions_completed	MISSIONS COMPLETED
+ui_menus_supplies	SUPPLIES
+ui_menus_supplies_description	Craft supplies include throwable explosives, traps, distractions, and health kits using Materials found in the world.
+ui_menus_swipe_any_direction	SWIPE ANY DIRECTION
+ui_menus_trust_level	TRUST LEVEL
+ui_menus_tutorial	TUTORIAL
+ui_menus_view	VIEW
+ui_menus_weapon_already_equipped	WEAPON ALREADY EQUIPPED
+ui_menus_weapon_required	WEAPON REQUIRED
+ui_menus_weapons	WEAPONS
+ui_option_UI_narration	UI NARRATION
+ui_option_collectibles	COLLECTIBLE AUDIO CUES
+ui_option_highcontrast_HUD	HIGH CONTRAST HUD
+ui_option_highcontrast_enemy	ENEMY COLOR
+ui_option_highcontrast_friendly	FRIENDLY NPC COLOR
+ui_option_highcontrast_hero	HERO COLOR
+ui_option_highcontrast_interact	INTERACTABLE COLOR
+ui_option_highcontrast_mode	HIGH CONTRAST MODE
+ui_option_highcontrast_preset	HIGH CONTRAST PRESET
+ui_option_subtitle_color	SUBTITLE COLOR
+ui_option_subtitle_speaker_name_color	SPEAKER NAME COLOR
+ui_option_tooltips_UI_narration	Activate audio descriptions for the user interface.
+ui_option_tooltips_accessibility_tp_swipecontrols	Should the touch pad on the DualSense® wireless controller be enabled?
+ui_option_tooltips_aim_friction	The amount of slowdown to apply when aiming over a target.
+ui_option_tooltips_aim_sensitivity	The sensitivity of the camera while aiming.
+ui_option_tooltips_aim_snap	Should the player snap to the nearest target when aiming?
+ui_option_tooltips_aim_stickiness	The amount of stickiness to apply when aiming at a moving target.
+ui_option_tooltips_apply	Apply selected options.
+ui_option_tooltips_audio_controller_speaker	Should controller speaker be enabled?
+ui_option_tooltips_audio_controller_volume	The volume of sounds played through controller speaker. OFF will play all audio through main speakers. 
+ui_option_tooltips_audio_dialog_volume	The volume of speech by characters.
+ui_option_tooltips_audio_dynamic_range	The range between the quietest and loudest sounds for a given device. 
+ui_option_tooltips_audio_music_volume	The volume of background music.
+ui_option_tooltips_audio_sfx_volume	The volume of sound effects, like gunshots and footsteps.
+ui_option_tooltips_audio_speaker_setup	The configuration best matching your speakers.
+ui_option_tooltips_autocomplete_qte	Should grapples always succeed?
+ui_option_tooltips_autodetect	Automatically detect optimal settings based on your computer's performance.
+ui_option_tooltips_backup_camera	Should the camera automatically adjust when backing up? 
+ui_option_tooltips_bike_cam_tracking	Should the camera follow the player?
+ui_option_tooltips_brightness	The brightness of the game
+ui_option_tooltips_camera_follow_tracking	Should the camera follow the player?
+ui_option_tooltips_chromatic_aberration	Should chromatic aberration be enabled?
+ui_option_tooltips_cloud_fog_quality	The quality of dynamic clouds and fog.
+ui_option_tooltips_collectibles	Sound notifications to help locate collectible objects more easily.
+ui_option_tooltips_customize_controls	Select to modify the controls to suit your preferences.
+ui_option_tooltips_customize_controls_keyboard	Adjust the controls for keyboard & mouse
+ui_option_tooltips_customize_controls_warning	Some controls have been modified in a way that could cause unforeseen gameplay issues. It is advised to resolve these issues before proceeding into the game.
+ui_option_tooltips_deadzone_sensitivity	The deadzone model to use.
+ui_option_tooltips_depth_of_field	Sets the depth of field
+ui_option_tooltips_difficulty	The difficulty of the game.
+ui_option_tooltips_difficulty_easy	For players who want to experience the story. Decreases enemy difficulty.
+ui_option_tooltips_difficulty_hard	For players who want to test their skills. Increases enemy difficulty.
+ui_option_tooltips_difficulty_hard2	For players who want to challenge themselves. Further increases enemy difficulty.
+ui_option_tooltips_difficulty_normal	For players who want to take on the Broken Road.
+ui_option_tooltips_difficulty_survival	For players who want to tough it out on the Broken Road. Increases enemy difficulty, disables fast travel, and hides the HUD.
+ui_option_tooltips_difficulty_survival2	For players who have what it takes to survive. Further increases enemy difficulty, disables fast travel, and hides the HUD.
+ui_option_tooltips_edit_keys	Adjust the keyboard controls.
+ui_option_tooltips_foliage_distance	The distance at which foliage will be rendered.
+ui_option_tooltips_fov	The desired field of view of the game.
+ui_option_tooltips_framerate	The maximum framerate the game should run at.
+ui_option_tooltips_gamepad_display	The controller used when displaying icons and prompts.
+ui_option_tooltips_gamespeed	Determine the speed of gameplay.
+ui_option_tooltips_geometry_quality	The quality of model geometry.
+ui_option_tooltips_hdr	Should HDR be enabled?
+ui_option_tooltips_hdr_game_brightness	The overall brightness level of HDR content.
+ui_option_tooltips_hdr_peak_game_brightness	The maximum brightness of HDR content.
+ui_option_tooltips_hdr_ui_brightness	The brightness of UI elements.
+ui_option_tooltips_highcontrast_HUD	Improve HUD clarity with higher contrast for easier navigation and visibility.
+ui_option_tooltips_highcontrast_enemy	Set the color for enemy characters to improve their visibility.
+ui_option_tooltips_highcontrast_friendly	Set the color for non-playable characters to improve their visibility.
+ui_option_tooltips_highcontrast_hero	Set the main protagonist's color to enhance their visibility.
+ui_option_tooltips_highcontrast_interact	Set the color for interactable objects to improve their visibility.
+ui_option_tooltips_highcontrast_mode	Increase contrast for better visibility.
+ui_option_tooltips_highcontrast_preset	Quickly apply predefined high contrast settings for optimal visual accessibility.
+ui_option_tooltips_ignore_gamepad	Ignore all controller input.
+ui_option_tooltips_input_device	The input device to use. Automatic will switch between input devices as needed.
+ui_option_tooltips_invert_horizontal	Should horizontal input be inverted?
+ui_option_tooltips_invert_vertical	Should vertical input be inverted?
+ui_option_tooltips_language_dialog	The language spoken by characters.
+ui_option_tooltips_language_speaker_name	Should the speaker's name be shown? 
+ui_option_tooltips_language_subtitle_background	The opacity of subtitle backgrounds.
+ui_option_tooltips_language_subtitle_size	The size of subtitles. 
+ui_option_tooltips_language_subtitle_text	The language shown in subtitles. 
+ui_option_tooltips_language_subtitles	Should subtitles be shown? 
+ui_option_tooltips_language_text	The language shown in the interface. 
+ui_option_tooltips_lighting_quality	The quality level of the lighting.
+ui_option_tooltips_lock_mouse_input	Allows you to play with a controller while aiming with the mouse. Locks the display icons to keyboard and mouse.
+ui_option_tooltips_monitor	The monitor to display the game on.
+ui_option_tooltips_motion_blur	Should motion blur be enabled?
+ui_option_tooltips_motion_sensor_aiming	The sensitivity of the motion sensor when aiming.
+ui_option_tooltips_mouse_smoothing	Should mouse input be smoothed over multiple frames?
+ui_option_tooltips_mouse_x_sensitivity	The horizontal sensitivity of the mouse.
+ui_option_tooltips_mouse_y_sensitivity	The vertical sensitivity of the mouse.
+ui_option_tooltips_onbike_sensitivity	The sensitivity of the camera while on the bike.
+ui_option_tooltips_onfoot_sensitivity	The sensitivity of the camera while on foot.
+ui_option_tooltips_persistent_center_dot	Display a persistent dot in the center of the screen during gameplay to help prevent motion sickness.
+ui_option_tooltips_previous_aim_side	Should the shoulder used when aiming be remembered?
+ui_option_tooltips_previous_zoom_scope	Should the zoom level when aiming be remembered?
+ui_option_tooltips_quality_preset	The presets for visual quality of the game.
+ui_option_tooltips_recenter_camera_attack	The camera will automatically move behind the player when using melee attacks.
+ui_option_tooltips_refresh_rate	The desired refresh rate of the monitor.
+ui_option_tooltips_render_mode_balanced	Balances framerate and resolution.
+ui_option_tooltips_render_mode_fidelity	Prioritizes resolution and graphical fidelity over frame rate.
+ui_option_tooltips_render_mode_performance	Prioritizes frame rate over visual fidelity.
+ui_option_tooltips_render_mode_ps5pro	Maximizes both graphical fidelity and frame rate.
+ui_option_tooltips_render_mode_qualitydefinitions	QUALITY DEFINITIONS
+ui_option_tooltips_render_scale	The desired render scale of the game.
+ui_option_tooltips_repeated_button_presses	Should repeated button presses be replaced with a hold?
+ui_option_tooltips_repeated_button_size	The size of button prompts.
+ui_option_tooltips_resolution	The size of the game window.
+ui_option_tooltips_shadow_quality	The quality of shadows cast by objects.
+ui_option_tooltips_show_controls	View the current controller input settings.
+ui_option_tooltips_sprint_toggle	Should the sprint button be held to continue sprinting? 
+ui_option_tooltips_subtitle_background	Change the type and opacity of the subtitle background.
+ui_option_tooltips_subtitle_color	Change the color of the subtitle text.
+ui_option_tooltips_subtitle_speaker_name_color	Change the color of the speaker's name in subtitles.
+ui_option_tooltips_subtitle_text	Change the size of subtitle text, or turn them off.
+ui_option_tooltips_swap_crouch_roll	Should crouch and roll be swapped?
+ui_option_tooltips_swap_fire_target	Should fire and cycle target be swapped when on the bike? 
+ui_option_tooltips_swipe_controls	Should the touch pad on the DUALSHOCK®4 wireless controller be enabled?
+ui_option_tooltips_swipe_deadzone_horizontal	The horizontal region which will be ignored. 
+ui_option_tooltips_swipe_deadzone_vertical	The vertical region which will be ignored. 
+ui_option_tooltips_swipe_length	The required swipe distance to trigger a selection.
+ui_option_tooltips_syncinterval	The number of screen updates between new frames.
+ui_option_tooltips_texture_filter_quality	The texture filtering quality.
+ui_option_tooltips_texture_streaming_quality	The requested resolution of streamed textures.
+ui_option_tooltips_track_assist	Extends range of tracking elements.
+ui_option_tooltips_ui_color_mode	UI and indicator colors.
+ui_option_tooltips_unlockedframerate	Maximizes the frame rate on televisions that support this feature, potentially going beyond 60 fps, if the display allows it.
+ui_option_tooltips_vibration	Should the controller vibrate?
+ui_option_tooltips_vsync	Should vsync be enabled?
+ui_option_tooltips_window_mode	The display mode of the game window.
+ui_option_tooltips_xp_indicators	Should XP gains be displayed onscreen?
+ui_option_values_automatic	AUTOMATIC
+ui_option_values_balanced	BALANCED
+ui_option_values_custom	CUSTOM
+ui_option_values_dualshock	DUALSHOCK®4 WIRELESS CONTROLLER
+ui_option_values_dualshock5	DUALSENSE® CONTROLLER
+ui_option_values_fidelity	FIDELITY MODE
+ui_option_values_fullscreen	FULLSCREEN
+ui_option_values_fullscreen_windowed	FULLSCREEN WINDOWED
+ui_option_values_gamepad_only	CONTROLLER ONLY
+ui_option_values_generic_gamepad	GENERIC CONTROLLER
+ui_option_values_high	HIGH
+ui_option_values_keyboard_only	KEYBOARD ONLY
+ui_option_values_low	LOW
+ui_option_values_medium	MEDIUM
+ui_option_values_performance	PERFORMANCE MODE
+ui_option_values_steamcontroller	STEAM CONTROLLER
+ui_option_values_switchpro	NINTENDO SWITCH PRO CONTROLLER
+ui_option_values_very_high	VERY HIGH
+ui_option_values_windowed	WINDOWED
+ui_option_values_xbox360	XBOX 360 CONTROLLER
+ui_option_values_xboxone	XBOX ONE
+ui_option_values_xboxseries	XBOX WIRELESS CONTROLLER
+ui_options_HDR_description_supported	HDR is: {EnabledState} and supported by your setup.
+ui_options_HDR_description_unsupported	HDR is: {EnabledState} and not supported by your setup, Standard Dynamic Range (SDR) is being used instead. Check your HDR console settings and that your display supports it.
+ui_options_HFR_description_supported	UNLOCKED FRAMERATE: {EnabledState} and supported by your setup.
+ui_options_HFR_description_unsupported	UNLOCKED FRAMERATE: {EnabledState} and not supported by your setup. Check your 120 Hz output console setting and that your display supports it.
+ui_options_HFR_title	UNLOCKED FRAMERATE
+ui_options_adaptivetriggers	ADAPTIVE TRIGGER STRENGTH
+ui_options_biketriggerstrength	BIKE
+ui_options_binding_conflict	BINDING CONFLICT
+ui_options_conflict_warning	CAUTION: You can potentially cause unforeseen issues when customizing controls.
+ui_options_controls	CONTROLS
+ui_options_depth_of_field	DEPTH OF FIELD
+ui_options_gamespeed	GAME SPEED
+ui_options_globaltriggerstrength	GLOBAL
+ui_options_haptics	VIBRATION
+ui_options_haptics_bike	BIKE FEEDBACK
+ui_options_haptics_bike_tooltip	Modify the strength of the vibration from bike physics. Ex: Skidding, Landing, Nitro, Braking.
+ui_options_haptics_collectible	COLLECTIBLE
+ui_options_haptics_collectible_tooltip	Modify the strength of the vibration on picking up items.
+ui_options_haptics_engine	BIKE ENGINE
+ui_options_haptics_engine_tooltip	Modify the strength of the vibration from the bike engine.
+ui_options_haptics_environmental	ENVIRONMENTAL
+ui_options_haptics_environmental_tooltip	Modify the strength of the vibration from environmental effects.
+ui_options_haptics_explosion	EXPLOSION
+ui_options_haptics_explosion_tooltip	Modify the strength of the vibration from explosions.
+ui_options_haptics_global	GLOBAL VIBRATION
+ui_options_haptics_horde	HORDE
+ui_options_haptics_horde_tooltip	Modify the strength of the vibration from when a horde is triggered. 
+ui_options_haptics_melee	MELEE<tts>may-lay
+ui_options_haptics_melee_tooltip	Modify the strength of the vibration from melee weapons.
+ui_options_haptics_playerdamage	PLAYER DAMAGE
+ui_options_haptics_playerdamage_tooltip	Modify the strength of the vibration from taking damage.
+ui_options_haptics_tooltip	Adjust the strength of controller vibration.
+ui_options_haptics_unavailable_warning	These options are only available when using a DualSense® wireless controller.
+ui_options_haptics_vibration_tooltip	Modify the vibration feedback level of your DualSense® controller.
+ui_options_haptics_vibrationintensity	VIBRATION INTENSITY
+ui_options_haptics_weapon	WEAPON
+ui_options_haptics_weapon_tooltip	Modify the strength of the vibration from guns. 
+ui_options_menu_reticle_snap	AIM SNAP
+ui_options_menu_reticle_stickiness	AIM STICKINESS
+ui_options_persistent_center_dot	PERSISTENT CENTER DOT
+ui_options_rebind_modaltext	Hold a new button for
+ui_options_recenter_camera_attack	RECENTER CAMERA ON ATTACK
+ui_options_rendermode	RENDER MODE
+ui_options_rendermode_performance	PERFORMANCE<tts>Performance: Balance resolution and framerate
+ui_options_rendermode_pro	ENHANCED<tts>PlayStation 5 Pro Enhanced
+ui_options_rendermode_quality	QUALITY<tts>QUALITY: Favor resolution over framerate
+ui_options_subtitle_language	SUBTITLE LANGUAGE
+ui_options_tooltip_monitor	The monitor to display the game on.
+ui_options_tooltips_apply	Apply selected options.
+ui_options_tooltips_bike_steering_sensitvity	How fast the bike steering responds to input.
+ui_options_tooltips_camera_shake	The intensity of camera shake effects in the game.
+ui_options_tooltips_display_hdr	Should High Dynamic Range be enabled?
+ui_options_tooltips_ignore_gamepad	Ignore all input from the controller?
+ui_options_tooltips_monitor	The monitor to use.
+ui_options_tooltips_refresh_rate	The number of times a second a new image is displayed.
+ui_options_tooltips_resolution	The video resolution to display the game.
+ui_options_tooltips_survivalwheel_mode	How should the mouse be used to control the Survival Wheel?
+ui_options_tooltips_survivalwheel_mode_cursor	Hover the mouse cursor over a category and press [SW_ToggleCategory] to expand and collapse it. While the mouse cursor is over an item, release [WeaponWheel] to select it.
+ui_options_tooltips_survivalwheel_mode_hybrid	Hover the mouse cursor over a category and use [SW_Scrolldown] [SW_ScrollUp] to change the currently selected item. Release [WeaponWheel] to finalize selection.
+ui_options_tooltips_weapon_preview	Style of UI to display when selecting weapons.
+ui_options_tooltips_weapon_preview_bar	When selecting weapons outside of the Survival Wheel, a horizontal weapon bar is displayed showing the weapon that was just selected.
+ui_options_tooltips_weapon_preview_wheel	When selecting weapons outside of the Survival Wheel, a preview wheel is displayed showing the weapon that was just selected.
+ui_options_tooltips_window_mode	The display mode of the game window.
+ui_options_tt_biketriggerstrength	Modify the strength of adaptive triggers when on the bike.
+ui_options_tt_globaltriggerstrength	Modify the overall strength of adaptive triggers.
+ui_options_tt_weapontriggerstrength	Modify the strength of adaptive triggers when using weapons.
+ui_options_tts_language_warning	This language is not supported by text to speech.
+ui_options_unbound_action	UNBOUND ACTION
+ui_options_vibration_global	GLOBAL VIBRATION
+ui_options_weapontriggerstrength	WEAPON
+ui_optionsmenu_always_north	ALWAYS NORTH
+ui_optionsmenu_cantload_cinematics	CAN'T LOAD DURING CINEMATIC
+ui_optionsmenu_cantload_default	CAN'T LOAD RIGHT NOW
+ui_optionsmenu_cantquit_cinematics	CAN'T QUIT DURING CINEMATIC
+ui_optionsmenu_cantquit_default	CAN'T QUIT RIGHT NOW
+ui_optionsmenu_cantresetallcategories	Complete all Hordes/Ambush Camps/Infestations to unlock option to reset
+ui_optionsmenu_cantresetambushjob	Complete all Ambush Camps to unlock option to reset
+ui_optionsmenu_cantresethordejob	Complete all Hordes to unlock option to reset
+ui_optionsmenu_cantresetinfestations	Complete all Infestations to unlock option to reset
+ui_optionsmenu_cantresetjobs	Cannot Reset Jobs Currently
+ui_optionsmenu_cantrestartcheckpoint_default	CAN'T RESTART CHECKPOINT RIGHT NOW
+ui_optionsmenu_cantsave_cinematic	CAN'T SAVE DURING CINEMATIC
+ui_optionsmenu_cantsave_currentlysaving	CAN'T SAVE, CURRENTLY SAVING
+ui_optionsmenu_cantsave_default	CAN'T SAVE RIGHT NOW
+ui_optionsmenu_cantsave_enemiesaware	CAN'T SAVE WHEN ENEMIES ARE AWARE OF YOU
+ui_optionsmenu_cantsave_enemiestooclose	CAN'T SAVE, ENEMIES TOO CLOSE
+ui_optionsmenu_cantsave_mission	CAN'T SAVE DURING MISSION
+ui_optionsmenu_cantsaveinchallengemission	CAN'T SAVE DURING CHALLENGE
+ui_optionsmenu_damage	DAMAGE
+ui_optionsmenu_delete	DELETE
+ui_optionsmenu_display_dmg_marker	XP INDICATORS
+ui_optionsmenu_gotochallengemenu	GO TO CHALLENGE MENU
+ui_optionsmenu_gotochallengemenuwarning	WARNING: Going to the Challenge menu will lose any unsaved progress. Continue?
+ui_optionsmenu_hardcore_survival	IMMERSIVE MODE
+ui_optionsmenu_header_daysgone	DAYS GONE
+ui_optionsmenu_load	LOAD
+ui_optionsmenu_loadgame	LOAD GAME
+ui_optionsmenu_none	NONE
+ui_optionsmenu_optionsselection	OPTIONS
+ui_optionsmenu_player_facing	PLAYER FACING
+ui_optionsmenu_quit	QUIT
+ui_optionsmenu_quitarcadewarning	WARNING: Quitting Horde Assault will lose all progress. Continue?
+ui_optionsmenu_quitchallenge	QUIT CHALLENGE
+ui_optionsmenu_quitchallengewarning	WARNING: Quitting the Challenge will lose all progress on this challenge. Continue?
+ui_optionsmenu_quitmission	QUIT MISSION
+ui_optionsmenu_quitmissionwarning	WARNING: Quitting the Mission will return you to the open world, losing your progress. Proceed?
+ui_optionsmenu_quittomainmenu	QUIT TO MAIN MENU
+ui_optionsmenu_radar_mode	RADAR MODE
+ui_optionsmenu_reset	RESET
+ui_optionsmenu_resetallcategories	Reset Hordes/Ambush Camps/Infestations
+ui_optionsmenu_resetambush	Reset All Ambush Camps
+ui_optionsmenu_resethorde	Reset All Hordes
+ui_optionsmenu_resetinfestation	Reset All Infestations
+ui_optionsmenu_resetjobs	Reset Jobs
+ui_optionsmenu_resetjobwarning	WARNING: This will reset all progress of these jobs and re-activate them. Continue?
+ui_optionsmenu_restart	RESTART
+ui_optionsmenu_restartchallenge	RESTART CHALLENGE
+ui_optionsmenu_restartcheckpoint	RESTART CHECKPOINT
+ui_optionsmenu_retry	RETRY
+ui_optionsmenu_save	SAVE
+ui_optionsmenu_savegame	SAVE GAME
+ui_optionsmenu_scrolling_natural	NATURAL SCROLLING
+ui_optionsmenu_scrolling_reverse	REVERSE SCROLLING
+ui_optionsmenu_touchpad_mode	TOUCH PAD MODE
+ui_optionsmenu_xp_on_kill	XP ON KILL

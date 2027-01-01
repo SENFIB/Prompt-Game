@@ -1,0 +1,10 @@
+﻿Days Gone Remastered - asset inventory
+Game root: C:\Games\Days Gone
+Files found: 3128
+Candidate files: 3079
+Collected files: 0
+Skipped files: 0
+Manifest: C:\Users\ESMAIL\Desktop\DGR_Inventory\DGR_FileManifest.csv
+Candidates: C:\Users\ESMAIL\Desktop\DGR_Inventory\DGR_Candidates.csv
+
+Default mode is read-only for the game. Upload DGR_FileManifest.csv first.

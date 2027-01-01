@@ -1,0 +1,373 @@
+ui_hud_advance	ADVANCE
+ui_hud_all_enemies_killed	ALL ENEMIES KILLED
+ui_hud_all_nests_burned	ALL NESTS BURNED
+ui_hud_ambush_camp_cleared	AMBUSH CAMP CLEARED
+ui_hud_ambush_camps	AMBUSH CAMPS
+ui_hud_attach	ATTACH
+ui_hud_buff_active	ACTIVE
+ui_hud_cannot_skip	CANNOT SKIP
+ui_hud_category	CATEGORY
+ui_hud_category_distractions	DISTRACTIONS
+ui_hud_category_explosives	THROWABLES
+ui_hud_category_medical	MEDICAL
+ui_hud_category_melee_weapon	MELEE WEAPON
+ui_hud_category_primary_weapon	PRIMARY WEAPON
+ui_hud_category_sidearm	SIDEARM<tts>Side arm
+ui_hud_category_special_weapon	SPECIAL WEAPON
+ui_hud_category_traps	TRAPS
+ui_hud_checkpoint_reward_title	CHECKPOINT
+ui_hud_checkpoints	CHECKPOINTS
+ui_hud_checkpoints_looted	CHECKPOINTS LOOTED
+ui_hud_checkpoints_reward_title	CHECKPOINTS
+ui_hud_climbladder	CLIMB LADDER
+ui_hud_continue	CONTINUE
+ui_hud_controls_getoffbike	GET OFF BIKE
+ui_hud_craft	CRAFT
+ui_hud_decreased	DECREASED
+ui_hud_detach	DETACH
+ui_hud_drop	DROP
+ui_hud_exit	EXIT
+ui_hud_heal_prompt	HEAL (HOLD)
+ui_hud_horde_cleared	HORDE CLEARED
+ui_hud_hp_bar_carlos	Carlos
+ui_hud_increased	INCREASED
+ui_hud_infestation_cleared	INFESTATION CLEARED
+ui_hud_infestations	INFESTATIONS
+ui_hud_job_complete	JOB COMPLETE
+ui_hud_mark_enemy	MARK ENEMY
+ui_hud_materials_needed	MATERIALS NEEDED
+ui_hud_max	MAX
+ui_hud_max_capacity	MAX CAPACITY
+ui_hud_max_durability	MAX DURABILITY
+ui_hud_max_health	MAX HEALTH
+ui_hud_mission_complete	MISSION COMPLETE
+ui_hud_missions_x_storylines	MISSIONS X\n STORYLINES
+ui_hud_nero_checkpoint_cleared	NERO CHECKPOINT CLEARED
+ui_hud_nest_cleared	NEST CLEARED
+ui_hud_nest_destroyed	NEST DESTROYED
+ui_hud_new_job	NEW JOB
+ui_hud_new_objective	NEW OBJECTIVE
+ui_hud_new_skill_point	NEW SKILL POINT
+ui_hud_none_left	NONE LEFT
+ui_hud_reload	RELOAD
+ui_hud_repair	REPAIR
+ui_hud_repair_scrap	REPAIR - SCRAP
+ui_hud_required_scrap	REQUIRED SCRAP: 
+ui_hud_required_scrap_singular	REQUIRED SCRAP: 
+ui_hud_save_prompt	QUICKSAVE
+ui_hud_scrap	SCRAP
+ui_hud_select_new_skill	SELECT NEW SKILL
+ui_hud_skill_point	SKILL POINT
+ui_hud_skill_required	SKILL REQUIRED
+ui_hud_stamina_warning	STAMINA DEPLETED
+ui_hud_still_dosed	STILL DOSED
+ui_hud_storyline_additional	ADDITIONAL STORYLINES
+ui_hud_storyline_reward	STORYLINE REWARD
+ui_hud_storyline_updated	STORYLINE UPDATED
+ui_hud_unavailable	UNAVAILABLE
+ui_hud_unrepairable	UNREPAIRABLE
+ui_hud_use	USE
+ui_hud_water_warning	RETURN TO SHORE
+ui_hud_zoom	ZOOM
+ui_pause_accessibility_aim_mode	AIM MODE
+ui_pause_accessibility_autocomplete_grapple	AUTO-COMPLETE QTE
+ui_pause_accessibility_button_press	REPEATED BUTTON PRESSES
+ui_pause_accessibility_camera_assist	CAMERA ASSIST
+ui_pause_accessibility_camera_assist_bike	BIKE CAMERA ASSIST
+ui_pause_accessibility_colorblind_mode	COLORBLIND MODE
+ui_pause_accessibility_controller_speakers	CONTROLLER SPEAKERS
+ui_pause_accessibility_controller_speakers_volume	CONTROLLER SPEAKER VOLUME
+ui_pause_accessibility_deadzone_linear	LINEAR
+ui_pause_accessibility_disable_swipe_menu	TOUCH PAD DEAD ZONE
+ui_pause_accessibility_drive_mode	DRIVE MODE
+ui_pause_accessibility_hold	HOLD
+ui_pause_accessibility_icon_size	REPEATED BUTTON SIZE
+ui_pause_accessibility_icon_size_large	LARGE
+ui_pause_accessibility_icon_size_medium	MEDIUM
+ui_pause_accessibility_icon_size_small	SMALL
+ui_pause_accessibility_length_long	LONG
+ui_pause_accessibility_length_medium	MEDIUM
+ui_pause_accessibility_length_short	SHORT
+ui_pause_accessibility_press	PRESS
+ui_pause_accessibility_subtitle_background	SUBTITLE BACKGROUND
+ui_pause_accessibility_subtitle_background_transparent	TRANSPARENT
+ui_pause_accessibility_subtitle_size	SUBTITLE SIZE
+ui_pause_accessibility_subtitle_size_large	LARGE
+ui_pause_accessibility_subtitle_size_normal	DEFAULT
+ui_pause_accessibility_subtitle_speaker	SPEAKER NAME
+ui_pause_accessibility_survival_wheel_mode	SURVIVAL WHEEL MODE
+ui_pause_accessibility_survival_wheel_toggle	SURVIVAL WHEEL
+ui_pause_accessibility_tap	TAP
+ui_pause_accessibility_toggle	TOGGLE
+ui_pause_accessibility_tp_deadzone_bottom	BOTTOM DEAD ZONE
+ui_pause_accessibility_tp_deadzone_left	HORIZONTAL DEAD ZONE
+ui_pause_accessibility_tp_deadzone_right	RIGHT DEAD ZONE
+ui_pause_accessibility_tp_deadzone_top	VERTICAL DEAD ZONE
+ui_pause_accessibility_tp_swipecontrols	SWIPE CONTROLS
+ui_pause_accessibility_tp_swipelength	SWIPE LENGTH
+ui_pause_accessibility_tp_touchpad	TOUCH PAD
+ui_pause_accessibility_ui_color_mode	UI COLOR MODE
+ui_pause_accessibility_ui_color_mode_contrast	HIGH CONTRAST
+ui_pause_accessibility_ui_color_mode_standard	STANDARD
+ui_pause_aiming_friction	AIM FRICTION
+ui_pause_aiming_friction_sensitivity	AIM FRICTION SENSITIVITY
+ui_pause_aiming_horiz_aim_sensitivity	HORIZONTAL SENSITIVITY
+ui_pause_aiming_invert_horizon	INVERT HORIZONTAL
+ui_pause_aiming_invert_vert	INVERT VERTICAL
+ui_pause_aiming_stickiness_sensitivity	AIM STICKINESS SENSITIVITY
+ui_pause_aiming_vert_aim_sensitivity	VERTICAL SENSITIVITY
+ui_pause_audio_center_speaker_	CENTER SPEAKER
+ui_pause_audio_center_speaker_large	LARGE
+ui_pause_audio_center_speaker_small	SMALL
+ui_pause_audio_dialog_vol	DIALOG VOLUME
+ui_pause_audio_dynamic_rage_full	FULL RANGE
+ui_pause_audio_dynamic_rage_standard	SMALL SPEAKERS
+ui_pause_audio_dynamic_range	DYNAMIC RANGE
+ui_pause_audio_dynamic_range_bookshelf	SOUNDBAR/BOOKSHELF
+ui_pause_audio_dynamic_range_full	HOME THEATER
+ui_pause_audio_dynamic_range_headphone	HEADPHONES
+ui_pause_audio_dynamic_range_night_mode	NIGHT MODE
+ui_pause_audio_dynamic_range_tv	TV SPEAKERS
+ui_pause_audio_music_vol	MUSIC VOLUME
+ui_pause_audio_sfx_vol	SOUND EFFECT VOLUME
+ui_pause_audio_speaker_setup	SPEAKER SETUP
+ui_pause_audio_speaker_setup_dolby	DOLBY PRO LOGIC II
+ui_pause_audio_speaker_setup_headphone_3d	HEADPHONES 3D
+ui_pause_audio_speaker_setup_headphone_51	HEADPHONES 5.1 <tts> headphones five point one
+ui_pause_audio_speaker_setup_headphone_stereo	HEADPHONES STEREO
+ui_pause_audio_speaker_setup_soundbar	SOUNDBAR
+ui_pause_audio_speaker_setup_stereo	STEREO SPEAKERS
+ui_pause_audio_speaker_setup_surround_51	SURROUND 5.1
+ui_pause_audio_speaker_setup_surround_71	SURROUND 7.1 <tts> surround seven point one
+ui_pause_audio_speaker_setup_tv	TV SPEAKERS
+ui_pause_bike_horizon_sensitivity	HORIZONTAL SENSITIVITY
+ui_pause_bike_invert_horizontal	INVERT HORIZONTAL
+ui_pause_bike_invert_vertical	INVERT VERTICAL
+ui_pause_bike_vert_sensitivity	VERTICAL SENSITIVITY
+ui_pause_controls_aim_sensitivity	AIM SENSITIVITY
+ui_pause_controls_apply	APPLY
+ui_pause_controls_autodetect	AUTODETECT
+ui_pause_controls_bike_cam_tracking	BIKE CAMERA TRACKING
+ui_pause_controls_bike_fire_target	SWAP FIRE/TARGET
+ui_pause_controls_bike_steering_sensitivity	BIKE STEERING SENSITIVITY
+ui_pause_controls_camera_assist	CAMERA FOLLOW TRACKING
+ui_pause_controls_camera_sensitivity	CAMERA SENSITIVITY
+ui_pause_controls_chromatic_aberration	CHROMATIC ABERRATION
+ui_pause_controls_cloud_fog_quality	CLOUD AND FOG QUALITY
+ui_pause_controls_dead_zone_sensitivity	DEAD ZONE SENSITIVITY
+ui_pause_controls_edit_keys	EDIT KEY BINDINGS
+ui_pause_controls_foliage_distance	FOLIAGE DRAW DISTANCE
+ui_pause_controls_fov	FIELD OF VIEW
+ui_pause_controls_fov_warning	Increasing this value makes the field of view wider and as a result will render more content on-screen, which may impact performance.
+ui_pause_controls_framerate	FRAME RATE LIMIT
+ui_pause_controls_gamepad_display	CONTROLLER DISPLAY
+ui_pause_controls_geometry_quality	GEOMETRY QUALITY
+ui_pause_controls_hdr_game_brightness	HDR GAME BRIGHTNESS
+ui_pause_controls_hdr_peak_game_brightness	HDR GAME PEAK BRIGHTNESS
+ui_pause_controls_hdr_ui_brightness	HDR USER INTERFACE BRIGHTNESS
+ui_pause_controls_ignore_gamepad	IGNORE CONTROLLER
+ui_pause_controls_input_device	INPUT DEVICE
+ui_pause_controls_invert_camera_axis	INVERT CAMERA AXIS
+ui_pause_controls_invert_camera_axis_inverted	INVERTED
+ui_pause_controls_invert_camera_axis_normal	NORMAL
+ui_pause_controls_lighting_quality	LIGHTING QUALITY
+ui_pause_controls_lock_mouse_input	LOCK MOUSE INPUT
+ui_pause_controls_monitor	MONITOR
+ui_pause_controls_motion_aiming	MOTION SENSOR FUNCTION AIMING
+ui_pause_controls_motion_aiming_horizon_sensitivity	HORIZONTAL SENSITIVITY
+ui_pause_controls_motion_aiming_invert_horizon	INVERT HORIZONTAL
+ui_pause_controls_motion_aiming_invert_vert	INVERT VERTICAL
+ui_pause_controls_motion_aiming_vert_sensitivity	VERTICAL SENSITIVITY
+ui_pause_controls_motion_blur	MOTION BLUR
+ui_pause_controls_mouse_smoothing	MOUSE SMOOTHING
+ui_pause_controls_mouse_x_sensitivity	MOUSE X SENSITIVITY
+ui_pause_controls_mouse_y_sensitivity	MOUSE Y SENSITIVITY
+ui_pause_controls_quality_preset	QUALITY PRESET
+ui_pause_controls_refresh_rate	REFRESH RATE
+ui_pause_controls_render_scale	RENDER SCALE
+ui_pause_controls_resolution	RESOLUTION
+ui_pause_controls_shadow_quality	SHADOW QUALITY
+ui_pause_controls_sprint_toggle	SPRINT TOGGLE
+ui_pause_controls_swap_crouch_roll	SWAP CROUCH/ROLL
+ui_pause_controls_texture_filter_quality	TEXTURE FILTER QUALITY
+ui_pause_controls_texture_streaming_quality	TEXTURE STREAMING QUALITY
+ui_pause_controls_vibration	VIBRATION
+ui_pause_controls_vsync	VSYNC
+ui_pause_controls_window_mode	WINDOW MODE
+ui_pause_controls_zoom_remember	PREVIOUS ZOOM SCOPE
+ui_pause_customize_controls	CUSTOMIZE CONTROLS<tts>customize controls
+ui_pause_difficulty	DIFFICULTY
+ui_pause_difficulty_continue	Continue?
+ui_pause_difficulty_crushing	CRUSHING
+ui_pause_difficulty_easy	EASY
+ui_pause_difficulty_hard	HARD
+ui_pause_difficulty_hard2	HARD II
+ui_pause_difficulty_newgame_warning	Starting a new game on Hard difficulty. You will not be able to change it later in the game.
+ui_pause_difficulty_normal	NORMAL
+ui_pause_difficulty_survival2	SURVIVAL II
+ui_pause_difficulty_very_easy	VERY EASY
+ui_pause_difficulty_warning	Warning:
+ui_pause_display_brightness	BRIGHTNESS
+ui_pause_display_hdr	HDR
+ui_pause_display_rendering_mode	RENDERING MODE
+ui_pause_display_resolution	4K DISPLAY
+ui_pause_display_unlockedframerate	UNLOCKED FRAMERATE
+ui_pause_error_diskspace	Insufficient disk space to run the game. Please free up disk space in your installed directory and try again.
+ui_pause_followcam_horizon_sensitivity	HORIZONTAL SENSITIVITY
+ui_pause_followcam_invert_horizontal	INVERT HORIZONTAL
+ui_pause_followcam_invert_vertical	INVERT VERTICAL
+ui_pause_followcam_vert_sensitivity	VERTICAL SENSITIVITY
+ui_pause_fps	FPS
+ui_pause_hz	Hz
+ui_pause_language_ar	ENGLISH (MIDDLE EAST)
+ui_pause_language_arabic	ARABIC
+ui_pause_language_br	PORTUGUESE (BRAZILIAN)
+ui_pause_language_ch	CHINESE
+ui_pause_language_cs	CZECH
+ui_pause_language_deu	GERMAN
+ui_pause_language_dialogue	DIALOG
+ui_pause_language_dk	DANISH
+ui_pause_language_el	GREEK
+ui_pause_language_eng	ENGLISH
+ui_pause_language_fi	FINNISH
+ui_pause_language_fr	FRENCH
+ui_pause_language_hr	CROATIAN
+ui_pause_language_hu	HUNGARIAN
+ui_pause_language_it	ITALIAN
+ui_pause_language_jpn	JAPANESE
+ui_pause_language_kr	KOREAN
+ui_pause_language_ls	SPANISH (LATIN AMERICA)
+ui_pause_language_nl	DUTCH
+ui_pause_language_no	NORWEGIAN
+ui_pause_language_pl	POLISH
+ui_pause_language_ptg	PORTUGUESE
+ui_pause_language_rus	RUSSIAN
+ui_pause_language_se	SWEDISH
+ui_pause_language_spn	SPANISH
+ui_pause_language_subtitle_text_option	SUBTITLE TEXT
+ui_pause_language_subtitles	SUBTITLES
+ui_pause_language_text	TEXT
+ui_pause_language_text_subt	SUBTITLE TEXT
+ui_pause_language_tu	TURKISH
+ui_pause_language_uk	ENGLISH (UK)
+ui_pause_menu_accessibility	ACCESSIBILITY
+ui_pause_menu_aim	AIM (HOLD)
+ui_pause_menu_aiming	AIMING
+ui_pause_menu_aimside	PREVIOUS AIM SIDE
+ui_pause_menu_apply	APPLY
+ui_pause_menu_assign_key	Press new key to assign {action_name}.
+ui_pause_menu_audio	AUDIO
+ui_pause_menu_autodetection_complete	AUTODETECTION COMPLETE
+ui_pause_menu_autodetection_results	Quality Preset: {QUALITY}\n Render Scale: {SCALE}%\n Estimated FPS: {FPS}+\n Would you like to apply these settings?
+ui_pause_menu_balanced	BALANCED
+ui_pause_menu_bar	BAR
+ui_pause_menu_binoculars	BINOCULARS
+ui_pause_menu_block	SWAP WEP (TAP) SPECIAL (HOLD)
+ui_pause_menu_brake	BRAKE / REVERSE (HOLD)
+ui_pause_menu_brightness_desc	Set your brightness so that the Days Gone logo is barely visible
+ui_pause_menu_camera_focus	CAMERA / SURVIVAL VISION (CLICK)
+ui_pause_menu_camera_focus_bike	CAMERA / FOCUS (AIMING) [R3]
+ui_pause_menu_camerashake	CAMERA SHAKE
+ui_pause_menu_challenge_locked	Only available in Story Mode
+ui_pause_menu_climb_shoulder_swap	CLIMB / SHOULDER SWAP (AIMING)
+ui_pause_menu_clutch	CLUTCH (HOLD)
+ui_pause_menu_controls	CONTROLS
+ui_pause_menu_crouch	CROUCH / SLIDE
+ui_pause_menu_current	CURRENT
+ui_pause_menu_cursor	CURSOR
+ui_pause_menu_cycle_targets	CYCLE TARGETS
+ui_pause_menu_detonator	DETONATOR (WHEN AVAILABLE)
+ui_pause_menu_difficulty_locked	Unavailable at this difficulty
+ui_pause_menu_disabled	DISABLED
+ui_pause_menu_display	DISPLAY
+ui_pause_menu_drift	DRIFT
+ui_pause_menu_fire	FIRE (AIMING) / MELEE
+ui_pause_menu_fire_bike	FIRE (AIMING)
+ui_pause_menu_fire_wpn	FIRE WEAPON
+ui_pause_menu_flashlight	FLASHLIGHT
+ui_pause_menu_frame_rate_limiter	FRAME RATE LIMITER
+ui_pause_menu_fullscreen	FULLSCREEN
+ui_pause_menu_fullscreen_windowed	FULLSCREEN WINDOWED
+ui_pause_menu_game_loaded	GAME LOADED
+ui_pause_menu_game_saved	GAME SAVED
+ui_pause_menu_gamepad	CONTROLLER
+ui_pause_menu_gameplay	GAMEPLAY
+ui_pause_menu_global	GLOBAL
+ui_pause_menu_hdr_not_supported	The selected display does not support HDR
+ui_pause_menu_headlight	HEADLIGHT
+ui_pause_menu_help	HELP
+ui_pause_menu_highest	HIGHEST
+ui_pause_menu_hybrid	SCROLL
+ui_pause_menu_hz	Hz
+ui_pause_menu_ignore_gamepad	IGNORE CONTROLLER
+ui_pause_menu_invalid_save_slot	INVALID SAVE SLOT
+ui_pause_menu_keep_current	KEEP CURRENT SETTINGS
+ui_pause_menu_keep_fps	FPS
+ui_pause_menu_keep_frame	FRAME
+ui_pause_menu_keep_gpu	GPU
+ui_pause_menu_keep_median	MEDIAN
+ui_pause_menu_keep_ms	ms
+ui_pause_menu_key_conflict	Conflicts with: {CONFLICTS}. Continuing will automatically delete the conflicting binding(s).
+ui_pause_menu_keybindings	KEY BINDINGS
+ui_pause_menu_keyboard	KEYBOARD
+ui_pause_menu_language	LANGUAGE
+ui_pause_menu_load_saved_game	LOAD SAVED GAME
+ui_pause_menu_loading	LOADING...
+ui_pause_menu_monitor	MONITOR
+ui_pause_menu_mount_dismount_reload	MOUNT / DISMOUNT (HOLD) / RELOAD
+ui_pause_menu_mouse	MOUSE
+ui_pause_menu_mouse_keyboard	MOUSE & KEYBOARD
+ui_pause_menu_move_sprint	MOVE / SPRINT (CLICK)
+ui_pause_menu_na	N/A
+ui_pause_menu_nitrous	NITROUS (HOLD)
+ui_pause_menu_no_changes	No changes to apply
+ui_pause_menu_no_mission_in_progress	NO MISSION IN PROGRESS
+ui_pause_menu_off	OFF
+ui_pause_menu_on	ON
+ui_pause_menu_on_bike	ON BIKE
+ui_pause_menu_on_foot	ON FOOT
+ui_pause_menu_optimal_settings	DETECTING OPTIMAL SETTINGS
+ui_pause_menu_option_survival_wheel	SURVIVAL WHEEL
+ui_pause_menu_overwrite_save_slot	OVERWRITE SAVE SLOT?
+ui_pause_menu_pause	PAUSE
+ui_pause_menu_playthrough_locked	Locked for this playthrough
+ui_pause_menu_prioritize_performance	PRIORITIZE PERFORMANCE
+ui_pause_menu_prioritize_quality	PRIORITIZE QUALITY
+ui_pause_menu_refresh_rate	REFRESH RATE
+ui_pause_menu_reload	RELOAD
+ui_pause_menu_requires_HCM_on	HIGH CONTRAST MODE must be ON.
+ui_pause_menu_requires_cinematic_playing	Can't edit while cinematics are playing
+ui_pause_menu_requires_speakername_on	SPEAKER NAME must be ON.
+ui_pause_menu_requires_subtitles_on	SUBTITLE TEXT must be ON.
+ui_pause_menu_requires_vsync_off	VSYNC must be OFF.
+ui_pause_menu_requires_vsync_on	VSYNC must be ON.
+ui_pause_menu_resolution	RESOLUTION
+ui_pause_menu_restart_mission	RESTART CHECKPOINT
+ui_pause_menu_restore	RESTORE
+ui_pause_menu_restore_defaults	Are you sure you want to restore the default settings?
+ui_pause_menu_restoredefaults	RESTORE DEFAULTS
+ui_pause_menu_restoredefaults_warning	Are you sure you want to restore the default key bindings?
+ui_pause_menu_roll	ROLL
+ui_pause_menu_save_game	SAVE GAME
+ui_pause_menu_saving	SAVING...
+ui_pause_menu_scalability	GRAPHICS
+ui_pause_menu_settings_locked	Settings locked during cinematics
+ui_pause_menu_show_controls	VIEW CONTROLS<tts>view controls
+ui_pause_menu_six_axis	MOTION SENSOR FUNCTION AIMING
+ui_pause_menu_steer	STEER
+ui_pause_menu_steer_push	STEER / PUSH
+ui_pause_menu_survival_wheel	SURVIVAL WHEEL (HOLD)
+ui_pause_menu_sync_interval	SYNC INTERVAL
+ui_pause_menu_throttle	THROTTLE (HOLD)
+ui_pause_menu_ui	USER INTERFACE
+ui_pause_menu_unbound	UNBOUND
+ui_pause_menu_unlimited	UNLIMITED
+ui_pause_menu_use_health	HEAL (HOLD)
+ui_pause_menu_vsync	VSYNC
+ui_pause_menu_weapon_preview	WEAPON SELECTION UI
+ui_pause_menu_wheel	WHEEL
+ui_pause_menu_window_mode	WINDOW MODE
+ui_pause_menu_windowed	WINDOWED
+ui_pause_reset_default	RESET TO DEFAULT
+ui_pause_reverse_cam	BACKUP CAMERA
+ui_pause_warning_easy_difficulty_only	CAN ONLY BE ENABLED IN EASY DIFFICULTY
