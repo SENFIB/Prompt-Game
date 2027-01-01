@@ -460,3 +460,122 @@ A subtitle-only result is not equivalent to a fully dubbed game.
 Your final deliverable must include both Persian text localization and actual Persian dialogue audio wherever technically supported.
 
 Begin by inspecting this GitHub repository and reporting your findings in Persian.
+I want you to perform a comprehensive audit and implement a robust pronunciation correction system for the game's AI dubbing engine.
+
+**Main objective:**
+Eliminate incorrect word pronunciation, unnatural phonetics, incorrect vowel sounds, misplaced stress, and inconsistent pronunciation across all generated dialogue.
+
+This must be a system-level solution, not a collection of isolated word replacements.
+
+### 1. Intelligent Pronunciation Processing
+Implement a dedicated text normalization and pronunciation preprocessing pipeline before sending text to the TTS engine.
+
+The pipeline must:
+- Analyze the linguistic context of every sentence.
+- Detect the language of each segment.
+- Correct pronunciation ambiguities without changing the original meaning.
+- Handle Persian, English, and mixed Persian-English dialogue.
+- Correct incorrect transliteration and phonetic interpretation.
+- Preserve natural conversational pronunciation.
+
+### 2. Persian and Finglish Pronunciation
+Pay special attention to Persian pronunciation and Latin-script Persian (Finglish).
+
+For example:
+- "zendeh ast" must be pronounced naturally as "zende ast" or its appropriate connected Persian pronunciation, not "zandah est".
+- Distinguish between short and long Persian vowels.
+- Handle Ezafe constructions correctly.
+- Recognize Persian grammatical structures.
+- Prevent incorrect vowel insertion or deletion.
+- Handle connected speech and natural word transitions.
+- Prevent English pronunciation rules from being incorrectly applied to Persian transliterations.
+
+Do not assume that every Latin-script word is English.
+
+### 3. Phonetic Intelligence
+Implement context-aware grapheme-to-phoneme conversion (G2P).
+
+The system should:
+- Convert text into accurate phonetic representations.
+- Use language-specific phoneme rules.
+- Detect ambiguous words using surrounding context.
+- Support phoneme-level pronunciation overrides.
+- Handle abbreviations, proper nouns, character names, locations, and fictional terminology.
+- Maintain consistent pronunciation for recurring names throughout the game.
+
+### 4. Pronunciation Dictionary
+Create a persistent, editable pronunciation dictionary.
+
+Each entry should support:
+- Original word.
+- Language.
+- Correct phonetic representation.
+- IPA representation when appropriate.
+- Optional context.
+- Priority level.
+
+The dictionary must support automatic reuse across all dialogue scenes.
+
+### 5. TTS Integration
+Audit the existing TTS integration.
+
+Important requirements:
+- Never assume that correct spelling guarantees correct pronunciation.
+- Use phonetic input or SSML when supported by the selected TTS engine.
+- Apply language-specific pronunciation settings.
+- Avoid sending raw Finglish text directly to an English-language pronunciation engine.
+- Preserve the original dialogue text separately from the pronunciation-transformed text.
+- Do not alter dialogue meaning, emotional tone, timing, or character identity.
+
+### 6. Automatic Quality Assurance
+Implement a pronunciation validation layer.
+
+It should:
+- Identify potentially mispronounced words.
+- Detect inconsistent pronunciation of repeated words.
+- Flag uncertain phonetic conversions.
+- Compare generated speech against the intended pronunciation where practical.
+- Allow problematic words to be corrected and regenerated without regenerating the entire scene.
+
+### 7. Performance
+The solution must be lightweight and optimized for real-time or near-real-time dubbing.
+
+Avoid unnecessary API calls, excessive processing, and expensive external dependencies.
+
+Cache pronunciation results and reuse them whenever possible.
+
+### 8. Testing
+Create automated tests covering:
+- Persian words and sentences.
+- Finglish sentences.
+- Persian-English mixed dialogue.
+- Short and long vowels.
+- Ezafe constructions.
+- Connected speech.
+- Character names and proper nouns.
+- Repeated words across multiple scenes.
+- Ambiguous words with different pronunciations.
+
+Include regression tests for every pronunciation bug discovered.
+
+### 9. Important Implementation Rules
+- First inspect the existing architecture and identify the actual source of pronunciation errors.
+- Do not replace the existing TTS engine unless technically necessary.
+- Do not introduce fake pronunciation corrections.
+- Do not silently change dialogue text.
+- Preserve all existing dubbing features.
+- Do not claim success based only on successful compilation or unit tests.
+- Verify actual generated audio whenever possible.
+- Document limitations of the selected TTS engine.
+
+### Final Deliverables
+Provide:
+1. Root-cause analysis.
+2. Implemented pronunciation preprocessing pipeline.
+3. Persistent pronunciation dictionary.
+4. TTS integration improvements.
+5. Automated pronunciation tests.
+6. Before-and-after audio comparisons for representative examples.
+7. A clear report of remaining limitations.
+
+**The ultimate goal is natural, accurate, human-like dialogue pronunciation, especially for Persian and Finglish, across the entire game dubbing system.**
