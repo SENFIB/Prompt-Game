@@ -1,0 +1,50 @@
+{
+  "_توضیح": "جدول انتخاب صدای شخصیت‌ها (قالب). برای هر شخصیت یک موتور+صدای ثابت تعیین می‌شود تا هویت صوتی در کل بازی ثابت بماند. صدای زن هرگز با تغییر زیربمی صدای مرد ساخته نمی‌شود.",
+  "_معماری_پیشنهادی": "ترکیبی: کلونینگ OmniVoice از صدای اصلی انگلیسی برای بازیگری/احساس + voice-design برای سن/جنس شخصیت‌های بدون رفرنس + F5-TTS فارسی به‌عنوان موتور دوم کلونینگ + Piper (Mana/gyro) پشتیبان آفلاین + Edge فقط اگر کاربر سرویس ابری را بپذیرد.",
+  "characters": {
+    "radio_dispatch_male_young": {
+      "engine": "omnivoice-clone",
+      "voice_or_model": "k2-fsa/OmniVoice",
+      "reference": "references/en_dispatch_line.wav",
+      "ref_text": "متن انگلیسی فایل مرجع",
+      "speed": 1.0,
+      "notes": "مرد جوان بی‌سیم؛ رفرنس از خط اصلی انگلیسی همان شخصیت"
+    },
+    "radio_dispatch_female_young": {
+      "engine": "omnivoice-design",
+      "instruct": "female, young adult",
+      "alternative": "edge fa-IR-DilaraNeural (زن واقعی، ابری)",
+      "notes": "زن جوان دیسپچر؛ بدون رفرنس با طراحی صدا"
+    },
+    "officer_male_old": {
+      "engine": "omnivoice-design",
+      "instruct": "male, elderly, low pitch",
+      "notes": "مرد مسن فرمانده"
+    },
+    "suspect_male_young": {
+      "engine": "omnivoice-clone",
+      "reference": "references/en_suspect_line.wav",
+      "notes": "مظنون مرد جوان؛ اضطراب از رفرنس انگلیسی"
+    },
+    "narrator_male": {
+      "engine": "piper",
+      "voice_or_model": "fa_IR-mana-medium.onnx",
+      "notes": "راوی/خطوط خنثی؛ آفلاین و سریع"
+    },
+    "backup_male_calm": {
+      "engine": "piper",
+      "voice_or_model": "fa_IR-gyro-medium.onnx",
+      "notes": "مرد آرام پشتیبان"
+    },
+    "female_backup_local": {
+      "engine": "sherpa",
+      "voice_or_model": "vits-piper-fa-haaniye_low (زن واقعی، CC-0، کیفیت پایین)",
+      "notes": "تنها صدای زن محلی رایگان فعلی؛ در صورت نبود OmniVoice/Edge"
+    }
+  },
+  "emotion_policy": {
+    "_توضیح": "احساس واقعی فقط از کلونینگ روی رفرنس احساسی (صدای اصلی انگلیسی) می‌آید. نقطه‌گذاری و سرعت فقط تقویت‌کننده‌اند و جای بازیگری را نمی‌گیرند. تغییر زیربمی به‌عنوان «ساخت صدای زن/احساس» ممنوع است.",
+    "کلونینگ_از_انگلیسی": "رفرنس ۳-۱۰ ثانیه از همان خط انگلیسی + متن فارسی؛ کنترل با گوش الزامی",
+    "طراحی_صدا": "instruct جنس/سن/زیربمی (OmniVoice) — برای فارسی پایداری آن باید با نمونه واقعی سنجیده شود"
+  }
+}

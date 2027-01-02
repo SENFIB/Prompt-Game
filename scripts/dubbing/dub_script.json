@@ -1,0 +1,5826 @@
+[
+  {
+    "wave_id": "962351",
+    "text_id": 788237,
+    "en": "Welcome Cadet",
+    "fa": "خوش اومدی کارآموز!",
+    "gender": "M",
+    "f0_orig": 197,
+    "target_duration_s": 0.773,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962381",
+    "text_id": 788267,
+    "en": "Command out.",
+    "fa": "مرکز تمام.",
+    "gender": "M",
+    "f0_orig": 188,
+    "target_duration_s": 0.791,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922262",
+    "text_id": 788194,
+    "en": "HudsenTech",
+    "fa": "هادسون تک",
+    "gender": "M",
+    "f0_orig": 183,
+    "target_duration_s": 0.903,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922455",
+    "text_id": 644542,
+    "en": "Confirmed, move in",
+    "fa": "تأیید، وارد شو.",
+    "gender": "F",
+    "f0_orig": 234,
+    "target_duration_s": 1.049,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818895",
+    "text_id": 644485,
+    "en": "Standing down.. Over to you.",
+    "fa": "عقب‌نشینی می‌کنم، تمام.",
+    "gender": "M",
+    "f0_orig": 181,
+    "target_duration_s": 1.289,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922505",
+    "text_id": 644556,
+    "en": "Confirmed, status?",
+    "fa": "تأیید، وضعیت چیه؟",
+    "gender": "F",
+    "f0_orig": 242,
+    "target_duration_s": 1.312,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818911",
+    "text_id": 644563,
+    "en": "Requesting pursuit assistance",
+    "fa": "درخواست کمک تعقیب می‌دم.",
+    "gender": "F",
+    "f0_orig": 238,
+    "target_duration_s": 1.391,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "921007",
+    "text_id": 708039,
+    "en": "In Pursuit of a Red Lamborghini",
+    "fa": "در تعقیب یه لامبورگینی قرمز!",
+    "gender": "M",
+    "f0_orig": 194,
+    "target_duration_s": 1.453,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818743",
+    "text_id": 708025,
+    "en": "In Pursuit of a Yellow Lamborghini",
+    "fa": "در تعقیب یه لامبورگینی زرد!",
+    "gender": "M",
+    "f0_orig": 130,
+    "target_duration_s": 1.458,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_epic",
+    "reference_file": "samples/03_medghalchi_epic.wav"
+  },
+  {
+    "wave_id": "922234",
+    "text_id": 788168,
+    "en": "Introducing \"The Shredder\"",
+    "fa": "معرفی شردر",
+    "gender": "M",
+    "f0_orig": 180,
+    "target_duration_s": 1.516,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922256",
+    "text_id": 788204,
+    "en": "Introducing \"The Shredder\"",
+    "fa": "معرفی شردر",
+    "gender": "M",
+    "f0_orig": 173,
+    "target_duration_s": 1.577,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962332",
+    "text_id": 788192,
+    "en": "Aerial support upgraded.",
+    "fa": "پشتیبانی هوایی ارتقا پیدا کرد.",
+    "gender": "F",
+    "f0_orig": 239,
+    "target_duration_s": 1.583,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962269",
+    "text_id": 703264,
+    "en": "All units in pursuit of a Bugatti Veyron ",
+    "fa": "همه واحدها در تعقیب یه بوگاتی ویرون!",
+    "gender": "F",
+    "f0_orig": 279,
+    "target_duration_s": 1.69,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962323",
+    "text_id": 788183,
+    "en": "Rolling out across the department.",
+    "fa": "در حال استقرار در سراسر دپارتمان.",
+    "gender": "F",
+    "f0_orig": 262,
+    "target_duration_s": 1.69,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962367",
+    "text_id": 788253,
+    "en": "Stay close and stay sharp.",
+    "fa": "نزدیک بمون و تیز و دقیق باش.",
+    "gender": "F",
+    "f0_orig": 264,
+    "target_duration_s": 1.735,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962308",
+    "text_id": 703310,
+    "en": "All units in pursuit of a Pagani  Zonda Cinque ",
+    "fa": "همه واحدها در تعقیب یه پاگانی زوندا چینکوئه!",
+    "gender": "F",
+    "f0_orig": 279,
+    "target_duration_s": 1.787,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922454",
+    "text_id": 644554,
+    "en": "Interceptor move in to investigate.",
+    "fa": "ویژه، برای بررسی وارد شو.",
+    "gender": "F",
+    "f0_orig": 230,
+    "target_duration_s": 1.802,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962322",
+    "text_id": 788182,
+    "en": "SCPD Pursuit Bulletin",
+    "fa": "بولتن تعقیب اس‌سی‌پی‌دی",
+    "gender": "F",
+    "f0_orig": 292,
+    "target_duration_s": 1.883,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818960",
+    "text_id": 644508,
+    "en": "Confirmed central, closing on the suspect.. Wait…",
+    "fa": "تأیید مرکز، دارم به مظنون نزدیک می‌شم... صبر کن...",
+    "gender": "F",
+    "f0_orig": 217,
+    "target_duration_s": 1.905,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "921908",
+    "text_id": 732350,
+    "en": "Suspect is fighting back. I'm taking damage",
+    "fa": "مظنون داره مقاومت می‌کنه. دارم آسیب می‌بینم.",
+    "gender": "F",
+    "f0_orig": 202,
+    "target_duration_s": 1.964,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "785588",
+    "text_id": 750406,
+    "en": "Interceptor unit on scene.  Stand down",
+    "fa": "واحد ویژه سر صحنه رسید. عقب بکش.",
+    "gender": "F",
+    "f0_orig": 231,
+    "target_duration_s": 1.979,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "921549",
+    "text_id": 788235,
+    "en": "Interceptor unit is on-scene - I'm standing down.",
+    "fa": "واحد ویژه سر صحنه‌ست، من عقب‌نشینی می‌کنم.",
+    "gender": "M",
+    "f0_orig": 151,
+    "target_duration_s": 2.026,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "922237",
+    "text_id": 788171,
+    "en": "Deployed in less than 5 seconds.",
+    "fa": "در کمتر از پنج ثانیه مستقر می‌شه.",
+    "gender": "M",
+    "f0_orig": 184,
+    "target_duration_s": 2.065,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818892",
+    "text_id": 644486,
+    "en": "In pursuit of a Dodge Charger on Grand Ocean Road.  ",
+    "fa": "در تعقیب یه دوج چارجر توی جاده گرند اوشن هستیم.",
+    "gender": "F",
+    "f0_orig": 218,
+    "target_duration_s": 2.093,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922473",
+    "text_id": 644492,
+    "en": "Confirmed, Interceptor officer is on-route",
+    "fa": "تأیید می‌شه، افسر ویژه در راهه.",
+    "gender": "F",
+    "f0_orig": 211,
+    "target_duration_s": 2.124,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922232",
+    "text_id": 788166,
+    "en": "Engineering the Future of Speed Enforcement",
+    "fa": "مهندسی آینده کنترل سرعت",
+    "gender": "M",
+    "f0_orig": 197,
+    "target_duration_s": 2.124,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922267",
+    "text_id": 788207,
+    "en": "Deployed in less than 5 seconds.",
+    "fa": "در کمتر از پنج ثانیه مستقر می‌شه.",
+    "gender": "M",
+    "f0_orig": 197,
+    "target_duration_s": 2.32,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922447",
+    "text_id": 644488,
+    "en": "Central Confirmed, Let the Interceptor take over. ",
+    "fa": "مرکز کنترل تأیید می‌کنه، بذار ویژه دستش بگیره.",
+    "gender": "F",
+    "f0_orig": 224,
+    "target_duration_s": 2.328,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922242",
+    "text_id": 788176,
+    "en": "Rolling out across the SCPD today",
+    "fa": "امروز در سراسر اس‌سی‌پی‌دی در حال استقرار است.",
+    "gender": "M",
+    "f0_orig": 170,
+    "target_duration_s": 2.377,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "818287",
+    "text_id": 788305,
+    "en": "The Cops have been increasing their use of force.  ",
+    "fa": "پلیس‌ها در حال افزایش استفاده از زورشون هستن.",
+    "gender": "M",
+    "f0_orig": 185,
+    "target_duration_s": 2.388,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922491",
+    "text_id": 644531,
+    "en": "Engaging Interceptor unit - Proceed with Caution.",
+    "fa": "واحد ویژه درگیره، با احتیاط پیش برید.",
+    "gender": "F",
+    "f0_orig": 235,
+    "target_duration_s": 2.391,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818707",
+    "text_id": 788235,
+    "en": "Interceptor unit is on-scene - I'm standing down.",
+    "fa": "واحد ویژه سر صحنه‌ست، من عقب‌نشینی می‌کنم.",
+    "gender": "M",
+    "f0_orig": 173,
+    "target_duration_s": 2.392,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922460",
+    "text_id": 644505,
+    "en": "Report confirmed.  Interceptor Unit is on route.",
+    "fa": "گزارش تأیید شد. واحد ویژه در راهه.",
+    "gender": "F",
+    "f0_orig": 246,
+    "target_duration_s": 2.415,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922248",
+    "text_id": 788195,
+    "en": "Cutting Edge Aftermarket Automotive Technology",
+    "fa": "فناوری پیشرفته بازار قطعات خودرو",
+    "gender": "F",
+    "f0_orig": 217,
+    "target_duration_s": 2.424,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922516",
+    "text_id": 644547,
+    "en": "Confirmed Patrol, Interceptor unit on-route.",
+    "fa": "تأیید، گشت! واحد ویژه در راهه.",
+    "gender": "F",
+    "f0_orig": 211,
+    "target_duration_s": 2.462,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922518",
+    "text_id": 644549,
+    "en": "Use any means necessary to stop him, move in.",
+    "fa": "با هر وسیله‌ای متوقفش کن، حرکت کن!",
+    "gender": "F",
+    "f0_orig": 285,
+    "target_duration_s": 2.475,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962326",
+    "text_id": 788186,
+    "en": "SCPD close the gap on Speed Racers",
+    "fa": "اس‌سی‌پی‌دی فاصله رو با راننده‌های سرعتی کم می‌کنه.",
+    "gender": "F",
+    "f0_orig": 253,
+    "target_duration_s": 2.499,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922456",
+    "text_id": 644544,
+    "en": "Affirmative Patrol, Interceptor assistance on-route.",
+    "fa": "تأیید گشت، کمک ویژه در راهه.",
+    "gender": "F",
+    "f0_orig": 219,
+    "target_duration_s": 2.512,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962329",
+    "text_id": 788189,
+    "en": "SCPD air support unit update",
+    "fa": "به‌روزرسانی واحد پشتیبانی هوایی اس‌سی‌پی‌دی",
+    "gender": "F",
+    "f0_orig": 237,
+    "target_duration_s": 2.519,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818266",
+    "text_id": 788284,
+    "en": "Your car is equipped with a Race spec Nitrous system.  ",
+    "fa": "ماشینت به سیستم نیترو مسابقه‌ای مجهزه.",
+    "gender": "M",
+    "f0_orig": 180,
+    "target_duration_s": 2.536,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818269",
+    "text_id": 788287,
+    "en": "This race has restricted entry requirements.",
+    "fa": "این مسابقه شرایط ورود محدودی داره.",
+    "gender": "M",
+    "f0_orig": 167,
+    "target_duration_s": 2.555,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "962346",
+    "text_id": 788229,
+    "en": "Interceptor assistance is on route to your location",
+    "fa": "کمک ویژه در راه محل شماست.",
+    "gender": "F",
+    "f0_orig": 253,
+    "target_duration_s": 2.575,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922240",
+    "text_id": 788174,
+    "en": "M.D.L.S - The Multiple Device Launching System",
+    "fa": "ام‌دی‌ال‌اس، سیستم پرتاب چند دستگاهی",
+    "gender": "M",
+    "f0_orig": 132,
+    "target_duration_s": 2.579,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "962179",
+    "text_id": 473928,
+    "en": "Suspect is now under arrest. Bring him in for processing.",
+    "fa": "مظنون الان بازداشت شده. ببریدش برای مراحل قانونی.",
+    "gender": "M",
+    "f0_orig": 188,
+    "target_duration_s": 2.585,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922506",
+    "text_id": 644558,
+    "en": "Request confirmed, Interceptor support on-route.",
+    "fa": "درخواست تأیید شد، پشتیبانی ویژه در راهه.",
+    "gender": "F",
+    "f0_orig": 226,
+    "target_duration_s": 2.606,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922492",
+    "text_id": 644560,
+    "en": "Interceptor unit, we need to you move in and take him down.  ",
+    "fa": "واحد ویژه، لازمه وارد بشی و متوقفش کنی.",
+    "gender": "F",
+    "f0_orig": 266,
+    "target_duration_s": 2.621,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818923",
+    "text_id": 644499,
+    "en": "Affirmative, standing down - over to you",
+    "fa": "تأیید، عقب‌نشینی می‌کنم، صحنه دست شماست.",
+    "gender": "M",
+    "f0_orig": 158,
+    "target_duration_s": 2.666,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "922465",
+    "text_id": 644519,
+    "en": "Use the aerial support unit to keep your target from escaping.",
+    "fa": "از واحد پشتیبانی هوایی استفاده کن تا نذاره هدفت فرار کنه.",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 2.671,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818319",
+    "text_id": 824349,
+    "en": "To get started straight away head into the Career. ",
+    "fa": "برای شروع فوری به بخش حرفه‌ای برو.",
+    "gender": "M",
+    "f0_orig": 190,
+    "target_duration_s": 2.684,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922928",
+    "text_id": 752111,
+    "en": "All units, we have an emergency call on Three Points Road",
+    "fa": "همه واحدها، یه تماس اضطراری روی جاده تری پوینتس داریم.",
+    "gender": "F",
+    "f0_orig": 277,
+    "target_duration_s": 2.688,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818288",
+    "text_id": 788306,
+    "en": "To combat this we have fitted your car with a Jammer.  ",
+    "fa": "برای مقابله با این، ماشینت رو به یه پارازیت مجهز کردیم.",
+    "gender": "M",
+    "f0_orig": 173,
+    "target_duration_s": 2.69,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "921547",
+    "text_id": 788230,
+    "en": "Affirmative command, Interceptor unit is on-scene - I'm standing down.",
+    "fa": "تأیید فرماندهی، واحد ویژه سر صحنه‌ست، من عقب‌نشینی می‌کنم.",
+    "gender": "M",
+    "f0_orig": 149,
+    "target_duration_s": 2.764,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_drama",
+    "reference_file": "samples/04_yakideh_drama.wav"
+  },
+  {
+    "wave_id": "921644",
+    "text_id": 644541,
+    "en": "Suspect is ignoring any attempt at contact, moving in for a PIT manoeuvre.",
+    "fa": "مظنون به هیچ تلاشی برای تماس جواب نمی‌ده، با مانور پی‌آی‌تی وارد می‌شیم.",
+    "gender": "F",
+    "f0_orig": 219,
+    "target_duration_s": 2.829,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962383",
+    "text_id": 788269,
+    "en": "You have been granted use of the new EMP system.",
+    "fa": "استفاده از سیستم جدید ای‌ام‌پی بهت داده شده.",
+    "gender": "F",
+    "f0_orig": 226,
+    "target_duration_s": 2.841,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922488",
+    "text_id": 644529,
+    "en": "Stolen Porsche 918 Spyder spotted on Boulder Road",
+    "fa": "یه پورشه نهصد و هجده اسپایدر دزدیده‌شده توی جاده بولدر دیده شد.",
+    "gender": "F",
+    "f0_orig": 219,
+    "target_duration_s": 2.882,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922241",
+    "text_id": 788175,
+    "en": "Double your stopping power – Deploy 2 Shredders at once.",
+    "fa": "قدرت توقفت رو دو برابر کن، دو تا شردر رو هم‌زمان پرتاب کن.",
+    "gender": "M",
+    "f0_orig": 138,
+    "target_duration_s": 2.904,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "922895",
+    "text_id": 752042,
+    "en": "All units, we have a high priority situation on Grand Ocean Road",
+    "fa": "همه واحدها، ما یه وضعیت با اولویت بالا توی جاده گرند اوشن داریم.",
+    "gender": "F",
+    "f0_orig": 263,
+    "target_duration_s": 2.912,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818263",
+    "text_id": 788281,
+    "en": "Entry in the 'Roadsters Reborn' Race Event is confirmed.",
+    "fa": "ورود به رویداد مسابقه رودسترهای دوباره متولدشده تأیید شد.",
+    "gender": "M",
+    "f0_orig": 198,
+    "target_duration_s": 2.919,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922238",
+    "text_id": 788172,
+    "en": "Now equipped on all SCPD Interceptor Units.",
+    "fa": "حالا روی همه واحدهای ویژه اس‌سی‌پی‌دی نصب شده.",
+    "gender": "M",
+    "f0_orig": 182,
+    "target_duration_s": 2.921,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922503",
+    "text_id": 644570,
+    "en": "you are given all access and support in this pursuit.  Good Luck.",
+    "fa": "در این تعقیب دسترسی و پشتیبانی کامل بهت داده شده. موفق باشی.",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 2.941,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "921664",
+    "text_id": 644555,
+    "en": "In Pursuit of a Chevrolet Corvette ZR1 on Fairview Road",
+    "fa": "در تعقیب یه شورولت کوروت زد‌آر یک توی جاده فیرویو هستیم.",
+    "gender": "M",
+    "f0_orig": 189,
+    "target_duration_s": 2.964,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818270",
+    "text_id": 788288,
+    "en": "You can choose any of the available cars to drive in the race.  ",
+    "fa": "می‌تونی هر کدوم از ماشین‌های موجود رو برای مسابقه انتخاب کنی.",
+    "gender": "F",
+    "f0_orig": 205,
+    "target_duration_s": 2.965,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818267",
+    "text_id": 788285,
+    "en": "Use this system to gain a rapid acceleration increase. ",
+    "fa": "از این سیستم برای افزایش سریع شتاب استفاده کن.",
+    "gender": "F",
+    "f0_orig": 202,
+    "target_duration_s": 2.992,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922451",
+    "text_id": 644512,
+    "en": "Suspect known to be in possession of customized jammer equipment.",
+    "fa": "مظنون تجهیزات ویژه اخلال در ارتباطات داره.",
+    "gender": "F",
+    "f0_orig": 237,
+    "target_duration_s": 3.043,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922239",
+    "text_id": 788173,
+    "en": "Announcing the Ultimate Upgrade for your Shredder technology.",
+    "fa": "معرفی ارتقای نهایی فناوری شردر شما.",
+    "gender": "M",
+    "f0_orig": 151,
+    "target_duration_s": 3.055,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "922265",
+    "text_id": 788200,
+    "en": "Trust Barrage for times when you need total discretion.",
+    "fa": "برای وقتی که به احتیاط کامل نیاز داری، به باراژ اعتماد کن.",
+    "gender": "M",
+    "f0_orig": 173,
+    "target_duration_s": 3.118,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922502",
+    "text_id": 644569,
+    "en": "Interceptor agent 212 has gone rogue we need  you to bring him in.",
+    "fa": "مأمور ویژه دویست و دوازده سرکش شده، باید بیاریش و دستگیرش کنی.",
+    "gender": "F",
+    "f0_orig": 243,
+    "target_duration_s": 3.121,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962328",
+    "text_id": 788188,
+    "en": "Roadblocks of the SCPD In Association with PORSCHE ",
+    "fa": "سدهای جاده‌ای اس‌سی‌پی‌دی با همکاری پورشه",
+    "gender": "F",
+    "f0_orig": 220,
+    "target_duration_s": 3.131,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922259",
+    "text_id": 788209,
+    "en": "M.D.L.S - The Multiple Device Launching System",
+    "fa": "ام‌دی‌ال‌اس، سیستم پرتاب چند دستگاهی",
+    "gender": "F",
+    "f0_orig": 201,
+    "target_duration_s": 3.165,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "921548",
+    "text_id": 788233,
+    "en": "Confirmed, Suspect reported fleeing the scene of a robbery at the HudsenTech plant.",
+    "fa": "تأیید، مظنون در حال فرار از صحنه سرقت در کارخانه هادسون‌تک گزارش شده.",
+    "gender": "M",
+    "f0_orig": 163,
+    "target_duration_s": 3.171,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_drama",
+    "reference_file": "samples/04_yakideh_drama.wav"
+  },
+  {
+    "wave_id": "921655",
+    "text_id": 644538,
+    "en": "Suspect is very aggressive and has already disabled one of our patrol cars.",
+    "fa": "مظنون خیلی پرخاشگره و تا الان یکی از ماشین‌های گشت ما رو از کار انداخته.",
+    "gender": "F",
+    "f0_orig": 219,
+    "target_duration_s": 3.171,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818323",
+    "text_id": 824353,
+    "en": "If you see an event message you can play it straight from the wall.",
+    "fa": "اگه پیام رویدادی دیدی می‌تونی مستقیم از روی دیوار بازیش کنی.",
+    "gender": "M",
+    "f0_orig": 193,
+    "target_duration_s": 3.172,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818921",
+    "text_id": 644497,
+    "en": "Central, in pursuit of a suspect vehicle on Cascade Terrace.",
+    "fa": "مرکز کنترل، در تعقیب یه ماشین مظنون توی کاسکید تراس هستیم.",
+    "gender": "M",
+    "f0_orig": 134,
+    "target_duration_s": 3.176,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_epic",
+    "reference_file": "samples/03_medghalchi_epic.wav"
+  },
+  {
+    "wave_id": "818265",
+    "text_id": 788283,
+    "en": "Use your driving skills to out manoeuvre the opposition and take a medal.",
+    "fa": "از مهارت رانندگیت استفاده کن تا حریف رو جا بذاری و مدال بگیری.",
+    "gender": "M",
+    "f0_orig": 176,
+    "target_duration_s": 3.195,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818897",
+    "text_id": 644540,
+    "en": "Central, in pursuit of an Aston Martin One-77 on Coral bay Drive.",
+    "fa": "مرکز کنترل، در تعقیب یه استون مارتین وان هفتاد و هفت توی خیابان کورال بی هستیم.",
+    "gender": "F",
+    "f0_orig": 204,
+    "target_duration_s": 3.211,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922450",
+    "text_id": 644564,
+    "en": "Confirmed patrol, Speed Enforcement Interceptor unit on-route",
+    "fa": "تأیید گشت، واحد ویژه کنترل سرعت در راهه.",
+    "gender": "M",
+    "f0_orig": 185,
+    "target_duration_s": 3.222,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "921546",
+    "text_id": 788228,
+    "en": "Confirmed, Suspect is exceeding all posted limits.  Requesting assistance.",
+    "fa": "تأیید می‌کنم، مظنون خیلی تندتر از حد مجازه و درخواست کمک می‌دم.",
+    "gender": "M",
+    "f0_orig": 145,
+    "target_duration_s": 3.227,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_epic",
+    "reference_file": "samples/03_medghalchi_epic.wav"
+  },
+  {
+    "wave_id": "818896",
+    "text_id": 644484,
+    "en": "Affirmative command, Interceptor unit is on-scene and engaging pursuit. ",
+    "fa": "فرمانده، دریافت شد! ویژه سر صحنه رسیده و تعقیب رو شروع کرده.",
+    "gender": "M",
+    "f0_orig": 190,
+    "target_duration_s": 3.232,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922507",
+    "text_id": 644507,
+    "en": "Officer in pursuit of an Alfa 8C Spider on East Gorge Freeway - report?",
+    "fa": "افسر در تعقیب یه آلفارومئو هشت‌سی اسپایدر توی آزادراه ایست گورج هست. گزارش بده؟",
+    "gender": "F",
+    "f0_orig": 234,
+    "target_duration_s": 3.249,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962348",
+    "text_id": 788232,
+    "en": "Officers in pursuit of a Green Lamborghini on Westbeach freeway",
+    "fa": "افسرها در تعقیب یه لامبورگینی سبز توی آزادراه وست بیچ هستن.",
+    "gender": "F",
+    "f0_orig": 252,
+    "target_duration_s": 3.264,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962389",
+    "text_id": 788275,
+    "en": "When in a Pursuit you can call in one of the Helicopter unit to assist you.  ",
+    "fa": "وقتی در تعقیب هستی می‌تونی یه واحد هلیکوپتر رو برای کمک صدا بزنی.",
+    "gender": "F",
+    "f0_orig": 258,
+    "target_duration_s": 3.276,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818293",
+    "text_id": 788311,
+    "en": "The Cops in Seacrest County continue to increase their presense.",
+    "fa": "پلیس‌ها در شهرستان سی‌کرست همچنان حضورشون رو افزایش می‌دن.",
+    "gender": "M",
+    "f0_orig": 156,
+    "target_duration_s": 3.277,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "921666",
+    "text_id": 644557,
+    "en": "Suspect is driving very aggressively - we've lost 2 Patrol cars already.  Any support available?",
+    "fa": "مظنون خیلی تهاجمی رانندگی می‌کنه، تا الان دو تا ماشین گشت رو از دست دادیم. پشتیبانی‌ای هست؟",
+    "gender": "F",
+    "f0_orig": 217,
+    "target_duration_s": 3.281,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922258",
+    "text_id": 788208,
+    "en": "Announcing the Ultimate Upgrade for your Shredder technology.",
+    "fa": "معرفی ارتقای نهایی فناوری شردر شما.",
+    "gender": "F",
+    "f0_orig": 253,
+    "target_duration_s": 3.282,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922501",
+    "text_id": 644568,
+    "en": "Central to Interceptor Unit 1.  We have a top security mission for you.",
+    "fa": "مرکز کنترل به واحد ویژه یک، یه مأموریت فوق‌امنیتی برات داریم.",
+    "gender": "F",
+    "f0_orig": 217,
+    "target_duration_s": 3.286,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922919",
+    "text_id": 752088,
+    "en": "Central to all units. Officers require assistance on Oakmont Valley",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در دره اوکمونت به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 247,
+    "target_duration_s": 3.333,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818303",
+    "text_id": 788321,
+    "en": "Your Heads Up Display will let you know when the system online.",
+    "fa": "نمایشگر روی داشبوردت وقتی سیستم آنلاینه بهت خبر می‌ده.",
+    "gender": "M",
+    "f0_orig": 184,
+    "target_duration_s": 3.358,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818961",
+    "text_id": 644509,
+    "en": "Suspect has pulled a 180.  He's heading the other way… request assistance",
+    "fa": "مظنون صد و هشتاد درجه چرخید. داره برعکس میاد... درخواست کمک می‌دم.",
+    "gender": "F",
+    "f0_orig": 235,
+    "target_duration_s": 3.36,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922786",
+    "text_id": 732992,
+    "en": "Central to all units. Officers require assistance on Bear Hollow",
+    "fa": "مرکز کنترل به همه واحدها، افسرها در بر هالو به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 226,
+    "target_duration_s": 3.405,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922797",
+    "text_id": 752003,
+    "en": "Central to all units. Officers require assistance on Boulder Road",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده بولدر به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 3.406,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922268",
+    "text_id": 788210,
+    "en": "Double your stopping power – Deploy 2 Shredders at once.",
+    "fa": "قدرت توقفت رو دو برابر کن، دو تا شردر رو هم‌زمان پرتاب کن.",
+    "gender": "F",
+    "f0_orig": 210,
+    "target_duration_s": 3.444,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922936",
+    "text_id": 752118,
+    "en": "Central to all units. Officers require assistance on Westbeach Freeway",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه وست بیچ به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 236,
+    "target_duration_s": 3.456,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818715",
+    "text_id": 788228,
+    "en": "Confirmed, Suspect is exceeding all posted limits.  Requesting assistance.",
+    "fa": "تأیید می‌کنم، مظنون خیلی تندتر از حد مجازه و درخواست کمک می‌دم.",
+    "gender": "M",
+    "f0_orig": 147,
+    "target_duration_s": 3.459,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_drama",
+    "reference_file": "samples/04_yakideh_drama.wav"
+  },
+  {
+    "wave_id": "922888",
+    "text_id": 752083,
+    "en": "Central to all units. Officers require assistance on Rockingham Road",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده راکینگهام به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 249,
+    "target_duration_s": 3.461,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922236",
+    "text_id": 788170,
+    "en": "50% wider. 30% longer. No moving parts.",
+    "fa": "پنجاه درصد پهن‌تر. سی درصد بلندتر. بدون هیچ قطعه متحرکی.",
+    "gender": "M",
+    "f0_orig": 182,
+    "target_duration_s": 3.483,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922802",
+    "text_id": 752008,
+    "en": "Central to all units. Officers require assistance on Carson Ridge",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده کارسون ریج به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 235,
+    "target_duration_s": 3.489,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "921656",
+    "text_id": 644491,
+    "en": "Suspect has left the road! Repeat suspect is off-road, requesting assistance",
+    "fa": "مظنون از جاده خارج شد! تکرار می‌کنم: آفرود رفته، درخواست کمک می‌دم!",
+    "gender": "F",
+    "f0_orig": 216,
+    "target_duration_s": 3.496,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 1.0,
+        "confidence_authority": 0.5,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962325",
+    "text_id": 788185,
+    "en": "Roadblocks of the SCPD In Association with FORD ",
+    "fa": "سدهای جاده‌ای اس‌سی‌پی‌دی با همکاری فورد",
+    "gender": "F",
+    "f0_orig": 250,
+    "target_duration_s": 3.498,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922449",
+    "text_id": 644483,
+    "en": "Interceptor assistance is command approved and on route to your location.",
+    "fa": "کمک ویژه از فرماندهی تأیید شد و در راه شماست.",
+    "gender": "F",
+    "f0_orig": 265,
+    "target_duration_s": 3.514,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962349",
+    "text_id": 788234,
+    "en": "Affirmative officer - Interceptor assistance is on route to your location",
+    "fa": "تأیید افسر، کمک ویژه در راه محل شماست.",
+    "gender": "M",
+    "f0_orig": 194,
+    "target_duration_s": 3.532,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922912",
+    "text_id": 752098,
+    "en": "Central to all units. Officers require assistance on South Face Drive",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در خیابان ساوت فیس به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 246,
+    "target_duration_s": 3.537,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962331",
+    "text_id": 788191,
+    "en": "Time on Station increased to support multiple spike strip drops.",
+    "fa": "زمان حضور در منطقه افزایش پیدا کرده تا از چندین نوار میخ‌دار پشتیبانی کنه.",
+    "gender": "F",
+    "f0_orig": 229,
+    "target_duration_s": 3.566,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922470",
+    "text_id": 644490,
+    "en": "Officers in pursuit of a Subaru Impreza on South Face Drive",
+    "fa": "مأمورا در تعقیب یه سوبارو ایمپرزا تو خیابون ساوت فیس هستن.",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 3.568,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922255",
+    "text_id": 788198,
+    "en": "Introducing “Barrage” our Most Powerful Jamming device yet.",
+    "fa": "معرفی باراژ، قدرتمندترین دستگاه پارازیت ما تا امروز.",
+    "gender": "M",
+    "f0_orig": 187,
+    "target_duration_s": 3.614,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922806",
+    "text_id": 752018,
+    "en": "Central to all units. Officers require assistance on Coral Bay Drive",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در خیابان کورال بی به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 247,
+    "target_duration_s": 3.62,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922493",
+    "text_id": 644561,
+    "en": "Use extreme caution, this is one of SCPDs most wanted suspects.",
+    "fa": "با نهایت احتیاط پیش برید، این مظنون از خطرناک‌ترین فراری‌های اس‌سی‌پی‌دی‌ه.",
+    "gender": "F",
+    "f0_orig": 260,
+    "target_duration_s": 3.621,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922930",
+    "text_id": 752028,
+    "en": "Central to all units. Officers require assistance on East Gorge Freeway",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه ایست گورج به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 242,
+    "target_duration_s": 3.641,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818296",
+    "text_id": 788314,
+    "en": "The system requires an active lock on to correctly track the target. ",
+    "fa": "سیستم برای ردیابی درست هدف به قفل فعال نیاز داره.",
+    "gender": "F",
+    "f0_orig": 202,
+    "target_duration_s": 3.658,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818893",
+    "text_id": 644487,
+    "en": "Measuring speeds in excess of 150mph, nothing is slowing this guy down.",
+    "fa": "سرعتش از صد و پنجاه مایل بیشتره، هیچ‌چی نمی‌تونه آرومش کنه!",
+    "gender": "F",
+    "f0_orig": 201,
+    "target_duration_s": 3.664,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962320",
+    "text_id": 644481,
+    "en": "Officers in pursuit of a Mazda RX 8 heading South on Three Points Road",
+    "fa": "مأمورا! در تعقیب یه مزدا آر ایکس هشت هستیم، به سمت جنوب جاده سه‌نقطه.",
+    "gender": "F",
+    "f0_orig": 270,
+    "target_duration_s": 3.665,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922881",
+    "text_id": 752078,
+    "en": "Central to all units. Officers require assistance on Mystic Lake Road",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده میستیک لیک به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 238,
+    "target_duration_s": 3.716,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922861",
+    "text_id": 752063,
+    "en": "Central to all units. Officers require assistance on Lost Horse Road",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده لاست هورس به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 223,
+    "target_duration_s": 3.747,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962373",
+    "text_id": 788259,
+    "en": "For this next mission command has approved the use of local Road Block units.  ",
+    "fa": "برای مأموریت بعدی، فرماندهی استفاده از واحدهای محلی سد جاده رو تأیید کرده.",
+    "gender": "F",
+    "f0_orig": 208,
+    "target_duration_s": 3.763,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922486",
+    "text_id": 644521,
+    "en": "Caution advised, suspect identified as escaped convict 212.",
+    "fa": "احتیاط کنید، مظنون محکوم فراری دویست و دوازده شناخته شده.",
+    "gender": "F",
+    "f0_orig": 252,
+    "target_duration_s": 3.782,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "569761",
+    "text_id": 644500,
+    "en": "Interceptor unit, command have approved Spike Strips for immediate use.  Take him down.",
+    "fa": "واحد ویژه، فرماندهی نوارهای میخ‌دار رو برای استفاده فوری تأیید کرده. متوقفش کن!",
+    "gender": "F",
+    "f0_orig": 268,
+    "target_duration_s": 3.789,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "921653",
+    "text_id": 644537,
+    "en": "We are on Fairview Road and in pursuit of a Dodge Viper SRT10 ACR.",
+    "fa": "ما توی جاده فیرویو هستیم و در تعقیب یه دوج وایپر اس‌آر‌تی ده هستیم.",
+    "gender": "F",
+    "f0_orig": 218,
+    "target_duration_s": 3.8,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922845",
+    "text_id": 752048,
+    "en": "Central to all units. Officers require assistance on Hope Canyon Freeway",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در آزادراه هوپ کنیون به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 238,
+    "target_duration_s": 3.857,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962377",
+    "text_id": 788263,
+    "en": "Activating the weapon will release a lethal Spiked Strip from the rear of your car.",
+    "fa": "فعال کردن سلاح یه نوار میخ‌دار کشنده رو از عقب ماشینت رها می‌کنه.",
+    "gender": "F",
+    "f0_orig": 233,
+    "target_duration_s": 3.88,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922452",
+    "text_id": 644513,
+    "en": "Command central has approved EMPs for immediate use.  Proceed with Caution.",
+    "fa": "فرماندهی مرکزی استفاده از ای‌ام‌پی رو تأیید کرده. با احتیاط پیش برید.",
+    "gender": "F",
+    "f0_orig": 247,
+    "target_duration_s": 3.881,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818682",
+    "text_id": 644487,
+    "en": "Measuring speeds in excess of 150mph, nothing is slowing this guy down.",
+    "fa": "سرعتش از صد و پنجاه مایل بیشتره، هیچ‌چی نمی‌تونه آرومش کنه!",
+    "gender": "M",
+    "f0_orig": 171,
+    "target_duration_s": 3.912,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922469",
+    "text_id": 644539,
+    "en": "Confirmed Patrol, Interceptor unit on-route. Proceeding with extreme caution.",
+    "fa": "تأیید گشت، واحد ویژه در راهه. با نهایت احتیاط پیش می‌ره.",
+    "gender": "F",
+    "f0_orig": 213,
+    "target_duration_s": 3.923,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922490",
+    "text_id": 644530,
+    "en": "Suspect is believed to be a known street racer and enjoys evading pursuits. ",
+    "fa": "معتقدن مظنون یه راننده خیابونیه که از فرار از تعقیب لذت می‌بره.",
+    "gender": "F",
+    "f0_orig": 259,
+    "target_duration_s": 3.93,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962319",
+    "text_id": 644511,
+    "en": "All Units, BMW M3 on the run heading North on Mystic Lake Road",
+    "fa": "همه واحدها، یه بی‌ام‌و ام سه در حال فراره و به سمت شمال جاده میستیک لیک می‌ره.",
+    "gender": "F",
+    "f0_orig": 232,
+    "target_duration_s": 3.933,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962374",
+    "text_id": 788260,
+    "en": "Calling in the units will setup a Road Block ahead of you and the suspect on the road.  ",
+    "fa": "فراخواندن واحدها یه سد جاده جلوتر از تو و مظنون در جاده راه‌اندازی می‌کنه.",
+    "gender": "F",
+    "f0_orig": 267,
+    "target_duration_s": 3.935,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922820",
+    "text_id": 752038,
+    "en": "Central to all units. Officers require assistance on Fox Lair Pass",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در گذرگاه فاکس لیر به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 246,
+    "target_duration_s": 3.959,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962392",
+    "text_id": 788278,
+    "en": "The units have a limited amount of fuel so use any request wisely.",
+    "fa": "واحدها سوخت محدودی دارن پس از هر درخواست عاقلانه استفاده کن.",
+    "gender": "F",
+    "f0_orig": 232,
+    "target_duration_s": 3.969,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962385",
+    "text_id": 788271,
+    "en": "The system requires an active lock on to correctly track the target. ",
+    "fa": "سیستم برای ردیابی درست هدف به قفل فعال نیاز داره.",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 3.972,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962345",
+    "text_id": 788227,
+    "en": "Officers in pursuit of an Audi TT heading East on Lakeside Avenue",
+    "fa": "افسرها در تعقیب یه آئودی تی‌تی به سمت شرق در خیابان لیک‌ساید هستن.",
+    "gender": "F",
+    "f0_orig": 256,
+    "target_duration_s": 3.974,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922266",
+    "text_id": 788206,
+    "en": "50% wider. 30% longer. No moving parts.",
+    "fa": "پنجاه درصد پهن‌تر. سی درصد بلندتر. بدون هیچ قطعه متحرکی.",
+    "gender": "F",
+    "f0_orig": 245,
+    "target_duration_s": 3.981,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962364",
+    "text_id": 788250,
+    "en": "All Interceptor response cars are fitted with an SCPD Nitrous system.  ",
+    "fa": "همه ماشین‌های واکنش ویژه به سیستم نیترو اس‌سی‌پی‌دی مجهزن.",
+    "gender": "F",
+    "f0_orig": 258,
+    "target_duration_s": 3.993,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962087",
+    "text_id": 473939,
+    "en": "All units - GPS feed just died; Attempting to re-establish Satellite connection",
+    "fa": "همه واحدها، فید جی‌پی‌اس قطع شد؛ داریم سعی می‌کنیم اتصال ماهواره رو دوباره برقرار کنیم.",
+    "gender": "F",
+    "f0_orig": 251,
+    "target_duration_s": 4.002,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922823",
+    "text_id": 752023,
+    "en": "Central to all units. Officers require assistance on Eagle Crest Road",
+    "fa": "فوری! مرکز کنترل به همه واحدها، افسرها در جاده ایگل کرست به کمک نیاز دارن!",
+    "gender": "F",
+    "f0_orig": 242,
+    "target_duration_s": 4.027,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922464",
+    "text_id": 644518,
+    "en": "Engage in pursuit.  Command central has approved SCPD airbourne assistance.",
+    "fa": "درگیر تعقیب بشید. فرماندهی مرکزی پشتیبانی هوایی اس‌سی‌پی‌دی رو تأیید کرده.",
+    "gender": "F",
+    "f0_orig": 230,
+    "target_duration_s": 4.028,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818331",
+    "text_id": 824361,
+    "en": "Purchase new Need for Speed content to expand your Hot Pursuit experience.",
+    "fa": "محتوای جدید نید فور اسپید بخر تا تجربه هات پرسوتت رو گسترش بدی.",
+    "gender": "M",
+    "f0_orig": 193,
+    "target_duration_s": 4.054,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962390",
+    "text_id": 788276,
+    "en": "The Aerial unit will attempt to track the suspect and bring them to a stop with force.  ",
+    "fa": "واحد هوایی سعی می‌کنه مظنون رو ردیابی کنه و با زور متوقفش کنه.",
+    "gender": "F",
+    "f0_orig": 253,
+    "target_duration_s": 4.1,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818115",
+    "text_id": 527103,
+    "en": "Driver.  Pull over and stop the vehicle. Repeat. Pull Over",
+    "fa": "راننده! بزن کنار و ماشین رو متوقف کن. تکرار می‌کنم، بزن کنار و متوقف شو!",
+    "gender": "F",
+    "f0_orig": 258,
+    "target_duration_s": 4.1,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818900",
+    "text_id": 644543,
+    "en": "Central! Suspect has swerved off road and is driving blind.  Requesting pursuit assistance",
+    "fa": "مرکز کنترل! مظنون از جاده منحرف شده و داره بدون کنترل رانندگی می‌کنه، درخواست نیروی کمکی برای تعقیب دارم!",
+    "gender": "F",
+    "f0_orig": 245,
+    "target_duration_s": 4.178,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 1.0,
+        "confidence_authority": 0.5,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962347",
+    "text_id": 788231,
+    "en": "Interceptor, Aerial support is granted for the duration of this pursuit.  Bring him in.",
+    "fa": "ویژه، پشتیبانی هوایی برای مدت این تعقیب تأیید شد. بیارش.",
+    "gender": "F",
+    "f0_orig": 236,
+    "target_duration_s": 4.192,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962324",
+    "text_id": 788184,
+    "en": "Ford Shelby GT500 Interceptor have been introduced to add more muscle to your Road Blocks",
+    "fa": "ویژه‌ها فورد شلبی جی‌تی پانصد معرفی شدن تا به سدهای جاده‌ای قدرت اضافه کنن.",
+    "gender": "F",
+    "f0_orig": 276,
+    "target_duration_s": 4.208,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922517",
+    "text_id": 644548,
+    "en": "Central command has authorised use of all available equipment and resources for this pursuit.",
+    "fa": "فرماندهی مرکزی استفاده از همه تجهیزات و منابع رو برای این تعقیب مجاز کرده.",
+    "gender": "F",
+    "f0_orig": 271,
+    "target_duration_s": 4.224,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922448",
+    "text_id": 644489,
+    "en": "Interceptor 1, this is central: Road Block units are approved for use. Move in.",
+    "fa": "ویژه یک، این مرکز است؛ سد جاده تأیید شده، وارد شو.",
+    "gender": "F",
+    "f0_orig": 236,
+    "target_duration_s": 4.226,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818271",
+    "text_id": 788289,
+    "en": "Some cars are locked at this time and will become available as you increase your Wanted Level.",
+    "fa": "بعضی ماشین‌ها فعلاً قفل هستن و وقتی سطح تحت‌تعقیبت بالا بره در دسترس می‌شن.",
+    "gender": "M",
+    "f0_orig": 182,
+    "target_duration_s": 4.263,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962445",
+    "text_id": 750747,
+    "en": "You begin your career as a Rank 1 - Cadet with limited access to the department. ",
+    "fa": "شغلت رو به‌عنوان درجه یک، کارآموز شروع می‌کنی با دسترسی محدود به دپارتمان.",
+    "gender": "F",
+    "f0_orig": 254,
+    "target_duration_s": 4.314,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818329",
+    "text_id": 824359,
+    "en": "Autolog also makes it easy for you to make new friends with Friend Suggestions.",
+    "fa": "اتولوگ ساخت دوست‌های جدید رو با پیشنهاد دوست هم آسون می‌کنه.",
+    "gender": "M",
+    "f0_orig": 177,
+    "target_duration_s": 4.333,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922468",
+    "text_id": 644536,
+    "en": "Interceptor unit we are receiving an assistance request from local patrol unit, patching them through.",
+    "fa": "واحد ویژه، داریم از واحد گشت محلی درخواست کمک دریافت می‌کنیم، وصلشون می‌کنم.",
+    "gender": "F",
+    "f0_orig": 236,
+    "target_duration_s": 4.345,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962330",
+    "text_id": 788190,
+    "en": "Enhanced detection technology can now track pursuit targets even when using tunnels.",
+    "fa": "فناوری تشخیص پیشرفته حالا می‌تونه اهداف تعقیب رو حتی وقتی از تونل استفاده می‌کنن ردیابی کنه.",
+    "gender": "F",
+    "f0_orig": 236,
+    "target_duration_s": 4.353,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818305",
+    "text_id": 788323,
+    "en": "Your cars are being fitted with the latest speed enhancement – the Turbo system. ",
+    "fa": "ماشین‌هاتون دارن به آخرین تقویت‌کننده سرعت مجهز می‌شن، سیستم توربو.",
+    "gender": "M",
+    "f0_orig": 190,
+    "target_duration_s": 4.438,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962171",
+    "text_id": 473035,
+    "en": "Officer has engaged a suspect vehicle in hot pursuit. Confirm, pursuit engaged.",
+    "fa": "افسر با یه ماشین مظنون درگیر تعقیب شده. تأیید می‌کنم، تعقیب شروع شده.",
+    "gender": "F",
+    "f0_orig": 215,
+    "target_duration_s": 4.439,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922269",
+    "text_id": 788201,
+    "en": "Whatever Supercar you drive, there's always a time you need an extra gear.",
+    "fa": "هر سوپرکاری که برونی، همیشه زمانی هست که به یه دنده اضافه نیاز داشته باشی.",
+    "gender": "F",
+    "f0_orig": 239,
+    "target_duration_s": 4.449,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818909",
+    "text_id": 644562,
+    "en": "Central we are tracking a Bugatti Veyron Grand Sport in excess of 200mph on Mission Beach.",
+    "fa": "مرکز کنترل، داریم یه بوگاتی ویرون گرند اسپورت رو ردیابی می‌کنیم که سرعتی بالای دویست مایل داره، توی میشن بیچ.",
+    "gender": "M",
+    "f0_orig": 154,
+    "target_duration_s": 4.465,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "962372",
+    "text_id": 788258,
+    "en": "As a member of the SCPD you have the full backing of the command centre on every mission.  ",
+    "fa": "به‌عنوان عضو اس‌سی‌پی‌دی، در هر مأموریت پشتیبانی کامل مرکز فرماندهی رو داری.",
+    "gender": "F",
+    "f0_orig": 233,
+    "target_duration_s": 4.59,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962350",
+    "text_id": 788236,
+    "en": "Interceptor, Multiple EMP units were stolen in the raid - proceed with Caution",
+    "fa": "ویژه، چند واحد ای‌ام‌پی در این حمله دزدیده شدن، با احتیاط پیش برو.",
+    "gender": "F",
+    "f0_orig": 265,
+    "target_duration_s": 4.598,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922257",
+    "text_id": 788205,
+    "en": "The 2nd Generation trunk mounted and vehicle deployed Tire Deflation Device.",
+    "fa": "دستگاه بادزدایی لاستیک نسل دوم، نصب‌شده در صندوق و مستقرشده از خودرو.",
+    "gender": "F",
+    "f0_orig": 221,
+    "target_duration_s": 4.631,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962467",
+    "text_id": 644559,
+    "en": "We are monitoring a suspect in a McLaren F1 driving erratically along Oakmont Valley.",
+    "fa": "داریم یه مظنون رو زیر نظر داریم که با مک‌لارن اف‌وان توی اوکمونت ولی خطرناک رانندگی می‌کنه.",
+    "gender": "F",
+    "f0_orig": 265,
+    "target_duration_s": 4.658,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818294",
+    "text_id": 788312,
+    "en": "To fight fire with fire, your car has been fitted with a police spec EMP system.",
+    "fa": "برای مقابله با آتش با آتش، ماشینت به سیستم ای‌ام‌پی مخصوص پلیس مجهز شده.",
+    "gender": "M",
+    "f0_orig": 193,
+    "target_duration_s": 4.661,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962376",
+    "text_id": 788262,
+    "en": "For this next mission your Interceptor vehicle has been fitted with a Spike Strip release mechanism. ",
+    "fa": "برای مأموریت بعدی، ماشین ویژه تو به مکانیزم پرتاب نوار میخ‌دار مجهز شده.",
+    "gender": "F",
+    "f0_orig": 210,
+    "target_duration_s": 4.67,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962366",
+    "text_id": 788252,
+    "en": "If the Suspect gets too far away there will be a limited time to re-engage before the assignment is over.  ",
+    "fa": "اگه مظنون خیلی دور بشه، زمان محدودی برای درگیری دوباره داری قبل از اینکه مأموریت تموم بشه.",
+    "gender": "F",
+    "f0_orig": 282,
+    "target_duration_s": 4.702,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922244",
+    "text_id": 788178,
+    "en": "This unit is taking our existing NNEMP generator technology to the next level.",
+    "fa": "این واحد، فناوری فعلی ژنراتور ان‌ان‌ای‌ام‌پی ما رو به سطح بعدی می‌بره.",
+    "gender": "M",
+    "f0_orig": 170,
+    "target_duration_s": 4.74,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "818299",
+    "text_id": 788317,
+    "en": "Your car has been installed with the latest anti-pursuit technology.  The Spike Strip.",
+    "fa": "ماشینت با آخرین فناوری ضدتعقیب نصب شده. نوار میخ‌دار.",
+    "gender": "M",
+    "f0_orig": 180,
+    "target_duration_s": 4.807,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962333",
+    "text_id": 788193,
+    "en": "Units now feature enhanced fuel and spike strip loadouts to maximize Time on Station.",
+    "fa": "واحدها حالا سوخت و بار نوار میخ‌دار بیشتری دارن تا زمان حضورشون در منطقه به حداکثر برسه.",
+    "gender": "F",
+    "f0_orig": 251,
+    "target_duration_s": 4.817,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818308",
+    "text_id": 824338,
+    "en": "Welcome to Autolog, the connected heart of Need for Speed Hot Pursuit. ",
+    "fa": "به اتولوگ خوش اومدی، قلب متصل بازی نید فور اسپید هات پرسوت.",
+    "gender": "M",
+    "f0_orig": 193,
+    "target_duration_s": 4.911,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818292",
+    "text_id": 788310,
+    "en": "Activating the Jammer takes a lot of juice so you will only have enough for a few uses.",
+    "fa": "فعال کردن پارازیت انرژی زیادی می‌بره پس فقط برای چند بار استفاده کافیه.",
+    "gender": "M",
+    "f0_orig": 162,
+    "target_duration_s": 4.914,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_drama",
+    "reference_file": "samples/04_yakideh_drama.wav"
+  },
+  {
+    "wave_id": "962362",
+    "text_id": 788248,
+    "en": "As an Interceptor you are authorised to use any available force to bring the suspect in.",
+    "fa": "به‌عنوان ویژه مجاز هستی از هر نیروی موجود برای دستگیری مظنون استفاده کنی.",
+    "gender": "F",
+    "f0_orig": 206,
+    "target_duration_s": 4.939,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962391",
+    "text_id": 788277,
+    "en": "The Helicopters are equipped with Spike Strips which they will attempt to drop ahead of any fleeing suspect.",
+    "fa": "هلیکوپترها به نوارهای میخ‌دار مجهزن که سعی می‌کنن جلو هر مظنون فراری بندازن.",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 4.947,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818326",
+    "text_id": 824356,
+    "en": "Everything you do in Hot Pursuit is tracked and continuously compared against your friends. ",
+    "fa": "هر کاری در هات پرسوت می‌کنی ردیابی و دائماً با دوست‌هات مقایسه می‌شه.",
+    "gender": "M",
+    "f0_orig": 193,
+    "target_duration_s": 4.969,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922252",
+    "text_id": 788213,
+    "en": "Years of research in the K Project brings the 3rd generation of mobile NNEMP.",
+    "fa": "سال‌ها تحقیق در پروژه کی، نسل سوم ان‌ان‌ای‌ام‌پی موبایل رو به ارمغان می‌آورد.",
+    "gender": "M",
+    "f0_orig": 180,
+    "target_duration_s": 5.003,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922462",
+    "text_id": 644517,
+    "en": "Suspect sighted on Fox lair pass driving a Ford Shelby GT500 erratically",
+    "fa": "یه مظنون با فورد شلبی جی‌تی پانصد توی گذرگاه فاکس لیر دیده شد که خطرناک رانندگی می‌کنه.",
+    "gender": "F",
+    "f0_orig": 254,
+    "target_duration_s": 5.165,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818290",
+    "text_id": 788308,
+    "en": "While active, this weapon will also show you the position of any local Road Blocks the Cops have setup.",
+    "fa": "وقتی فعاله، این سلاح موقعیت هر سد جاده محلی که پلیس‌ها راه‌اندازی کردن رو هم نشونت می‌ده.",
+    "gender": "M",
+    "f0_orig": 185,
+    "target_duration_s": 5.173,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962352",
+    "text_id": 788238,
+    "en": "You have been accepted into the ranks of the SCPD  - The worlds fastest speed enforcement unit.  ",
+    "fa": "تو به صفوف اس‌سی‌پی‌دی پذیرفته شدی، سریع‌ترین واحد کنترل سرعت دنیا.",
+    "gender": "F",
+    "f0_orig": 234,
+    "target_duration_s": 5.182,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962369",
+    "text_id": 788255,
+    "en": "The more Bounty you are awarded during an active mission, the faster you will progress through the Cop Ranks. ",
+    "fa": "هرچی در یه مأموریت فعال بونتی بیشتری بگیری، سریع‌تر در رتبه‌های پلیس پیشرفت می‌کنی.",
+    "gender": "F",
+    "f0_orig": 241,
+    "target_duration_s": 5.298,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818304",
+    "text_id": 788322,
+    "en": "The Cops are onto us at every level but there is one area where they can't match us.  Speed.",
+    "fa": "پلیس‌ها در هر سطحی روی ما هستن اما یه حوزه هست که نمی‌تونن با ما رقابت کنن. سرعت.",
+    "gender": "M",
+    "f0_orig": 181,
+    "target_duration_s": 5.384,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818295",
+    "text_id": 788313,
+    "en": "The EMP system fires a directed electromagnetic pulse from your car to a target vehicle.",
+    "fa": "سیستم ای‌ام‌پی یه پالس الکترومغناطیسی هدایت‌شده رو از ماشینت به یه خودرو هدف شلیک می‌کنه.",
+    "gender": "F",
+    "f0_orig": 221,
+    "target_duration_s": 5.492,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818307",
+    "text_id": 788325,
+    "en": "The system is very volatile so you can only attempt a limited number of launches during the race, good luck. ",
+    "fa": "سیستم خیلی ناپایداره پس فقط می‌تونی تعداد محدودی پرتاب در مسابقه تلاش کنی، موفق باشی.",
+    "gender": "M",
+    "f0_orig": 172,
+    "target_duration_s": 5.729,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922261",
+    "text_id": 788203,
+    "en": "Recent advancements in our Turbo Drive technology have enabled a two fold increase in power and performance.",
+    "fa": "پیشرفت‌های اخیر در فناوری توربو درایو ما باعث افزایش دو برابری قدرت و عملکرد شده.",
+    "gender": "M",
+    "f0_orig": 188,
+    "target_duration_s": 5.742,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962384",
+    "text_id": 788270,
+    "en": "The EMP system fires a directed electromagnetic pulse from your car to a targeted suspect. ",
+    "fa": "سیستم ای‌ام‌پی یه پالس الکترومغناطیسی هدایت‌شده رو از ماشینت به یه مظنون هدف شلیک می‌کنه.",
+    "gender": "F",
+    "f0_orig": 239,
+    "target_duration_s": 5.869,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922247",
+    "text_id": 788181,
+    "en": "Developed in parallel with the military, new lock on algorithms deliver 75% faster target acquisition.",
+    "fa": "توسعه‌یافته موازی با ارتش، الگوریتم‌های جدید قفل روی هدف، دقت هدف‌گیری رو هفتاد و پنج درصد سریع‌تر می‌کنن.",
+    "gender": "M",
+    "f0_orig": 135,
+    "target_duration_s": 5.921,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "962375",
+    "text_id": 788261,
+    "en": "Any collision with the Road Block will cause the suspect heavy damage and slow them down, giving you an opportunity to move in. ",
+    "fa": "هر برخوردی با سد جاده به مظنون آسیب سنگین می‌زنه و کندش می‌کنه و بهت فرصت می‌ده وارد بشی.",
+    "gender": "F",
+    "f0_orig": 254,
+    "target_duration_s": 5.926,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962363",
+    "text_id": 788249,
+    "en": "Basic Busting procedure is to bring the Suspect to a halt or force the vehicle to stop with excessive damage.",
+    "fa": "روند پایه دستگیری اینه که مظنون رو متوقف کنی یا ماشینش رو با آسیب زیاد مجبور به توقف کنی.",
+    "gender": "F",
+    "f0_orig": 226,
+    "target_duration_s": 5.948,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962388",
+    "text_id": 788274,
+    "en": "You have been granted the highest level of Pursuit Support, command has approved the request for Aerial response units. ",
+    "fa": "بالاترین سطح پشتیبانی تعقیب بهت داده شده، فرماندهی درخواست واحدهای واکنش هوایی رو تأیید کرده.",
+    "gender": "F",
+    "f0_orig": 212,
+    "target_duration_s": 5.979,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818300",
+    "text_id": 788318,
+    "en": "Based on SCPD technology, the system releases a lethal Spiked Strip from the rear of your car.",
+    "fa": "بر اساس فناوری اس‌سی‌پی‌دی، این سیستم یه نوار میخ‌دار کشنده رو از عقب ماشینت رها می‌کنه.",
+    "gender": "M",
+    "f0_orig": 183,
+    "target_duration_s": 5.982,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818330",
+    "text_id": 824360,
+    "en": "Stay connected with Need For Speed and Criterion Games with the latest news updates direct from the team.",
+    "fa": "با آخرین اخبار مستقیم از تیم، با نید فور اسپید و کریتریون گیمز در تماس بمون.",
+    "gender": "M",
+    "f0_orig": 179,
+    "target_duration_s": 6.096,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962386",
+    "text_id": 788272,
+    "en": "Once fired you are required to keep the target car within range and line of sight for the tracking system to engage.",
+    "fa": "وقتی شلیک کردی باید ماشین هدف رو در محدوده و خط دید نگه داری تا سیستم ردیابی درگیر بشه.",
+    "gender": "F",
+    "f0_orig": 265,
+    "target_duration_s": 6.173,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818291",
+    "text_id": 788309,
+    "en": "The effect will only last for a short time.  After this the system will need to re-charge before you can activate it again.",
+    "fa": "اثر فقط مدت کوتاهی دوام می‌آره. بعدش سیستم برای فعال‌سازی دوباره نیاز به شارژ داره.",
+    "gender": "F",
+    "f0_orig": 202,
+    "target_duration_s": 6.225,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962361",
+    "text_id": 788247,
+    "en": "The objective is to bust the suspect in the shortest amount of time, minimising impact on the population of Seacrest County.",
+    "fa": "هدف اینه که مظنون رو در کوتاه‌ترین زمان ممکن دستگیر کنی و اثر روی مردم شهرستان سی‌کرست رو به حداقل برسونی.",
+    "gender": "F",
+    "f0_orig": 233,
+    "target_duration_s": 6.271,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818298",
+    "text_id": 788316,
+    "en": "If a Cop is hit with the EMP their patrol car will be damaged and temorarily disabled. Use the time wisely.",
+    "fa": "اگه پلیسی با ای‌ام‌پی زده بشه، ماشین گشتش آسیب می‌بینه و موقتاً از کار میفته. از زمان عاقلانه استفاده کن.",
+    "gender": "M",
+    "f0_orig": 200,
+    "target_duration_s": 6.414,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818257",
+    "text_id": 750756,
+    "en": "The greatest drivers win the races and outrun the law with style and are classified as Level 20: Most Wanted.  ",
+    "fa": "بهترین راننده‌ها مسابقه‌ها رو می‌برن و با استایل از قانون فرار می‌کنن و به‌عنوان درجه بیست، تحت‌تعقیب‌ترین‌ها شناخته می‌شن.",
+    "gender": "M",
+    "f0_orig": 163,
+    "target_duration_s": 6.489,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "818297",
+    "text_id": 788315,
+    "en": "Once fired you are required to keep the target car within range and line of sight for the tracking system to engage.",
+    "fa": "وقتی شلیک کردی باید ماشین هدف رو در محدوده و خط دید نگه داری تا سیستم ردیابی درگیر بشه.",
+    "gender": "M",
+    "f0_orig": 158,
+    "target_duration_s": 6.499,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "922253",
+    "text_id": 788215,
+    "en": "Developed in parallel with the military, new lock on algorithms deliver 75% faster target acquisition.",
+    "fa": "توسعه‌یافته موازی با ارتش، الگوریتم‌های جدید قفل روی هدف، دقت هدف‌گیری رو هفتاد و پنج درصد سریع‌تر می‌کنن.",
+    "gender": "F",
+    "f0_orig": 213,
+    "target_duration_s": 6.532,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962378",
+    "text_id": 788264,
+    "en": "If the suspect drives over the strip they will be damaged and temporarily immobilised.  Use the moment well and move in for the Bust.",
+    "fa": "اگه مظنون از روی نوار رد بشه آسیب می‌بینه و موقتاً از حرکت میفته. از لحظه خوب استفاده کن و برای دستگیری وارد شو.",
+    "gender": "F",
+    "f0_orig": 267,
+    "target_duration_s": 6.582,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962370",
+    "text_id": 788256,
+    "en": "With each promotion you will be granted further access into the SCPD meaning access to new vehicles, equipment and missions.",
+    "fa": "با هر ارتقا، دسترسی بیشتری به اس‌سی‌پی‌دی پیدا می‌کنی، یعنی دسترسی به ماشین‌ها، تجهیزات و مأموریت‌های جدید.",
+    "gender": "F",
+    "f0_orig": 240,
+    "target_duration_s": 6.697,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962327",
+    "text_id": 788187,
+    "en": "Delivering the Most Effective and Most Expensive obstructions. Porsche Cayenne Turbos now deployed to add Spice to your Road Block",
+    "fa": "مؤثرترین و گران‌ترین موانع رو تحویل می‌ده. پورشه کاین توربوها حالا مستقر شدن تا به سد جاده‌ای چاشنی اضافه کنن.",
+    "gender": "F",
+    "f0_orig": 244,
+    "target_duration_s": 6.838,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818314",
+    "text_id": 824344,
+    "en": "Head into Seacrest County to earn Bounty and progress your career as either a Cop or a Racer in solo events.",
+    "fa": "به شهرستان سی‌کرست برو تا بونتی به دست بیاری و حرفه‌ات رو به‌عنوان پلیس یا راننده در رویدادهای تکی پیشرفت بدی.",
+    "gender": "M",
+    "f0_orig": 198,
+    "target_duration_s": 6.888,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962387",
+    "text_id": 788273,
+    "en": "If a suspect is hit with the EMP all of their systems will be scrambled and disabled.  Fire from a distance then move in for the bust.",
+    "fa": "اگه مظنونی با ای‌ام‌پی زده بشه، همه سیستم‌هاش مختل و از کار افتاده می‌شن. از فاصله شلیک کن و بعد برای دستگیری وارد شو.",
+    "gender": "F",
+    "f0_orig": 267,
+    "target_duration_s": 6.927,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "962365",
+    "text_id": 788251,
+    "en": "Use this system to give your vehicle a short burst of acceleration enabling you to close the gap or impact the suspect with more force.",
+    "fa": "از این سیستم برای یه جهش کوتاه سرعت استفاده کن تا فاصله رو کم کنی یا با نیروی بیشتری به مظنون بزنی.",
+    "gender": "F",
+    "f0_orig": 270,
+    "target_duration_s": 6.945,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818258",
+    "text_id": 750757,
+    "en": "Your daily activity is measured as bounty.  The harder, faster and more dangerously you drive the more Bounty you will earn.",
+    "fa": "فعالیت روزانه‌ات با بونتی سنجیده می‌شه. هرچی سخت‌تر، سریع‌تر و خطرناک‌تر برونی، بونتی بیشتری می‌گیری.",
+    "gender": "M",
+    "f0_orig": 196,
+    "target_duration_s": 6.982,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818327",
+    "text_id": 824357,
+    "en": "Set a new Personal Best and Autolog will alert your friends, putting your performance directly into their game.",
+    "fa": "یه رکورد شخصی جدید بذار و اتولوگ به دوست‌هات هشدار می‌ده و عملکردت رو مستقیم در بازیشون قرار می‌ده.",
+    "gender": "M",
+    "f0_orig": 182,
+    "target_duration_s": 6.99,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818289",
+    "text_id": 788307,
+    "en": "When in a Pursuit you can activate this device to disable the Communications and weapons of all Cops for a limited time.",
+    "fa": "وقتی در تعقیبی می‌تونی این دستگاه رو فعال کنی تا ارتباطات و سلاح‌های همه پلیس‌ها رو برای مدت محدودی از کار بندازه.",
+    "gender": "F",
+    "f0_orig": 223,
+    "target_duration_s": 7.127,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922243",
+    "text_id": 788177,
+    "en": "Using an explosively pumped flux compression generator to fire a Military grade electro-magnetic blast 2 times faster than currently deployed technology.",
+    "fa": "با استفاده از ژنراتور شار فشرده انفجاری، یه انفجار الکترومغناطیسی نظامی رو دو برابر سریع‌تر از فناوری فعلی شلیک می‌کنه.",
+    "gender": "M",
+    "f0_orig": 164,
+    "target_duration_s": 7.212,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "962368",
+    "text_id": 788254,
+    "en": "Your career within the SCPD will be measured on your performance in the field.  All of your actions are monitored and recorded in the system as Bounty.  ",
+    "fa": "حرفه تو در اس‌سی‌پی‌دی با عملکردت در میدان سنجیده می‌شه. همه اعمالت در سیستم به‌عنوان بونتی ثبت و مانیتور می‌شن.",
+    "gender": "F",
+    "f0_orig": 270,
+    "target_duration_s": 7.269,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922246",
+    "text_id": 788180,
+    "en": "Delivering 100x more electrical impact than a lightning strike this generator provides the ultimate electromagnetic stopping force.",
+    "fa": "با تحویل صد برابر اثر الکتریکی بیشتر از برخورد صاعقه، این ژنراتور نهایت نیروی توقف الکترومغناطیسی رو فراهم می‌کنه.",
+    "gender": "M",
+    "f0_orig": 147,
+    "target_duration_s": 7.271,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "818306",
+    "text_id": 788324,
+    "en": "Activate the Turbo and within seconds the system will engage and give your car a rocket powered kick of acceleration and speed.",
+    "fa": "توربو رو فعال کن و در عرض چند ثانیه سیستم درگیر می‌شه و به ماشینت یه جهش موشکی در شتاب و سرعت می‌ده.",
+    "gender": "M",
+    "f0_orig": 175,
+    "target_duration_s": 7.313,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "962446",
+    "text_id": 750748,
+    "en": "The pinnacle of the speed enforcement unit are the Rank 20 - Ultimate Enforcers with access to any vehicle or pursuit resource required. ",
+    "fa": "قله واحد کنترل سرعت، درجه بیست، فاینال اینفورسرها هستن با دسترسی به هر ماشین و منبع تعقیبی.",
+    "gender": "F",
+    "f0_orig": 255,
+    "target_duration_s": 7.484,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922263",
+    "text_id": 788214,
+    "en": "Delivering 100x more electrical impact than a lightning strike this generator provides the ultimate electromagnetic stopping force.",
+    "fa": "با تحویل صد برابر اثر الکتریکی بیشتر از برخورد صاعقه، این ژنراتور نهایت نیروی توقف الکترومغناطیسی رو فراهم می‌کنه.",
+    "gender": "F",
+    "f0_orig": 230,
+    "target_duration_s": 7.49,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818301",
+    "text_id": 788319,
+    "en": "If another vehicle drives over the Strip they will be damaged and temporarily immobilised, use the moment well and make your move.",
+    "fa": "اگه ماشین دیگه‌ای از روی نوار رد بشه آسیب می‌بینه و موقتاً از حرکت میفته، از لحظه خوب استفاده کن و حرکتت رو بکن.",
+    "gender": "M",
+    "f0_orig": 169,
+    "target_duration_s": 7.588,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "962379",
+    "text_id": 788265,
+    "en": "Your vehicle can only carry a limited number of strips and will take time to recharge after each use so only fire when you are confirmed a hit.  ",
+    "fa": "ماشینت فقط می‌تونه تعداد محدودی نوار حمل کنه و بعد از هر استفاده برای شارژ مجدد زمان می‌خواد، پس فقط وقتی مطمئنی ضربه می‌خوره شلیک کن.",
+    "gender": "F",
+    "f0_orig": 247,
+    "target_duration_s": 7.611,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922264",
+    "text_id": 788199,
+    "en": "Featuring Digital Radio Frequency Memory and a live link to our constantly updated database on Speed Enforcement frequencies.",
+    "fa": "دارای حافظه فرکانس رادیویی دیجیتال و لینک زنده به پایگاه داده دائماً به‌روزشونده فرکانس‌های کنترل سرعت ما.",
+    "gender": "F",
+    "f0_orig": 238,
+    "target_duration_s": 7.734,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818302",
+    "text_id": 788320,
+    "en": "Your vehicle can only carry a limited number of strips and will take time to recharge after each use so only fire when you are confirmed a hit.  ",
+    "fa": "ماشینت فقط می‌تونه تعداد محدودی نوار حمل کنه و بعد از هر استفاده برای شارژ مجدد زمان می‌خواد، پس فقط وقتی مطمئنی ضربه می‌خوره شلیک کن.",
+    "gender": "M",
+    "f0_orig": 189,
+    "target_duration_s": 7.909,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818325",
+    "text_id": 824355,
+    "en": "With Autolog Recommends you get personalised gameplay recommendations automatically generated for you based on how your friends have been playing.",
+    "fa": "با توصیه‌های اتولوگ پیشنهادهای شخصی بازی رو به‌صورت خودکار بر اساس بازی اخیر دوست‌هات دریافت می‌کنی.",
+    "gender": "M",
+    "f0_orig": 196,
+    "target_duration_s": 7.929,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "723531",
+    "text_id": 724015,
+    "en": "Today you will be driving the Ford Crown Victoria.  As you prove your value to the department, command will make more 'exotic' equipment available to you.Good luck ",
+    "fa": "امروز فورد کراون ویکتوریا رو می‌رونی. هرچی ارزشت رو بیشتر ثابت کنی، فرماندهی تجهیزات خاص‌تری در اختیارت می‌ذاره. موفق باشی!",
+    "gender": "F",
+    "f0_orig": 242,
+    "target_duration_s": 8.144,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 4.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818264",
+    "text_id": 788282,
+    "en": "In this showcase event you will unleash the true potential of the Roadster as you compete against other drivers in a race along the Seacrest County coast.",
+    "fa": "در این رویداد نمایشی، پتانسیل واقعی رودستر رو آزاد می‌کنی در حالی که در مسابقه‌ای در امتداد ساحل شهرستان سی‌کرست با راننده‌های دیگه رقابت می‌کنی.",
+    "gender": "M",
+    "f0_orig": 194,
+    "target_duration_s": 8.254,
+    "emotion": "confidence_authority",
+    "settings": {
+      "exaggeration": 0.5,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "اعتماد/اقتدار/فرمان",
+      "scores_top": {
+        "confidence_authority": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818328",
+    "text_id": 824358,
+    "en": "Your friends performances are also broadcast directly into your game giving you instant comparisons wherever you are in your Cop or Racer career. ",
+    "fa": "عملکرد دوست‌هات هم مستقیم در بازی تو پخش می‌شه و در هر جای حرفه پلیس یا راننده‌ات مقایسه‌های فوری بهت می‌ده.",
+    "gender": "F",
+    "f0_orig": 211,
+    "target_duration_s": 8.373,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818309",
+    "text_id": 824339,
+    "en": "Autolog puts friends at the centre of your game allowing you to easily connect, compare and compete with all your friends playing Need for Speed.",
+    "fa": "اتولوگ دوست‌ها رو در مرکز بازی تو قرار می‌ده و بهت اجازه می‌ده به‌راحتی با همه دوست‌هات که نید فور اسپید بازی می‌کنن وصل بشی، مقایسه کنی و رقابت کنی.",
+    "gender": "M",
+    "f0_orig": 198,
+    "target_duration_s": 8.442,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818313",
+    "text_id": 824343,
+    "en": "Hot Pursuit Online is where you connect and compete with up to 7 other players earning bounty towards your Cop or Racer careers.",
+    "fa": "هات پرسوت آنلاین جاییه که به حداکثر هفت بازیکن دیگه وصل می‌شی و رقابت می‌کنی و بونتی برای حرفه پلیس یا راننده‌ات به دست می‌آری.",
+    "gender": "M",
+    "f0_orig": 178,
+    "target_duration_s": 8.625,
+    "emotion": "urgency_tension",
+    "settings": {
+      "exaggeration": 0.66,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "فوریت و تنش",
+      "scores_top": {
+        "urgency_tension": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922260",
+    "text_id": 788202,
+    "en": "Using our latest Turbo Drive technology to deliver an on-demand injection of awesome power to get you out of any delicate Speed Enforcement situations.",
+    "fa": "با استفاده از آخرین فناوری توربو درایو ما، یه تزریق درخواستی از قدرت فوق‌العاده رو تحویل می‌ده تا از هر وضعیت ظریف کنترل سرعت بیرونت بیاره.",
+    "gender": "M",
+    "f0_orig": 199,
+    "target_duration_s": 8.715,
+    "emotion": "happiness_excitement",
+    "settings": {
+      "exaggeration": 0.65,
+      "temperature": 0.62,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "شادی/هیجان/اشتیاق",
+      "scores_top": {
+        "happiness_excitement": 2.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818315",
+    "text_id": 824345,
+    "en": "Autolog Recommends is an all new innovation in social competition.  Here Autolog recommend events to you based on what your friends have been playing.",
+    "fa": "اتولوگ توصیه‌ها یه نوآوری کاملاً جدید در رقابت اجتماعیه. اینجا اتولوگ بر اساس بازی دوست‌هات رویدادهایی رو بهت توصیه می‌کنه.",
+    "gender": "M",
+    "f0_orig": 192,
+    "target_duration_s": 8.813,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818259",
+    "text_id": 750758,
+    "en": "Win Races, beat your rivals and stay one step ahead of the Cops to increase your wanted level and get access to new cars and entry into the toughest events.",
+    "fa": "مسابقه ببر، رقیب‌هات رو شکست بده و یه قدم جلوتر از پلیس بمون تا سطح تحت‌تعقیبت بالا بره و به ماشین‌ها و رویدادهای سخت‌تر دسترسی پیدا کنی.",
+    "gender": "F",
+    "f0_orig": 202,
+    "target_duration_s": 8.964,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818321",
+    "text_id": 824351,
+    "en": "These shots are stored in Photos accessed through Autolog. From here you can add comments and share them on your wall for all of Friends to view.",
+    "fa": "این عکس‌ها در بخش عکس‌ها ذخیره می‌شن که از طریق اتولوگ در دسترسیه. از اینجا می‌تونی نظر اضافه کنی و روی دیوارت به اشتراک بذاری تا همه دوست‌هات ببینن.",
+    "gender": "F",
+    "f0_orig": 226,
+    "target_duration_s": 9.082,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818256",
+    "text_id": 750755,
+    "en": "Your reputation is measured in Wanted Levels, currently you are not registering much activity and are classed by the SCPD as a Level 1 Speeder.  ",
+    "fa": "اعتبارت با سطوح تحت‌تعقیب سنجیده می‌شه. فعلاً فعالیت زیادی ثبت نمی‌کنی و اس‌سی‌پی‌دی تو رو به‌عنوان راننده سریع سطح یک می‌دونه.",
+    "gender": "M",
+    "f0_orig": 198,
+    "target_duration_s": 9.117,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "818324",
+    "text_id": 824354,
+    "en": "Choose to play against anyone or set up a personal match with friends, Cop or Racer – you decide.  Any Bounty you earn Online will progress your careers.",
+    "fa": "انتخاب کن با هر کسی بازی کنی یا یه مسابقه شخصی راه بندازی، پلیس یا راننده، تو تصمیم می‌گیری. هر بونتی‌ای که آنلاین به دست بیاری حرفه‌هات رو پیشرفت می‌ده.",
+    "gender": "F",
+    "f0_orig": 208,
+    "target_duration_s": 9.196,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_formal",
+    "reference_file": "samples/01_mana_cinema.wav"
+  },
+  {
+    "wave_id": "922250",
+    "text_id": 788211,
+    "en": "Using an explosively pumped flux compression generator to fire a Military grade electro-magnetic blast 2 times faster than currently deployed technology.",
+    "fa": "با استفاده از ژنراتور شار فشرده انفجاری، یه انفجار الکترومغناطیسی نظامی رو دو برابر سریع‌تر از فناوری فعلی شلیک می‌کنه.",
+    "gender": "F",
+    "f0_orig": 235,
+    "target_duration_s": 9.212,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "818268",
+    "text_id": 788286,
+    "en": "Nitrous will only charge if you drive dangerously – drive in oncoming traffic lanes, near miss other vehicles, drift corners and take shortcuts to gain the most nitrous.  ",
+    "fa": "نیترو فقط وقتی شارژ می‌شه که خطرناک برونی: در لاین مخالف، با اختلاف کم از ماشین‌های دیگه رد بشی، پیچ‌ها رو دریفت بکشی و میانبر بزنی تا بیشترین نیترو رو بگیری.",
+    "gender": "M",
+    "f0_orig": 168,
+    "target_duration_s": 9.256,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "male_calm",
+    "reference_file": "samples/02_tahami_long_ezafe.wav"
+  },
+  {
+    "wave_id": "818320",
+    "text_id": 824350,
+    "en": "You can take quick Snapshots at any time in the game or use Photo Mode to take full High Definition photos of the exotic cars you're driving through Seacrest County. ",
+    "fa": "می‌تونی هر وقت در بازی اسنپ‌شات بگیری یا از حالت عکس برای گرفتن عکس‌های کامل اچ‌دی از ماشین‌های خاصی که در شهرستان سی‌کرست می‌رونی استفاده کنی.",
+    "gender": "F",
+    "f0_orig": 217,
+    "target_duration_s": 9.62,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "922254",
+    "text_id": 788197,
+    "en": "Harnessing the latest developments in  Jamming Technology, the HudsenTech “Sweeper” jams multiple frequencies in succession, rendering a wide range of Speed Enforcement devices useless.",
+    "fa": "با بهره‌گیری از آخرین پیشرفت‌ها در فناوری پارازیت، سویپر هادسون‌تک فرکانس‌های متعددی رو پشت سر هم مختل می‌کنه و طیف گسترده‌ای از دستگاه‌های کنترل سرعت رو بی‌فایده می‌کنه.",
+    "gender": "F",
+    "f0_orig": 229,
+    "target_duration_s": 10.696,
+    "emotion": "calm_conversation",
+    "settings": {
+      "exaggeration": 0.4,
+      "temperature": 0.55,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "مکالمه آرام طبیعی",
+      "scores_top": {
+        "anger_rage": 0.0,
+        "fear_panic": 0.0,
+        "urgency_tension": 0.0
+      }
+    },
+    "is_radio": false,
+    "character": "female_expressive",
+    "reference_file": "samples/05_shokoofandeh_expressive.wav"
+  },
+  {
+    "wave_id": "786636",
+    "text_id": 724047,
+    "en": "Seacrest County has become the ultimate place to speed. A playground for the most exotic cars and drivers in the world. But this is not a lawless place - Constant competition has led to the creation of the world's fastest police force. Seacrest County Speed enforcement. The SCPD spare no expense to redline it all the way – and make you pay. Everyday new drivers still show up and attempt to tame Seacrest County and outrun the law. The pursuit for the ultimate drive starts here. Which side are you on?",
+    "fa": "شهرستان سی‌کرست به جای نهایی سرعت تبدیل شده. زمین بازی محبوب‌ترین ماشین‌ها و راننده‌های دنیاست. اما اینجا بی‌قانون نیست؛ رقابت دائمی باعث ساخته شدن سریع‌ترین نیروی پلیس دنیا شده. پلیس کنترل سرعت سی‌کرست. اس‌سی‌پی‌دی هیچ هزینه‌ای رو برای نهایت سرعت دریغ نمی‌کنه و تو رو مجبور می‌کنه تاوانش رو بدی. هر روز راننده‌های جدید میان تا سی‌کرست رو رام کنن و از قانون فرار کنن. جستجوی نهایت رانندگی از اینجا شروع می‌شه. تو کدوم طرفی؟",
+    "gender": "M",
+    "f0_orig": 133,
+    "target_duration_s": 31.883,
+    "emotion": "surprise_shock",
+    "settings": {
+      "exaggeration": 0.62,
+      "temperature": 0.64,
+      "cfg_weight": 0.5,
+      "repetition_penalty": 1.6,
+      "min_p": 0.05,
+      "note_fa": "تعجب/شوک",
+      "scores_top": {
+        "surprise_shock": 1.0,
+        "anger_rage": 0.0,
+        "fear_panic": 0.0
+      }
+    },
+    "is_radio": true,
+    "character": "male_epic",
+    "reference_file": "samples/03_medghalchi_epic.wav"
+  }
+]

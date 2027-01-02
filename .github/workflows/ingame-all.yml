@@ -1,0 +1,63 @@
+name: All dub lines in locked in-game voice style
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/ingame-all.yml'
+      - 'scripts/engines/generate_all_ingame_style.py'
+      - 'scripts/dubbing/dub_script.json'
+      - 'scripts/dubbing/pronunciation_dict.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingame-all
+  cancel-in-progress: false
+
+jobs:
+  all-lines:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install edge-tts + ffmpeg binary + numpy
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts imageio-ffmpeg numpy
+
+      - name: Generate all 224 lines (female Dilara / male Farid, locked style)
+        run: python scripts/engines/generate_all_ingame_style.py
+
+      - name: Commit WAVs to results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/all_ingame_style/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf all_ingame_samples
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ingame-all-results >/dev/null 2>&1; then
+            git fetch origin ingame-all-results
+            git checkout -B ingame-all-results origin/ingame-all-results
+          else
+            git checkout -b ingame-all-results
+          fi
+          mkdir -p all_ingame_samples
+          cp -r "$RUNNER_TEMP/gen/." all_ingame_samples/ 2>/dev/null || true
+          git add -f all_ingame_samples
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "all dub lines locked in-game voice style [skip ci]"
+            git push origin ingame-all-results
+          fi

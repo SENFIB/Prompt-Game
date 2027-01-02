@@ -1,0 +1,97 @@
+name: Two-stage EVC (Chatterbox neutral -> Seed-VC emotion)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/evc-test.yml'
+      - 'scripts/engines/chatterbox_engine.py'
+      - 'scripts/engines/generate_evc_stage1.py'
+      - 'scripts/engines/run_evc_stage2.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: evc-test
+  cancel-in-progress: false
+
+jobs:
+  evc-pipeline:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Stage 1 venv (Chatterbox stack)
+        run: |
+          python -m venv /tmp/v1
+          /tmp/v1/bin/pip install -q --upgrade pip
+          /tmp/v1/bin/pip install -q "torch==2.6.0" "torchaudio==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          /tmp/v1/bin/pip install -q chatterbox-tts safetensors soundfile huggingface_hub num2fawords sentencepiece
+
+      - name: Restore stage 1 WAVs from previous run if present
+        run: |
+          if git ls-remote --exit-code --heads origin evc-results >/dev/null 2>&1; then
+            git fetch origin evc-results
+            mkdir -p work/output/tests/evc/stage1
+            git archive origin/evc-results emotional_conversion/stage1 | tar -x --strip-components=2 -C work/output/tests/evc/stage1 || true
+            ls -lh work/output/tests/evc/stage1 || true
+          fi
+
+      - name: Stage 1 - generate neutral sources + emotional style refs (Chatterbox)
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+        run: /tmp/v1/bin/python scripts/engines/generate_evc_stage1.py
+
+      - name: Clone Seed-VC and build stage 2 venv (pinned lean deps)
+        run: |
+          git clone --depth 1 https://github.com/Plachtaa/seed-vc.git /tmp/seed-vc
+          python -m venv /tmp/v2
+          /tmp/v2/bin/pip install -q --upgrade pip
+          /tmp/v2/bin/pip install -q "torch==2.4.0" "torchaudio==2.4.0" --index-url https://download.pytorch.org/whl/cpu
+          /tmp/v2/bin/pip install -q "transformers==4.46.3" "librosa==0.10.2" "soundfile==0.12.1" "numpy==1.26.4" "scipy==1.13.1" hydra-core einops munch pydub huggingface-hub tqdm pyyaml matplotlib imageio-ffmpeg
+          ln -sf "$(/tmp/v2/bin/python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" /tmp/v2/bin/ffmpeg
+          /tmp/v2/bin/ffmpeg -version | head -1
+
+      - name: Stage 2 - Seed-VC v2 emotional conversion of stage 1 WAVs
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "600"
+          HYDRA_FULL_ERROR: "1"
+          PATH: "/tmp/v2/bin:${PATH}"
+        run: |
+          /tmp/v2/bin/python scripts/engines/run_evc_stage2.py \
+            --seedvc-dir /tmp/seed-vc \
+            --stage1-dir work/output/tests/evc/stage1 \
+            --out-dir work/output/tests/evc/stage2
+
+      - name: Commit EVC outputs to results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/evc/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf emotional_conversion
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin evc-results >/dev/null 2>&1; then
+            git fetch origin evc-results
+            git checkout -B evc-results origin/evc-results
+          else
+            git checkout -b evc-results
+          fi
+          mkdir -p emotional_conversion
+          cp -r "$RUNNER_TEMP/gen/." emotional_conversion/ 2>/dev/null || true
+          git add -f emotional_conversion
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "two-stage EVC samples (Seed-VC) [skip ci]"
+            git push origin evc-results
+          fi

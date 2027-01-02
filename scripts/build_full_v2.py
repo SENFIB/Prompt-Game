@@ -1,0 +1,116 @@
+"""Full dialogue dub build.
+For every mapped feedback wave (224): encode Persian audio to EALayer3 SPS and
+place it according to the original Wave kind found in the bundles:
+ type2 (prefetched): bundle holds header + first SPS blocks, remainder in EN_US/PB/<id>.SPS
+ type3 (in-bundle) : bundle holds the complete SPS stream
+ type1 (stream ref): standalone EN_US/<id>.SPS file (bundle header duration updated)
+Also replaces all 221 dialogue subtitle strings in LANGUAGE/0001.BNDL.
+Sources: HQ recordings (fa_<text>.wav) for 25 texts, espeak (espeak/fa_<text>.wav) for the rest.
+"""
+import sys, os, json, shutil, struct
+sys.path.insert(0,'scripts'); sys.path.insert(0,'work/BNDLExplorer')
+from bndl3 import read_bundle, write_bundle, parse_language, build_language
+from dub_pipeline import load_wav, prep_speech_v2, wsola, encode_prepped, verify_roundtrip, split_prefetch
+import numpy as np
+def fit2(x16, sr, en_s):
+    y = prep_speech_v2(x16, sr)
+    dur = len(y) / sr
+    info = dict(prepped_s=round(dur, 3), tempo=1.0)
+    if en_s:
+        tmax = en_s * 1.5; tmin = en_s * 1.2
+        tempo = 1.0
+        if dur > tmax: tempo = min(1.3, dur / tmax)
+        elif dur < tmin: tempo = max(0.7, dur / tmin)
+        if abs(tempo - 1.0) > 0.02:
+            yf = wsola(y.astype(np.float64), tempo)
+            cand = np.clip(np.rint(yf), -32768, 32767).astype(np.int16)
+            rms = lambda a: float(np.sqrt(np.mean((a.astype(np.float64)/32768.0)**2))) if len(a) else 0.0
+            if len(cand) and rms(cand) > 0.4 * rms(y):
+                y = cand
+            else:
+                info['tempo_fallback'] = 'wsola rejected (silent), kept pace'
+            info['tempo'] = round(float(tempo), 3)
+            info['fitted_s'] = round(len(y) / sr, 3)
+    return y, info
+
+SRC='dropbox'; OUT='work/output_pkg'
+HQ_TEXTS={644481,644483,644484,644485,788228,644486,644487,644488,644489,644490,644491,644492,
+644547,644548,644549,473035,473928,473939,527103,644497,644499,644500,644505,644507,644508}
+
+def build_chunk(old, wid, sps, samples, mode):
+    hdr=bytearray(old[:128]); hdr+=b'\0'*max(0,128-len(hdr))
+    if mode=='prefetch': stream,_=split_prefetch(sps,5)
+    else: stream=sps
+    path_off=(128+len(stream)+3)&~3
+    struct.pack_into('<I',hdr,0x00,128)
+    struct.pack_into('<I',hdr,0x10,path_off)
+    struct.pack_into('<f',hdr,0x20,1.0)
+    struct.pack_into('<f',hdr,0x24,samples*1000.0/48000.0)
+    struct.pack_into('<I',hdr,0x28,len(stream))
+    struct.pack_into('<I',hdr,0x30,3 if mode=='full' else 2)
+    struct.pack_into('<I',hdr,0x34,1)
+    chunk=bytes(hdr)+stream
+    chunk+=b'\0'*(path_off-len(chunk))
+    chunk+=f"EN_US\\PB\\{wid}.SPS\0".encode()
+    chunk+=b'\0'*((-len(chunk))%16)
+    rest=sps[len(stream):] if mode=='prefetch' else b''
+    return chunk,rest
+
+def main():
+    info=json.load(open('work/output/wave_info.json',encoding='utf-8'))
+    trans={int(k):v for k,v in json.load(open('work/output/shaped_v2.json',encoding='utf-8')).items()}
+    for sub in ('EN_US','LANGUAGE'):
+        shutil.rmtree(f'{OUT}/{sub}',ignore_errors=True)
+    os.makedirs(f'{OUT}/EN_US/PB'); os.makedirs(f'{OUT}/EN_US/FEEDBACKGROUPS'); os.makedirs(f'{OUT}/LANGUAGE')
+    bundles={}; reps={}; infos=[]; pb_count=0; standalone=[]
+    def get_bundle(bn):
+        if bn not in bundles: bundles[bn]=read_bundle(os.path.join(SRC,bn))
+        return bundles[bn]
+    for wid_s,v in sorted(info.items(),key=lambda kv:int(kv[0])):
+        wid=int(wid_s); tid=v['text_id']; en_dur=v['en_dur']
+        srcwav=f'work/output/fa_{tid}.wav' if tid in HQ_TEXTS else f'work/output/espeak_slow/fa_{tid}.wav'
+        x,sr=load_wav(srcwav)
+        prepped,fit=fit2(x,sr,en_dur)
+        sps,head,a48=encode_prepped(prepped,sr)
+        ver=verify_roundtrip(sps,a48)
+        kinds={f['type'] for f in v['places']}
+        rec=dict(text_id=tid,wave_id=wid,english_dur_s=en_dur,fa_duration_s=round(head['samples']/48000,3),
+                 tempo=fit.get('tempo',1.0),source='hq' if tid in HQ_TEXTS else 'espeak',verify_ok=ver['ok'],kinds=sorted(kinds),places=len(v['places']))
+        infos.append(rec)
+        if not ver['ok']: print("VERIFY FAIL",wid,tid,ver)
+        for f in v['places']:
+            bn=f['bundle']; b=get_bundle(bn); ei=f['entry']; e=b['entries'][ei]; old=e.chunks[0]
+            reps.setdefault(bn,{})
+            if f['type']==2:
+                chunk,rest=build_chunk(old,wid,sps,head['samples'],'prefetch')
+                reps[bn][ei]=[chunk]+list(e.chunks[1:])
+                open(f'{OUT}/EN_US/PB/{wid}.SPS','wb').write(rest); pb_count+=1
+            elif f['type']==3:
+                chunk,_=build_chunk(old,wid,sps,head['samples'],'full')
+                reps[bn][ei]=[chunk]+list(e.chunks[1:])
+            elif f['type']==1:
+                hdr=bytearray(old); struct.pack_into('<f',hdr,0x24,head['samples']*1000.0/48000.0)
+                reps[bn][ei]=[bytes(hdr)]+list(e.chunks[1:])
+                rel=old[0x10] if len(old)>0x13 else 0x38
+                path=old[rel:].split(b'\0')[0].decode()
+                outrel=path.replace('\\','/')
+                assert not outrel.upper().startswith('EN_US/PB'), (wid,path)
+                os.makedirs(os.path.dirname(f'{OUT}/'+outrel),exist_ok=True)
+                open(f'{OUT}/'+outrel,'wb').write(sps)
+                standalone.append(outrel)
+            else:
+                print("UNKNOWN TYPE",wid,f)
+        if int(wid_s)%50==0: print("progress wave",wid)
+    for bn,b in bundles.items():
+        dest = bn if bn in ('ROADSPEECH.BNDL','SPEECHEVENTS.BNDL') else bn
+        sub = 'EN_US' if bn in ('ROADSPEECH.BNDL','SPEECHEVENTS.BNDL') else 'EN_US/FEEDBACKGROUPS'
+        write_bundle(f'{OUT}/{sub}/{bn}',b,reps.get(bn,{}))
+    lb=get_bundle('0001.BNDL')
+    lang,ents=parse_language(lb['entries'][0].chunks[0])
+    tmap={e[0]:e for e in ents}
+    for sid,t in trans.items(): tmap[sid][1]=t
+    write_bundle(f'{OUT}/LANGUAGE/0001.BNDL',lb,{0:[build_language(lang,ents)]})
+    json.dump(infos,open('work/output/full_infos_v2.json','w'),ensure_ascii=False,indent=1)
+    print(f"waves={len(infos)} pb_writes={pb_count} standalone={len(set(standalone))} bundles={len(bundles)}")
+    print("verify fails:",[i['wave_id'] for i in infos if not i['verify_ok']])
+if __name__=='__main__': main()

@@ -1,0 +1,63 @@
+name: Emotion on in-game voice (Dilara clone + Edge prosody test)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/b2319ab5-game-mod]
+    paths:
+      - '.github/workflows/ingame-emotion-test.yml'
+      - 'scripts/engines/generate_ingame_emotion_test.py'
+      - 'scripts/engines/omnivoice_engine.py'
+      - 'samples/ingame_dilara/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingame-emotion-test
+  cancel-in-progress: false
+
+jobs:
+  ingame-emotion:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install edge-tts only (OmniVoice track already generated and validated)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts imageio-ffmpeg
+
+      - name: Generate Edge same-voice versions (incl. locked pursuit v2)
+        run: python scripts/engines/generate_ingame_emotion_test.py edge
+
+      - name: Commit test WAVs to results branch
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/gen"
+          cp -r work/output/tests/ingame_emotion/. "$RUNNER_TEMP/gen/" 2>/dev/null || true
+          rm -rf ingame_emotion_samples
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ingame-emotion-results >/dev/null 2>&1; then
+            git fetch origin ingame-emotion-results
+            git checkout -B ingame-emotion-results origin/ingame-emotion-results
+          else
+            git checkout -b ingame-emotion-results
+          fi
+          mkdir -p ingame_emotion_samples
+          cp -r "$RUNNER_TEMP/gen/." ingame_emotion_samples/ 2>/dev/null || true
+          git add -f ingame_emotion_samples
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "emotion on in-game voice test samples [skip ci]"
+            git push origin ingame-emotion-results
+          fi

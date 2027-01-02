@@ -1,0 +1,582 @@
+[
+  {
+    "wave_id": "962321",
+    "text_id": 644498,
+    "fa": "تأیید میشود، گزارشها نشان میدهند مظنون برای استفاده از نوارهای میخدار علیه افسران تحت تعقیب است.",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 4.85,
+    "places": [
+      {
+        "bundle": "1088052.BNDL",
+        "entry": 158,
+        "type": 2
+      },
+      {
+        "bundle": "267332.BNDL",
+        "entry": 155,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962178",
+    "text_id": 473046,
+    "fa": "افسرها مظنون را دستگیر کردهاند. قضیه تمام است",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.82,
+    "places": [
+      {
+        "bundle": "1091184.BNDL",
+        "entry": 1154,
+        "type": 2
+      },
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1288,
+        "type": 2
+      },
+      {
+        "bundle": "257750.BNDL",
+        "entry": 864,
+        "type": 2
+      },
+      {
+        "bundle": "257751.BNDL",
+        "entry": 1142,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962180",
+    "text_id": 473929,
+    "fa": "خودروی مظنون متوقف شد. آفرین، افسر.",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.76,
+    "places": [
+      {
+        "bundle": "1091184.BNDL",
+        "entry": 1156,
+        "type": 2
+      },
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1290,
+        "type": 2
+      },
+      {
+        "bundle": "257750.BNDL",
+        "entry": 866,
+        "type": 2
+      },
+      {
+        "bundle": "257751.BNDL",
+        "entry": 1144,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962181",
+    "text_id": 473930,
+    "fa": "هدف دستگیر شد. همه واحدها کنارهگیری!",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.6,
+    "places": [
+      {
+        "bundle": "1091184.BNDL",
+        "entry": 1157,
+        "type": 2
+      },
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1291,
+        "type": 2
+      },
+      {
+        "bundle": "257750.BNDL",
+        "entry": 867,
+        "type": 2
+      },
+      {
+        "bundle": "257751.BNDL",
+        "entry": 1145,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962088",
+    "text_id": 473940,
+    "fa": "همه واحدها - مظنون ارتباطات ما را بلوکه میکند؛ کسی دیداری دارد؟",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 3.06,
+    "places": [
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1282,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962089",
+    "text_id": 473941,
+    "fa": "همه واحدها - کسی ارتباطات ما را بلوکه میکند؛ کسی دیداری دارد؟",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 3.52,
+    "places": [
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1283,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962090",
+    "text_id": 473942,
+    "fa": "همه واحدها گزارش میدهند - همه فیدهای ماهوارهای در حال مختل شدن هستند؛ ارتباطات رادیویی را حفظ کنید.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 3.74,
+    "places": [
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1284,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962091",
+    "text_id": 473943,
+    "fa": "همه واحدها، نویز ماهوارهای داریم. موقعیت مظنون نامشخص است",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 4.0,
+    "places": [
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1285,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962092",
+    "text_id": 473944,
+    "fa": "همه واحدها، موقعیت مظنون را گم کردیم. لطفا تأیید دیداری کنید.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 3.94,
+    "places": [
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1286,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "962093",
+    "text_id": 473945,
+    "fa": "همه واحدها، ماهواره موقعیت را گم کردیم. لطفا دیداری تأیید کنید.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 4.25,
+    "places": [
+      {
+        "bundle": "257728.BNDL",
+        "entry": 1287,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818116",
+    "text_id": 527104,
+    "fa": "راننده. کنار بزن و خودرو را متوقف کن. تکرار میکنم. کنار بزن و خودرو را متوقف کن.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 4.87,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 834,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818117",
+    "text_id": 527105,
+    "fa": "بزن کنار",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.23,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 835,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818118",
+    "text_id": 473904,
+    "fa": "کنار بزن. کنار بزن",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.95,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 836,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818119",
+    "text_id": 473905,
+    "fa": "راننده، کنار بزن وگرنه مجبورت میکنیم بایستی.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 2.79,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 837,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818120",
+    "text_id": 473908,
+    "fa": "بایست وگرنه از زور استفاده میکنیم",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 2.28,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 838,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818121",
+    "text_id": 473909,
+    "fa": "ماشین را متوقف کن",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.57,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 839,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818122",
+    "text_id": 473910,
+    "fa": "ماشین را متوقف کن",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.53,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 840,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818123",
+    "text_id": 473911,
+    "fa": "پلیس شهرستان سیکرست است، کنار بزن.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 3.7,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 841,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921909",
+    "text_id": 732351,
+    "fa": "مظنون تهاجمی رانندگی میکند!",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.58,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 850,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921910",
+    "text_id": 732352,
+    "fa": "مظنون به من کوبید!",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.17,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 851,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921911",
+    "text_id": 732353,
+    "fa": "مظنون در برابر دستگیری مقاومت میکند. دارد میجنگد",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 2.22,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 852,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921912",
+    "text_id": 732354,
+    "fa": "مظنون سعی کرد منو از جاده بیرون کند!",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 1.64,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 853,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921913",
+    "text_id": 732355,
+    "fa": "مظنون فوقالعاده خطرناک رانندگی میکند. باید همین حالا تمامش کنیم!",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 3.0,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 854,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921914",
+    "text_id": 732356,
+    "fa": "این را رصد میکنید؟ این راننده خسارت زیادی میزند.",
+    "gender": "F",
+    "emotion": "urgency_tension",
+    "en_dur": 2.35,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 855,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "922489",
+    "text_id": 644603,
+    "fa": "پورشه دزدیدهشده در جاده بولدر دیده شد",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.02,
+    "places": [
+      {
+        "bundle": "257750.BNDL",
+        "entry": 858,
+        "type": 2
+      },
+      {
+        "bundle": "267338.BNDL",
+        "entry": 115,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "922471",
+    "text_id": 644591,
+    "fa": "افسرها در تعقیب یک سوبارو ایمپرزای آبی در مسیر ساوت فیس هستند",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 3.3,
+    "places": [
+      {
+        "bundle": "267330.BNDL",
+        "entry": 114,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "922472",
+    "text_id": 644592,
+    "fa": "افسرها در تعقیب یک سوباروی آبی در مسیر ساوت فیس هستند",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.96,
+    "places": [
+      {
+        "bundle": "267330.BNDL",
+        "entry": 115,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "922508",
+    "text_id": 644596,
+    "fa": "افسر در تعقیب یک آلفای قرمز سی‌هشت اسپایدر در آزادراه گورج شرقی - گزارش؟",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 3.37,
+    "places": [
+      {
+        "bundle": "267333.BNDL",
+        "entry": 113,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "922509",
+    "text_id": 644597,
+    "fa": "افسر در تعقیب یک آلفای قرمز در آزادراه گورج شرقی - گزارش؟",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.49,
+    "places": [
+      {
+        "bundle": "267333.BNDL",
+        "entry": 114,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "922463",
+    "text_id": 644600,
+    "fa": "مظنون در گذرگاه فوکسلیر با یک فورد شلبی خطرناک رانندگی میکند دیده شد.",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 3.5,
+    "places": [
+      {
+        "bundle": "267336.BNDL",
+        "entry": 154,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921654",
+    "text_id": 644605,
+    "fa": "در جاده فیرویو در تعقیب یک دوج وایپر هستیم",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.12,
+    "places": [
+      {
+        "bundle": "267339.BNDL",
+        "entry": 118,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818898",
+    "text_id": 644606,
+    "fa": "مرکز کنترل، در تعقیب یه آستون مارتین نقره‌ای وان هفتاد و هفت توی مسیر خلیج مرجانی هستیم.",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 3.4,
+    "places": [
+      {
+        "bundle": "267340.BNDL",
+        "entry": 109,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818899",
+    "text_id": 644607,
+    "fa": "مرکز کنترل، در تعقیب یه آستون مارتین نقره‌ای توی مسیر خلیج مرجانی هستیم.",
+    "gender": "F",
+    "emotion": "confidence_authority",
+    "en_dur": 2.76,
+    "places": [
+      {
+        "bundle": "267340.BNDL",
+        "entry": 110,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "921665",
+    "text_id": 644612,
+    "fa": "در تعقیب یک شورولت در جاده فیرویو",
+    "gender": "M",
+    "emotion": "confidence_authority",
+    "en_dur": 1.97,
+    "places": [
+      {
+        "bundle": "267343.BNDL",
+        "entry": 118,
+        "type": 2
+      }
+    ]
+  },
+  {
+    "wave_id": "818910",
+    "text_id": 644615,
+    "fa": "مرکز کنترل، داریم یه بوگاتی ویرون رو ردیابی می‌کنیم که با سرعت بالای دویست مایل توی ساحل مأموریت در حرکته.",
+    "gender": "M",
+    "emotion": "confidence_authority",
+    "en_dur": 3.75,
+    "places": [
+      {
+        "bundle": "267345.BNDL",
+        "entry": 156,
+        "type": 2
+      }
+    ]
+  }
+]

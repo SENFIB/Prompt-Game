@@ -1,0 +1,33 @@
+{
+  "_توضیح": "قالب تنظیمات موتورهای آنلاین. هیچ کلید واقعی در این فایل نیست؛ کلیدها فقط از متغیر محیطی خوانده می‌شوند.",
+  "provider_order": ["cilla:cilla-lite", "cilla:cilla-mini", "piper"],
+  "_providers_optional": {
+    "camb": "فقط با CAMB_API_KEY + CAMB_VOICE_ID و تأیید کاربر فعال شود (کردیت رایگان یک‌باره ۵۰۰۰)",
+    "elevenlabs": "فقط با ELEVENLABS_API_KEY و پلن دارای مجوز تجاری فعال شود (پلن رایگان مجوز تجاری ندارد)"
+  },
+  "cilla_voices": {
+    "parisa": {"نام": "پریسا", "جنس": "زن"},
+    "mana": {"نام": "مانا", "جنس": "زن"},
+    "mahtab": {"نام": "مهتاب", "جنس": "زن"},
+    "neda": {"نام": "ندا", "جنس": "زن"},
+    "milad": {"نام": "میلاد", "جنس": "مرد"},
+    "shahin": {"نام": "شاهین", "جنس": "مرد"}
+  },
+  "emotion_map_by_genre": {
+    "nfs_radio_urgent": {"emotion": "angry", "intensity": 0.9},
+    "nfs_radio_calm": {"emotion": null, "intensity": 0.8},
+    "fc_commentary_excited": {"emotion": "happy", "intensity": 1.0},
+    "fc_reaction": {"emotion": "happy", "intensity": 0.8},
+    "daysgone_fear_probe": {"emotion": "sad", "intensity": 0.65, "_note": "تگ ترس بومی نیست؛ تقریبی"},
+    "daysgone_anger": {"emotion": "angry", "intensity": 0.9},
+    "rdr2_cinematic_sad": {"emotion": "sad", "intensity": 0.8},
+    "rdr2_conversation_calm": {"emotion": null, "intensity": 0.8}
+  },
+  "casting_examples": {
+    "dispatch_female": {"voice": "parisa", "genre": "nfs_radio_calm"},
+    "officer_male": {"voice": "milad", "genre": "nfs_radio_urgent"},
+    "commentator_male": {"voice": "shahin", "genre": "fc_commentary_excited"},
+    "protagonist_daysgone": {"voice": "milad", "genre": "daysgone_anger"},
+    "elder_female_rdr2": {"voice": "mahtab", "genre": "rdr2_conversation_calm"}
+  }
+}
