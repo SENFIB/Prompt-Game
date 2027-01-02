@@ -1,0 +1,112 @@
+{
+ "search:sokhan": {
+  "status": 200,
+  "models": [
+   {
+    "id": "Abol0pati/whisper-tiny-fa-sokhan",
+    "gated": null,
+    "downloads": 31
+   },
+   {
+    "id": "Abol0pati/whisper-small-fa-sokhan",
+    "gated": null,
+    "downloads": 1
+   },
+   {
+    "id": "Abol0pati/whisper-small-fa-sokhan-weights",
+    "gated": null,
+    "downloads": 48
+   },
+   {
+    "id": "jafarahmadi/sokhan-goo-v1-persian-farsi",
+    "gated": null,
+    "downloads": 0
+   }
+  ]
+ },
+ "search:ava-negar": {
+  "status": 200,
+  "models": [
+   {
+    "id": "jafarahmadi/ava-negar-v1",
+    "gated": null,
+    "downloads": 24
+   }
+  ]
+ },
+ "search:persian f5": {
+  "status": 200,
+  "models": [
+   {
+    "id": "Lumos675/F5_TTS_Persian",
+    "gated": null,
+    "downloads": 0
+   },
+   {
+    "id": "KiaBush/Persian-IPA-to-Speech-F5",
+    "gated": null,
+    "downloads": 3422
+   }
+  ]
+ },
+ "search:f5 persian": {
+  "status": 200,
+  "models": [
+   {
+    "id": "Lumos675/F5_TTS_Persian",
+    "gated": null,
+    "downloads": 0
+   },
+   {
+    "id": "KiaBush/Persian-IPA-to-Speech-F5",
+    "gated": null,
+    "downloads": 3422
+   }
+  ]
+ },
+ "search:sokhan-goo": {
+  "status": 200,
+  "models": [
+   {
+    "id": "jafarahmadi/sokhan-goo-v1-persian-farsi",
+    "gated": null,
+    "downloads": 0
+   }
+  ]
+ },
+ "repo:jafarahmadi/sokhan-goo-v1-persian-farsi": {
+  "status": 200,
+  "gated": "manual",
+  "siblings": [
+   ".gitattributes",
+   "README.md",
+   "model.safetensors",
+   "ref_default.wav",
+   "ref_default_1.wav",
+   "samples/.gitkeep",
+   "samples/sample_1.wav",
+   "samples/sample_2.wav",
+   "samples/sample_3.wav",
+   "samples/sample_4.wav",
+   "vocab.txt"
+  ]
+ },
+ "repo:jafarahmadi/ava-negar-v1": {
+  "status": 200,
+  "gated": "manual",
+  "siblings": [
+   ".gitattributes",
+   "README.md",
+   "config.json",
+   "generation_config.json",
+   "model.safetensors",
+   "tokenizer.json",
+   "tokenizer_config.json"
+  ]
+ },
+ "heads": {
+  "https://huggingface.co/jafarahmadi/sokhan-goo-v1-persian-farsi/resolve/main/Sokhan-goo/model.safetensors": 401,
+  "https://huggingface.co/jafarahmadi/sokhan-goo-v1-persian-farsi/resolve/main/vocab.txt": 401,
+  "https://huggingface.co/jafarahmadi/ava-negar-v1/resolve/main/config.json": 401
+ }
+}

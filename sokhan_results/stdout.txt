@@ -1,0 +1,40 @@
+device=cpu torch=2.16.0+cu132
+loading G2P ...
+FATAL OSError('You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/jafarahmadi/ava-negar-v1.\n401 Client Error. (Request ID: Root=1-6b316d6c-1f4c3bc47cc8bf097ec5a5d1;36dc2372-560b-431a-9f70-567752b39dd4)\n\nCannot access gated repo for url https://huggingface.co/jafarahmadi/ava-negar-v1/resolve/main/config.json.\nAccess to model jafarahmadi/ava-negar-v1 is restricted. You must have access to it and be authenticated to access it. Please log in.')
+-9f70-567752b39dd4)
+
+Cannot access gated repo for url https://huggingface.co/jafarahmadi/ava-negar-v1/resolve/main/config.json.
+Access to model jafarahmadi/ava-negar-v1 is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/sokhan_clone.py", line 66, in main
+    g2p_tok = AutoTokenizer.from_pretrained(g2p_id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_sok/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 1109, in from_pretrained
+    config = AutoConfig.from_pretrained(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_sok/lib/python3.11/site-packages/transformers/models/auto/configuration_auto.py", line 1332, in from_pretrained
+    config_dict, unused_kwargs = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_sok/lib/python3.11/site-packages/transformers/configuration_utils.py", line 662, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_sok/lib/python3.11/site-packages/transformers/configuration_utils.py", line 721, in _get_config_dict
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/tmp/venv_sok/lib/python3.11/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/venv_sok/lib/python3.11/site-packages/transformers/utils/hub.py", line 543, in cached_files
+    raise OSError(
+OSError: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/jafarahmadi/ava-negar-v1.
+401 Client Error. (Request ID: Root=1-6b316d6c-1f4c3bc47cc8bf097ec5a5d1;36dc2372-560b-431a-9f70-567752b39dd4)
+
+Cannot access gated repo for url https://huggingface.co/jafarahmadi/ava-negar-v1/resolve/main/config.json.
+Access to model jafarahmadi/ava-negar-v1 is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+[0;93m2026-12-27 19:56:32.994226125 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ASR seg1_ref: F1=0.579 :: مرکلز، مضنون از جاد منحرف شده و داره بدون کنسول رانندگی می کنه، ترخواست نیروی کومکی برای تغییب دارم

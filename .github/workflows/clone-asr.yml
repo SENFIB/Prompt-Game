@@ -1,0 +1,94 @@
+name: Voice-A clone ASR intelligibility check
+
+on:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/clone-asr.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Transcribe F5 clones + reference baseline
+        shell: bash
+        run: |
+          set +e
+          python3 -m venv /tmp/venv_asr
+          /tmp/venv_asr/bin/pip install --quiet numpy soundfile scipy faster-whisper
+          /tmp/venv_asr/bin/python - <<'PY'
+          import json, re, numpy as np, soundfile as sf
+          from scipy.signal import resample_poly
+          from math import gcd
+
+          EXPECTED = {
+              "f5_L1": "مرکز مظنون از جاده منحرف شد و داره بدون کنترل رانندگی می کنه درخواست نیروی کمکی برای تعقیب دارم",
+              "f5_L2": "راننده بزن کنار و ماشین رو متوقف کن تکرار می کنم بزن کنار و متوقف شو",
+              "seg1_ref": "مرکز مظنون از جاده منحرف شد و داره بدون کنترل رانندگی می کنه درخواست نیروی کمکی برای تعقیب دارم",
+              "seg8_ref": "راننده بزن کنار و ماشین رو متوقف کن تکرار می کنم بزن کنار و متوقف شو",
+          }
+          PATHS = {
+              "f5_L1": "clone_results/f5_L1.wav",
+              "f5_L2": "clone_results/f5_L2.wav",
+              "seg1_ref": "refs/seg1_first8s.wav",
+          }
+
+          def norm(s):
+              s = s.replace("ي", "ی").replace("ك", "ک").replace("‌", " ").replace("‍", "")
+              s = re.sub(r"[^\w\s]", " ", s, flags=re.UNICODE)
+              return s.split()
+
+          def token_f1(hyp, ref):
+              h, r = norm(hyp), norm(ref)
+              if not h or not r: return 0.0
+              from collections import Counter
+              ch, cr = Counter(h), Counter(r)
+              inter = sum((ch & cr).values())
+              p = inter/len(h); rc = inter/len(r)
+              return round(2*p*rc/max(p+rc, 1e-9), 3)
+
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          out = {}
+          lines = []
+          # seg8 baseline: slice reference file
+          import os
+          todo = dict(PATHS)
+          for key, path in todo.items():
+              if not os.path.exists(path):
+                  out[key] = {"error": "missing file"}
+                  continue
+              a, sr = sf.read(path, dtype="float32")
+              if a.ndim > 1: a = a.mean(axis=1)
+              if sr != 16000:
+                  g = gcd(sr, 16000)
+                  a = resample_poly(a, 16000//g, sr//g).astype("float32")
+              segs, info = m.transcribe(a, language="fa", beam_size=5, vad_filter=True)
+              text = " ".join(s.text.strip() for s in segs)
+              f1 = token_f1(text, EXPECTED[key])
+              out[key] = {"f1": f1, "asr_text": text}
+              lines.append(f"{key}: F1={f1}\n  ASR: {text}\n  REF: {EXPECTED[key]}")
+              print(lines[-1], flush=True)
+          json.dump(out, open("clone_results/asr.json", "w"), ensure_ascii=False, indent=1)
+          open("clone_results/asr.txt", "w").write("\n\n".join(lines))
+          PY
+          exit 0
+
+      - name: Commit ASR results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add clone_results/asr.json clone_results/asr.txt
+          if git diff --cached --quiet; then echo "no new files"; exit 0; fi
+          git commit -m "F5 clone ASR intelligibility (auto) [skip ci]"
+          git pull --rebase origin arena/14d0f047-game-mod
+          git push origin HEAD:arena/14d0f047-game-mod

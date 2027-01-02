@@ -1,0 +1,70 @@
+== HEAD URL1 ==
+HTTP/2 302 
+content-type: text/html; charset=utf-8
+location: https://uc1267c6b1da5e1d9d99776ebd05.dl.dropboxusercontent.com/cd/0/get/DOrldQyJpDLmYHcT4eJsviJff-TBl1eG-7B1-jL7J0Hc8puCg2D7htvWqoNDM8cwoNoDl9TCvkxXnW9YOoi0bq2jiIhfuOADWhwSnkY5wMg09KcEiczKuyd0Z0cGVC0Xz4fTcvj_qn6uVG3ybJoseVil/file?dl=1#
+pragma: no-cache
+referrer-policy: strict-origin-when-cross-origin
+set-cookie: gvc=MzMzMDIyODM4NzIyODA2NTUzNDMxODI1NjAwODYwNzA2OTk4NTc1; Path=/; Expires=Sat, 27 Dec 2031 09:20:37 GMT; HttpOnly; Secure; SameSite=None
+set-cookie: t=E8yJzr_Vrm3EmIz8dWf1HB3P; Path=/; Domain=dropbox.com; Expires=Tue, 28 Dec 2027 09:20:37 GMT; HttpOnly; Secure; SameSite=None
+set-cookie: __Host-js_csrf=E8yJzr_Vrm3EmIz8dWf1HB3P; Path=/; Expires=Tue, 28 Dec 2027 09:20:37 GMT; Secure; SameSite=None
+set-cookie: __Host-ss=wCfBY7bp2E; Path=/; Expires=Tue, 28 Dec 2027 09:20:37 GMT; HttpOnly; Secure; SameSite=Strict
+set-cookie: locale=en; Path=/; Domain=dropbox.com; Expires=Sat, 27 Dec 2031 09:20:37 GMT
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex, nofollow, noimageindex
+x-xss-protection: 1; mode=block
+date: Mon, 28 Dec 2026 09:20:38 GMT
+strict-transport-security: max-age=31536000; includeSubDomains
+server: envoy
+cache-control: no-cache, no-store
+alt-svc: h3=":443"; ma=86400, h3-29=":443"; ma=86400
+vary: Accept-Encoding
+x-dropbox-response-origin: far_remote
+x-dropbox-request-id: 5cbc1240f06249f283ba5a5e6b3229e5
+
+HTTP/2 200 
+content-type: application/json
+== HEAD URL2 ==
+HTTP/2 200 
+content-type: application/json
+accept-ranges: bytes
+cache-control: max-age=60
+content-disposition: inline; filename="FC27_Stage3_Manifests.zip"; filename*=UTF-8''FC27_Stage3_Manifests.zip
+content-security-policy: report-uri https://www.dropbox.com/csp_log?policy_name=blockserver-usercontent ; sandbox allow-forms allow-scripts allow-top-navigation allow-popups
+content-security-policy: form-action 'none' ; report-uri https://www.dropbox.com/csp_log?policy_name=blockserver-noscript ; script-src 'none'
+etag: 1798448753520750n
+pragma: public
+set-cookie: uc_session=3JR4x8G0OvirhRr9vHjZNspvW1yFj7vOfObfuKPmgXNxENxKlyDZwiUiqocopnfg; Domain=dropboxusercontent.com; HttpOnly; Path=/; SameSite=None; Secure
+x-content-type-options: nosniff
+x-server-response-time: 396
+date: Mon, 28 Dec 2026 09:20:38 GMT
+server: envoy
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-robots-tag: noindex, nofollow, noimageindex
+content-length: 12188050
+vary: Accept-Encoding
+x-dropbox-response-origin: far_remote
+x-dropbox-request-id: c38c329c6d5b4582a50c69a46b3229e6
+
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0 11.62M   0  81920   0      0  81849      0   02:28   00:01   02:27  81920100 11.62M 100 11.62M   0      0  7.30M      0   00:01   00:01          81920100 11.62M 100 11.62M   0      0  7.30M      0   00:01   00:01          81920100 11.62M 100 11.62M   0      0  7.30M      0   00:01   00:01          81920
+HTTP:200 SIZE:12188050
+== file ==
+work/fc27_stage3_incoming/FC27_Stage3_Manifests.zip: Zip archive data, at least v2.0 to extract, compression method=deflate
+total 11916
+drwxr-xr-x 2 runner runner     4096 Dec 28 09:20 .
+drwxr-xr-x 9 runner runner     4096 Dec 28 09:20 ..
+-rw-r--r-- 1 runner runner 12188050 Dec 28 09:20 FC27_Stage3_Manifests.zip
+-rw-r--r-- 1 runner runner     3368 Dec 28 09:20 download_log.txt
+
+size=12188050 expected=12188050
+sha256=33895ac7c76bc68168cea4f61198abd40428f75f85143cd3ec0c4e25cf942520
+zip entries=986
+  slices\001__globals__overlay_25136_bluecardwidget_ecsviewprefab_presoverlaysbrt.bin
+  slices\002__globals__careerrealavatarselection_screen_ecsviewprefab_fescreensbrt.bin
+  slices\003__globals__playerinformationbanner_content_ecsviewprefab_presoverlaysbrt.bin
+  slices\004__globals__kickoffprematch_teammanagement_ecsviewprefab_fescreensbrt.bin
+  slices\005__globals__archetype_typeslistitem_ecsviewprefab_fescreensbrt.bin
+  badfile=None

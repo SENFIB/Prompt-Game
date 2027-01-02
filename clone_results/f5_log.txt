@@ -1,0 +1,4 @@
+[f5] loading F5-TTS ...
+[f5] model loaded
+[f5] L1 OK res_type=tuple
+[f5] L2 OK res_type=tuple

@@ -1,0 +1,97 @@
+name: HF recon for Sokhan-goo mirrors
+
+on:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/hf-recon.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Query HF API for Sokhan-goo mirrors + gated status
+        shell: bash
+        run: |
+          set +e
+          mkdir -p sokhan_results
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error
+
+          def get(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return r.status, json.loads(r.read().decode("utf-8", "ignore"))
+              except urllib.error.HTTPError as e:
+                  return e.code, {"error": str(e)}
+              except Exception as e:
+                  return -1, {"error": repr(e)}
+
+          def head(url):
+              req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return r.status
+              except urllib.error.HTTPError as e:
+                  return e.code
+              except Exception as e:
+                  return repr(e)
+
+          out = {}
+          for q in ["sokhan", "ava-negar", "persian f5", "f5 persian", "sokhan-goo"]:
+              st, data = get("https://huggingface.co/api/models?search=" +
+                             urllib.parse.quote(q) + "&limit=30")
+              ids = []
+              if isinstance(data, list):
+                  for m in data:
+                      ids.append({"id": m.get("id"), "gated": m.get("gated"),
+                                  "downloads": m.get("downloads")})
+              out[f"search:{q}"] = {"status": st, "models": ids}
+              print(f"search {q}: http={st} n={len(ids)}", flush=True)
+              for m in ids[:10]:
+                  print("  ", m, flush=True)
+
+          for repo in ["jafarahmadi/sokhan-goo-v1-persian-farsi", "jafarahmadi/ava-negar-v1"]:
+              st, data = get(f"https://huggingface.co/api/models/{repo}")
+              info = {"status": st}
+              if isinstance(data, dict):
+                  info["gated"] = data.get("gated")
+                  sibs = [s.get("rfilename") for s in data.get("siblings", [])]
+                  info["siblings"] = sibs[:40]
+              out[f"repo:{repo}"] = info
+              print(repo, info, flush=True)
+
+          tests = [
+              "https://huggingface.co/jafarahmadi/sokhan-goo-v1-persian-farsi/resolve/main/Sokhan-goo/model.safetensors",
+              "https://huggingface.co/jafarahmadi/sokhan-goo-v1-persian-farsi/resolve/main/vocab.txt",
+              "https://huggingface.co/jafarahmadi/ava-negar-v1/resolve/main/config.json",
+          ]
+          heads = {}
+          for u in tests:
+              heads[u] = head(u)
+              print("HEAD", heads[u], u, flush=True)
+          out["heads"] = heads
+          json.dump(out, open("sokhan_results/hf_recon.json", "w"), ensure_ascii=False, indent=1)
+          print("DONE")
+          PY
+          exit 0
+
+      - name: Commit recon results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sokhan_results/hf_recon.json
+          if git diff --cached --quiet; then echo "no new files"; exit 0; fi
+          git commit -m "HF recon: Sokhan-goo mirrors/gating (auto) [skip ci]"
+          git pull --rebase origin arena/14d0f047-game-mod
+          git push origin HEAD:arena/14d0f047-game-mod

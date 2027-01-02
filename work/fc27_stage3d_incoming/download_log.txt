@@ -1,0 +1,17 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0 35.05M   0 143.9k   0      0 143.9k      0   04:09   00:01   04:08 143.9k100 35.05M 100 35.05M   0      0 20.04M      0   00:01   00:01         143.9k100 35.05M 100 35.05M   0      0 20.04M      0   00:01   00:01         143.9k100 35.05M 100 35.05M   0      0 20.04M      0   00:01   00:01         143.9k
+HTTP:200 SIZE:36754835
+== file ==
+work/fc27_stage3d_incoming/FC27_Stage3d_LocDBs_en.zip: Zip archive data, at least v2.0 to extract, compression method=deflate
+total 35908
+drwxr-xr-x  2 runner runner     4096 Dec 28 13:16 .
+drwxr-xr-x 14 runner runner     4096 Dec 28 13:16 ..
+-rw-r--r--  1 runner runner 36754835 Dec 28 13:16 FC27_Stage3d_LocDBs_en.zip
+-rw-r--r--  1 runner runner      722 Dec 28 13:16 download_log.txt
+
+size=36754835 expected=36754835
+sha256=8233dd875ffb140cb822a8a6c10e47d7398ced6f392c70b01774b63fb0235d58
+zip entries=143 (expect 143)
+badfile=None

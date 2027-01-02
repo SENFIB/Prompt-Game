@@ -1,0 +1,69 @@
+name: Transcribe FC27 Stage3b segments (EN)
+
+on:
+  workflow_dispatch:
+    inputs:
+      zip_url:
+        description: "Direct Dropbox download URL (dl=1) of FC27_Stage3b_Decoded_WAVs.zip"
+        required: false
+        default: ""
+        type: string
+      model:
+        description: "faster-whisper model"
+        required: false
+        default: "small.en"
+        type: string
+  # NOTE: workflow_dispatch lookup only works for workflows registered from the
+  # default branch; on this arena branch a push trigger is what actually runs.
+  push:
+    branches:
+      - arena/14d0f047-game-mod
+    paths:
+      - ".github/workflows/transcribe-stage3b.yml"
+      - "scripts/transcribe_segments.py"
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install faster-whisper
+        run: |
+          python -m pip install --upgrade pip
+          pip install faster-whisper
+      - name: Download decoded WAVs zip
+        env:
+          ZIP_URL: ${{ inputs.zip_url || 'https://www.dropbox.com/scl/fi/k3ugzmphnity303s31je8/FC27_Stage3b_Decoded_WAVs.zip?rlkey=6nj89igrf7zh0rk8euvl2ursw&dl=1' }}
+        run: |
+          curl -L --fail --retry 3 -o stage3b_wavs.zip "$ZIP_URL"
+          ls -lh stage3b_wavs.zip
+          python -c "import zipfile; zipfile.ZipFile('stage3b_wavs.zip').extractall('wavs')"
+          ls wavs | head; ls wavs/*.wav | wc -l
+      - name: Transcribe
+        env:
+          TOKENIZERS_PARALLELISM: "false"
+        run: |
+          python scripts/transcribe_segments.py wavs --out-dir transcript_out --model "${{ inputs.model || 'small.en' }}"
+          ls -lh transcript_out; head -5 transcript_out/segments_transcript_en.txt
+      - name: Commit transcript back to branch
+        run: |
+          mkdir -p transcripts/fc27_stage3b_en
+          cp transcript_out/segments_transcript_en.csv transcript_out/segments_transcript_en.json transcript_out/segments_transcript_en.txt transcripts/fc27_stage3b_en/
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add transcripts/fc27_stage3b_en
+          if git diff --cached --quiet; then echo "no transcript changes"; else git commit -m "Stage3b EN transcript (auto)"; git push; fi
+          ls -lh transcripts/fc27_stage3b_en/
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        if: always()
+        with:
+          name: fc27-stage3b-transcript-en
+          path: transcript_out/
+          retention-days: 14

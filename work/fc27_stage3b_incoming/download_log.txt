@@ -1,0 +1,46 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  88988 100  88988   0      0 197.1k      0                              0100  88988 100  88988   0      0 197.1k      0                              0100  88988 100  88988   0      0 197.0k      0                              0
+HTTP:200 SIZE:88988
+== file ==
+work/fc27_stage3b_incoming/FC27_Stage3b_Assets.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 28 2026 15:17:30, uncompressed size 266, method=deflate
+total 100
+drwxr-xr-x  2 runner runner  4096 Dec 28 11:56 .
+drwxr-xr-x 10 runner runner  4096 Dec 28 11:56 ..
+-rw-r--r--  1 runner runner 88988 Dec 28 11:56 FC27_Stage3b_Assets.zip
+-rw-r--r--  1 runner runner   702 Dec 28 11:56 download_log.txt
+
+size=88988 expected=88988
+sha256=3cce662f5027f9635e15f1126d6b386ab2a80018346d70b40eea80ce019a7158
+zip entries=29 (expect 29)
+  slices\001__globals__default_settings.bin
+  slices\002__globals__default_settings.bin
+  slices\003__globals__default_settings.bin
+  slices\004__globals__default_settings.bin
+  slices\005__globals__default_settings.bin
+  slices\006__globals__default_settings.bin
+  slices\007__globals__default_settings.bin
+  slices\008__globals__default_settings.bin
+  slices\009__globals__default_settings.bin
+  slices\010__globals__default_settings.bin
+  slices\011__globals__default_settings.bin
+  slices\012__globals__default_settings.bin
+  slices\013__globals__default_settings.bin
+  slices\014__globals__default_settings.bin
+  slices\015__globals__default_settings.bin
+  slices\016__globals__default_settings.bin
+  slices\017__globals__default_settings.bin
+  slices\018__globals__default_settings.bin
+  slices\019__globals__default_settings.bin
+  slices\020__globals__default_settings.bin
+  slices\021__globals__default_settings.bin
+  slices\022__globals__default_settings.bin
+  slices\023__globals__telstarmainmenubackground_ecsviewprefab_telstarbackgroundsbrt.bin
+  slices\024__globals__kickoffprematch_teammanagement_ecsviewprefab_fescreensbrt.bin
+  slices\025__globals__kickoffprematch_template_ecsviewprefab_fescreensbrt.bin
+  slices\026__globals__rivalry_menu_ecsviewprefab_fescreensbrt.bin
+  slices\027__globals__careerrealavatarselection_screen_ecsviewprefab_fescreensbrt.bin
+  extraction_report.csv
+  extraction_report.txt
+badfile=None

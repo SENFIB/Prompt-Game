@@ -1,0 +1,840 @@
+{
+ "arabicsa": {
+  "big_endian": false,
+  "total": 64,
+  "ne": 32,
+  "nr": 32,
+  "nc": 0,
+  "strings_off": 2724,
+  "meta_off": 0,
+  "meta_size": 0,
+  "ebx": [
+   {
+    "name": "fonts/ligaftexto-black",
+    "size": 318,
+    "sha1": "87e5091eba42a213e632478f3695853b110ccf66"
+   },
+   {
+    "name": "fonts/serieabarlow-semibold",
+    "size": 328,
+    "sha1": "4cc63305c05dccd4fc4d4c09a74528aa62989c0c"
+   },
+   {
+    "name": "fonts/jalliya",
+    "size": 300,
+    "sha1": "44bd971fd1fdb775554c0051abf18ce3f7465f30"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-regular",
+    "size": 332,
+    "sha1": "3420d12058a55876c09d46b13f8668e82e0d7658"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-regular",
+    "size": 372,
+    "sha1": "4d6e27793917cded880531531469237dade9d712"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-bold",
+    "size": 326,
+    "sha1": "0978cefcc1bdd47e1d09e6415c758247a116c369"
+   },
+   {
+    "name": "fonts/lffp-bold",
+    "size": 304,
+    "sha1": "03a7dd73200166e0bf079601da944e13fdc68664"
+   },
+   {
+    "name": "fonts/eacondbolditalic",
+    "size": 318,
+    "sha1": "40a455f2700ca995d1796f3a6353a8cb52623245"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-light",
+    "size": 344,
+    "sha1": "b30b0f945821582ecca23a164567c33610fa79f9"
+   },
+   {
+    "name": "fonts/serieamono-digitsbold",
+    "size": 328,
+    "sha1": "7dd6e5cb91ddb6984d9066b5356601d80ce11bb9"
+   },
+   {
+    "name": "fonts/ligaftexto-semibold",
+    "size": 324,
+    "sha1": "8540b0f5480aa5da3b90feb6dcf142ef90a84b7d"
+   },
+   {
+    "name": "fonts/serieajamjuree-bold",
+    "size": 324,
+    "sha1": "07a5cf9ea89b293daef3bab3b528333c57d97503"
+   },
+   {
+    "name": "fonts/winsoftpro-med",
+    "size": 314,
+    "sha1": "d0647dd927ef786bc692ead2ee4a8ae45ced1b1a"
+   },
+   {
+    "name": "fonts/lffp-regular",
+    "size": 310,
+    "sha1": "43fee249f62e4cb015fc735795e424588b134b4d"
+   },
+   {
+    "name": "fonts/eabold",
+    "size": 298,
+    "sha1": "67092abbe81e2cdbf041ac5bca68384b544f362b"
+   },
+   {
+    "name": "fonts/ligafdorsales-regular",
+    "size": 320,
+    "sha1": "243272cbc89921f573f5b6f7eff50042198aa7d0"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-medium",
+    "size": 330,
+    "sha1": "5e5b48aebac0778ed49cee051707f0b581f551eb"
+   },
+   {
+    "name": "fonts/efl-bold",
+    "size": 302,
+    "sha1": "2b9ae3d66a9f8fc081dbbe467bdab94c7633b894"
+   },
+   {
+    "name": "fonts/eaexpandedheavy",
+    "size": 316,
+    "sha1": "c2fbe4d876b7f69fd43649d1e95be7f9e2f38f47"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsanscondensed-medium",
+    "size": 348,
+    "sha1": "14b9e01060a60d9fb6e514e462ca1446d74bc966"
+   },
+   {
+    "name": "fonts/fc-rimeecs-arabic",
+    "size": 324,
+    "sha1": "925c48330ef92979565923faf328c73d7ac0ada0"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-bold",
+    "size": 342,
+    "sha1": "22ae01fcb1e93a452d9d2e791516f5a60eabe4a0"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansexpanded-heavy",
+    "size": 378,
+    "sha1": "1a322b0afdb958662002986e4cc3ecbc608b4fe1"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-heavy",
+    "size": 344,
+    "sha1": "f57aa29c447dd1fb80777050aa2c627ff06190eb"
+   },
+   {
+    "name": "fonts/eacondblackitalic",
+    "size": 320,
+    "sha1": "eff14a26b423573cb8de2047ad755023acf7cb8a"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-bold",
+    "size": 374,
+    "sha1": "b0284737933d2a2e85a5291daee24420513b6483"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansmono-regular",
+    "size": 348,
+    "sha1": "c26c29d66ae40c21be704cac710dd1a7f9264d76"
+   },
+   {
+    "name": "fonts/eaexpandedbold-digits",
+    "size": 328,
+    "sha1": "18d84937dc1b13f905a505b27753a0416be9a0da"
+   },
+   {
+    "name": "fonts/eaexpandedlight",
+    "size": 316,
+    "sha1": "04fe54482e4ab6d9d41a725c880de947a5de8e55"
+   },
+   {
+    "name": "fonts/eamedium",
+    "size": 302,
+    "sha1": "acc1f5393101860dfedd37bc06243fdc347e9385"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansmono-regular",
+    "size": 380,
+    "sha1": "7faf66889fb5a30b1b3e07cc142a4eb9df77297f"
+   },
+   {
+    "name": "fonts/efl-black",
+    "size": 304,
+    "sha1": "2518d67d51cfa6f1f5f997c2d26d4193ad8eb1d6"
+   }
+  ],
+  "res": [
+   {
+    "name": "fonts/ligaftexto-black",
+    "size": 299900,
+    "sha1": "84f9625b4b1031c3ee65c9ab2e5bda04763bcbaa",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 7070153651530120353
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansmono-regular",
+    "size": 59256,
+    "sha1": "3e808c418c9630a1c4eec03246d2e5a85fbc0a50",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5813130777031375759
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-regular",
+    "size": 120100,
+    "sha1": "36343f5e05abe27330f77800f2d10c21283785d8",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 8902707892113770649
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-bold",
+    "size": 119044,
+    "sha1": "5d50eaa1e845c7cbdaa5664e883824f0d370242a",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5373621349624632527
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-bold",
+    "size": 119024,
+    "sha1": "fa337e10a863c05ba89e62c4895cb0d5dcef1717",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9384299203212841647
+   },
+   {
+    "name": "fonts/efl-bold",
+    "size": 300624,
+    "sha1": "b2b2894352789cb1d3c91fbcefcd8d92a90e7a1a",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 13841093253199665471
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-light",
+    "size": 119908,
+    "sha1": "733d997b1c618023099b406b855ce38c19c172c3",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 6228723364472880103
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansexpanded-heavy",
+    "size": 118704,
+    "sha1": "655965dc5577e72e580688282e1e86d09a9a6eb7",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 11287192169930767007
+   },
+   {
+    "name": "fonts/ligafdorsales-regular",
+    "size": 268784,
+    "sha1": "04b890ddcadcbd1d765e3a90508daeaa836f9381",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5350125543538055917
+   },
+   {
+    "name": "fonts/lffp-regular",
+    "size": 291056,
+    "sha1": "e67cecc0f4e38e641e57f9ccc26107225f133e45",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5234940796963952453
+   },
+   {
+    "name": "fonts/eacondbolditalic",
+    "size": 288816,
+    "sha1": "8cab06e00030b30ba607a24ec754ff98a8ce3249",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 8550436812758710073
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansmono-regular",
+    "size": 59248,
+    "sha1": "0122f41c78358a4eb17d5cb29e077bd16ab07dfa",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 7178144358317351049
+   },
+   {
+    "name": "fonts/efl-black",
+    "size": 297776,
+    "sha1": "01e58640aa0eeca07f2d10756ef74e928e962127",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 12930400187803634567
+   },
+   {
+    "name": "fonts/serieabarlow-semibold",
+    "size": 297840,
+    "sha1": "0d9d0e3fbbe5f8127e2166c9af8e1e3fed3216a7",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 11615950327161004209
+   },
+   {
+    "name": "fonts/eaexpandedlight",
+    "size": 290820,
+    "sha1": "2537056ca215b016e15278bacb9471ce784c7258",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5532033022352572825
+   },
+   {
+    "name": "fonts/jalliya",
+    "size": 408292,
+    "sha1": "1d0a406b7ae63d7594b2776695c7dccdce63e4e1",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9329366707077532779
+   },
+   {
+    "name": "fonts/ligaftexto-semibold",
+    "size": 298684,
+    "sha1": "0a66a4c5614881b43bb5f26ee3b693277bb08ab6",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 3062045697254574955
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsanscondensed-medium",
+    "size": 119396,
+    "sha1": "22d3c6c5a938507f1c0050c7a5fe52cd4847aa90",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9429520885295764691
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-medium",
+    "size": 119264,
+    "sha1": "1a4f4dfaa8b6a6620516526d2a6c55e371cddb42",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 8122466156164176437
+   },
+   {
+    "name": "fonts/eamedium",
+    "size": 290132,
+    "sha1": "4bf2262a15e861029de585492651d840254ce4a4",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 17011310251686344065
+   },
+   {
+    "name": "fonts/eabold",
+    "size": 288776,
+    "sha1": "fd0aa1a238f85afa99bacf76179cce4e45965229",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 4894265952973239515
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-regular",
+    "size": 120088,
+    "sha1": "a837c819e47dc136e7b036f6489ebba819d6c8ce",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 16625590049390853293
+   },
+   {
+    "name": "fonts/eacondblackitalic",
+    "size": 288536,
+    "sha1": "21ea4b124aee4058dc88cb34438235d86fa59635",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 17211647968550587895
+   },
+   {
+    "name": "fonts/serieajamjuree-bold",
+    "size": 289216,
+    "sha1": "de909de803020b7153a0aaf15e97d063543bf7fa",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 521512744406139217
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-bold",
+    "size": 119692,
+    "sha1": "177713a9e9ede8b6f323211c6585d3da56045ef6",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 6827435761369423731
+   },
+   {
+    "name": "fonts/lffp-bold",
+    "size": 289960,
+    "sha1": "585112bdf44864f8d6af28e293aba31c5ef3658b",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9942501427410438463
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-heavy",
+    "size": 609096,
+    "sha1": "6f43cc2e5f5dd9f13c785503cdfc46c3af9bee60",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 4679032605624846299
+   },
+   {
+    "name": "fonts/eaexpandedheavy",
+    "size": 609076,
+    "sha1": "54445c0d2b834655e65368d0f94d6d63654817ab",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 1917818175141869235
+   },
+   {
+    "name": "fonts/winsoftpro-med",
+    "size": 55184,
+    "sha1": "9c8c36ba454b88c77a965c04e80360587d8262da",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9410609596159102703
+   },
+   {
+    "name": "fonts/serieamono-digitsbold",
+    "size": 5908,
+    "sha1": "390190a8b3eb19c59153b4dac09c8cf33f3d255b",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 7822584391811219673
+   },
+   {
+    "name": "fonts/fc-rimeecs-arabic",
+    "size": 56964,
+    "sha1": "2f144315601ac6f0a5089d62129316970d72c90f",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 16429922202298883453
+   },
+   {
+    "name": "fonts/eaexpandedbold-digits",
+    "size": 5512,
+    "sha1": "61cd5958c37375b7cc61185a63183d6e12483e1d",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9159211683303110239
+   }
+  ],
+  "chunks": [],
+  "meta_len": 0
+ },
+ "english": {
+  "big_endian": false,
+  "total": 60,
+  "ne": 30,
+  "nr": 30,
+  "nc": 0,
+  "strings_off": 2556,
+  "meta_off": 0,
+  "meta_size": 0,
+  "ebx": [
+   {
+    "name": "fonts/ligaftexto-black",
+    "size": 318,
+    "sha1": "87e5091eba42a213e632478f3695853b110ccf66"
+   },
+   {
+    "name": "fonts/serieabarlow-semibold",
+    "size": 328,
+    "sha1": "4cc63305c05dccd4fc4d4c09a74528aa62989c0c"
+   },
+   {
+    "name": "fonts/jalliya",
+    "size": 300,
+    "sha1": "44bd971fd1fdb775554c0051abf18ce3f7465f30"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-regular",
+    "size": 332,
+    "sha1": "3420d12058a55876c09d46b13f8668e82e0d7658"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-regular",
+    "size": 372,
+    "sha1": "4d6e27793917cded880531531469237dade9d712"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-bold",
+    "size": 326,
+    "sha1": "0978cefcc1bdd47e1d09e6415c758247a116c369"
+   },
+   {
+    "name": "fonts/lffp-bold",
+    "size": 304,
+    "sha1": "03a7dd73200166e0bf079601da944e13fdc68664"
+   },
+   {
+    "name": "fonts/eacondbolditalic",
+    "size": 318,
+    "sha1": "40a455f2700ca995d1796f3a6353a8cb52623245"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-light",
+    "size": 344,
+    "sha1": "b30b0f945821582ecca23a164567c33610fa79f9"
+   },
+   {
+    "name": "fonts/serieamono-digitsbold",
+    "size": 328,
+    "sha1": "7dd6e5cb91ddb6984d9066b5356601d80ce11bb9"
+   },
+   {
+    "name": "fonts/ligaftexto-semibold",
+    "size": 324,
+    "sha1": "8540b0f5480aa5da3b90feb6dcf142ef90a84b7d"
+   },
+   {
+    "name": "fonts/serieajamjuree-bold",
+    "size": 324,
+    "sha1": "07a5cf9ea89b293daef3bab3b528333c57d97503"
+   },
+   {
+    "name": "fonts/lffp-regular",
+    "size": 310,
+    "sha1": "43fee249f62e4cb015fc735795e424588b134b4d"
+   },
+   {
+    "name": "fonts/eabold",
+    "size": 298,
+    "sha1": "67092abbe81e2cdbf041ac5bca68384b544f362b"
+   },
+   {
+    "name": "fonts/ligafdorsales-regular",
+    "size": 320,
+    "sha1": "243272cbc89921f573f5b6f7eff50042198aa7d0"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-medium",
+    "size": 330,
+    "sha1": "5e5b48aebac0778ed49cee051707f0b581f551eb"
+   },
+   {
+    "name": "fonts/efl-bold",
+    "size": 302,
+    "sha1": "2b9ae3d66a9f8fc081dbbe467bdab94c7633b894"
+   },
+   {
+    "name": "fonts/eaexpandedheavy",
+    "size": 316,
+    "sha1": "c2fbe4d876b7f69fd43649d1e95be7f9e2f38f47"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsanscondensed-medium",
+    "size": 348,
+    "sha1": "14b9e01060a60d9fb6e514e462ca1446d74bc966"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-bold",
+    "size": 342,
+    "sha1": "22ae01fcb1e93a452d9d2e791516f5a60eabe4a0"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansexpanded-heavy",
+    "size": 378,
+    "sha1": "1a322b0afdb958662002986e4cc3ecbc608b4fe1"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-heavy",
+    "size": 344,
+    "sha1": "f57aa29c447dd1fb80777050aa2c627ff06190eb"
+   },
+   {
+    "name": "fonts/eacondblackitalic",
+    "size": 320,
+    "sha1": "eff14a26b423573cb8de2047ad755023acf7cb8a"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-bold",
+    "size": 374,
+    "sha1": "b0284737933d2a2e85a5291daee24420513b6483"
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansmono-regular",
+    "size": 348,
+    "sha1": "c26c29d66ae40c21be704cac710dd1a7f9264d76"
+   },
+   {
+    "name": "fonts/eaexpandedbold-digits",
+    "size": 328,
+    "sha1": "18d84937dc1b13f905a505b27753a0416be9a0da"
+   },
+   {
+    "name": "fonts/eaexpandedlight",
+    "size": 316,
+    "sha1": "04fe54482e4ab6d9d41a725c880de947a5de8e55"
+   },
+   {
+    "name": "fonts/eamedium",
+    "size": 302,
+    "sha1": "acc1f5393101860dfedd37bc06243fdc347e9385"
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansmono-regular",
+    "size": 380,
+    "sha1": "7faf66889fb5a30b1b3e07cc142a4eb9df77297f"
+   },
+   {
+    "name": "fonts/efl-black",
+    "size": 304,
+    "sha1": "2518d67d51cfa6f1f5f997c2d26d4193ad8eb1d6"
+   }
+  ],
+  "res": [
+   {
+    "name": "fonts/ligaftexto-black",
+    "size": 299900,
+    "sha1": "84f9625b4b1031c3ee65c9ab2e5bda04763bcbaa",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 7070153651530120353
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansmono-regular",
+    "size": 59256,
+    "sha1": "3e808c418c9630a1c4eec03246d2e5a85fbc0a50",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5813130777031375759
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-regular",
+    "size": 120100,
+    "sha1": "36343f5e05abe27330f77800f2d10c21283785d8",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 8902707892113770649
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsans-bold",
+    "size": 119044,
+    "sha1": "5d50eaa1e845c7cbdaa5664e883824f0d370242a",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5373621349624632527
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-bold",
+    "size": 119024,
+    "sha1": "fa337e10a863c05ba89e62c4895cb0d5dcef1717",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9384299203212841647
+   },
+   {
+    "name": "fonts/efl-bold",
+    "size": 300624,
+    "sha1": "b2b2894352789cb1d3c91fbcefcd8d92a90e7a1a",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 13841093253199665471
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-light",
+    "size": 119908,
+    "sha1": "733d997b1c618023099b406b855ce38c19c172c3",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 6228723364472880103
+   },
+   {
+    "name": "broadcasting/opticks/fcoptickstheme/fonts/ttf/fc_cruyffsansexpanded-heavy",
+    "size": 118704,
+    "sha1": "655965dc5577e72e580688282e1e86d09a9a6eb7",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 11287192169930767007
+   },
+   {
+    "name": "fonts/ligafdorsales-regular",
+    "size": 268784,
+    "sha1": "04b890ddcadcbd1d765e3a90508daeaa836f9381",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5350125543538055917
+   },
+   {
+    "name": "fonts/lffp-regular",
+    "size": 291056,
+    "sha1": "e67cecc0f4e38e641e57f9ccc26107225f133e45",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5234940796963952453
+   },
+   {
+    "name": "fonts/eacondbolditalic",
+    "size": 288816,
+    "sha1": "8cab06e00030b30ba607a24ec754ff98a8ce3249",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 8550436812758710073
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansmono-regular",
+    "size": 59248,
+    "sha1": "0122f41c78358a4eb17d5cb29e077bd16ab07dfa",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 7178144358317351049
+   },
+   {
+    "name": "fonts/efl-black",
+    "size": 297776,
+    "sha1": "01e58640aa0eeca07f2d10756ef74e928e962127",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 12930400187803634567
+   },
+   {
+    "name": "fonts/serieabarlow-semibold",
+    "size": 297840,
+    "sha1": "0d9d0e3fbbe5f8127e2166c9af8e1e3fed3216a7",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 11615950327161004209
+   },
+   {
+    "name": "fonts/eaexpandedlight",
+    "size": 290820,
+    "sha1": "2537056ca215b016e15278bacb9471ce784c7258",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 5532033022352572825
+   },
+   {
+    "name": "fonts/jalliya",
+    "size": 408292,
+    "sha1": "1d0a406b7ae63d7594b2776695c7dccdce63e4e1",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9329366707077532779
+   },
+   {
+    "name": "fonts/ligaftexto-semibold",
+    "size": 298684,
+    "sha1": "0a66a4c5614881b43bb5f26ee3b693277bb08ab6",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 3062045697254574955
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsanscondensed-medium",
+    "size": 119396,
+    "sha1": "22d3c6c5a938507f1c0050c7a5fe52cd4847aa90",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9429520885295764691
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-medium",
+    "size": 119264,
+    "sha1": "1a4f4dfaa8b6a6620516526d2a6c55e371cddb42",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 8122466156164176437
+   },
+   {
+    "name": "fonts/eamedium",
+    "size": 290132,
+    "sha1": "4bf2262a15e861029de585492651d840254ce4a4",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 17011310251686344065
+   },
+   {
+    "name": "fonts/eabold",
+    "size": 288776,
+    "sha1": "fd0aa1a238f85afa99bacf76179cce4e45965229",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 4894265952973239515
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsans-regular",
+    "size": 120088,
+    "sha1": "a837c819e47dc136e7b036f6489ebba819d6c8ce",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 16625590049390853293
+   },
+   {
+    "name": "fonts/eacondblackitalic",
+    "size": 288536,
+    "sha1": "21ea4b124aee4058dc88cb34438235d86fa59635",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 17211647968550587895
+   },
+   {
+    "name": "fonts/serieajamjuree-bold",
+    "size": 289216,
+    "sha1": "de909de803020b7153a0aaf15e97d063543bf7fa",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 521512744406139217
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-bold",
+    "size": 119692,
+    "sha1": "177713a9e9ede8b6f323211c6585d3da56045ef6",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 6827435761369423731
+   },
+   {
+    "name": "fonts/lffp-bold",
+    "size": 289960,
+    "sha1": "585112bdf44864f8d6af28e293aba31c5ef3658b",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9942501427410438463
+   },
+   {
+    "name": "fonts/fc-rimeecs-cruyffsansexpanded-heavy",
+    "size": 609096,
+    "sha1": "6f43cc2e5f5dd9f13c785503cdfc46c3af9bee60",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 4679032605624846299
+   },
+   {
+    "name": "fonts/eaexpandedheavy",
+    "size": 609076,
+    "sha1": "54445c0d2b834655e65368d0f94d6d63654817ab",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 1917818175141869235
+   },
+   {
+    "name": "fonts/serieamono-digitsbold",
+    "size": 5908,
+    "sha1": "390190a8b3eb19c59153b4dac09c8cf33f3d255b",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 7822584391811219673
+   },
+   {
+    "name": "fonts/eaexpandedbold-digits",
+    "size": 5512,
+    "sha1": "61cd5958c37375b7cc61185a63183d6e12483e1d",
+    "rtype": 104436933,
+    "rmeta": "00000000000000000000000000000000",
+    "rid": 9159211683303110239
+   }
+  ],
+  "chunks": [],
+  "meta_len": 0
+ }
+}

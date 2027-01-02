@@ -1,0 +1,26 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100   5717 100   5717   0      0  11725      0                              0100   5717 100   5717   0      0  11723      0                              0100   5717 100   5717   0      0  11722      0                              0
+HTTP:200 SIZE:5717
+== file ==
+work/fc27_stage3h_incoming/FC27_Stage3h_Fonts.zip: Zip archive data, made by v2.0, extract using at least v2.0, last modified Dec 28 2026 18:16:00, uncompressed size 458, method=deflate
+total 20
+drwxr-xr-x  2 runner runner 4096 Dec 28 14:57 .
+drwxr-xr-x 17 runner runner 4096 Dec 28 14:57 ..
+-rw-r--r--  1 runner runner 5717 Dec 28 14:57 FC27_Stage3h_Fonts.zip
+-rw-r--r--  1 runner runner  700 Dec 28 14:57 download_log.txt
+
+size=5717 expected=5717
+sha256=f92e52b9fbdcc3779c6099b3d77f379a245ebb0d5f040edddda48f8b9e098b92
+zip entries=9 (expect 9)
+  slices\001__globals__fc_gameconfig.bin
+  slices\002__globals__fc_gameconfig.bin
+  slices\003__globals__fc_gameconfig.bin
+  slices\004__globals__fc_gameconfig.bin
+  slices\005__globals__fc_gameconfig.bin
+  slices\006__globals__fc_gameconfig.bin
+  slices\007__globals__fc_gameconfig.bin
+  extraction_report.csv
+  extraction_report.txt
+badfile=None

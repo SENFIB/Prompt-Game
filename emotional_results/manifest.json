@@ -1,0 +1,693 @@
+{
+ "engine": "Chatterbox Persian Expressive (ramin-mahmoodi t3_fa_expressive.safetensors on ResembleAI/chatterbox base)",
+ "device": "cpu",
+ "seed": 42,
+ "dataset_inspection": {
+  "female": {
+   "zip": "shemo_female.zip",
+   "zip_mb": 374.4,
+   "wav_files": 1263,
+   "labelled_files": 1263,
+   "speakers": 31,
+   "per_emotion": {
+    "anger": 455,
+    "fear": 22,
+    "happiness": 111,
+    "neutral": 284,
+    "sadness": 271,
+    "surprise": 120
+   }
+  },
+  "male": {
+   "zip": "shemo_male.zip",
+   "zip_mb": 496.6,
+   "wav_files": 1737,
+   "labelled_files": 1737,
+   "speakers": 56,
+   "per_emotion": {
+    "anger": 604,
+    "fear": 16,
+    "happiness": 90,
+    "neutral": 744,
+    "sadness": 178,
+    "surprise": 105
+   }
+  }
+ },
+ "hf_sharif_inspection": {
+  "repo": "pariajm/sharif_emotional_speech_dataset",
+  "file_count": 3,
+  "sample_files": [
+   ".gitattributes",
+   "README.md",
+   "shemo.json"
+  ],
+  "extensions": {
+   "gitattributes": 1,
+   "md": 1,
+   "json": 1
+  }
+ },
+ "results": [
+  {
+   "tag": "goal_A_baseline",
+   "file": "goal_A_baseline.wav",
+   "text": "گل! چه شوتی زد! استادیوم منفجر شد!",
+   "method": {
+    "emotion": "happiness",
+    "method": "A baseline (no ref)"
+   },
+   "params": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 32.0,
+   "valid": true,
+   "duration_s": 2.44,
+   "sample_rate": 24000,
+   "rms": 0.15318,
+   "rms_db": -16.3,
+   "peak": 1.0,
+   "logrms_std": 1.738,
+   "f0_median_hz": 157.2,
+   "f0_iqr_pct": 56.5,
+   "f0_std_hz": 56.5
+  },
+  {
+   "tag": "goal_B_emoref",
+   "file": "goal_B_emoref.wav",
+   "text": "گل! چه شوتی زد! استادیوم منفجر شد!",
+   "method": {
+    "emotion": "happiness",
+    "method": "B emotion-ref (ShEMO male)",
+    "ref": "M11H03.wav"
+   },
+   "params": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 27.9,
+   "valid": true,
+   "duration_s": 3.56,
+   "sample_rate": 24000,
+   "rms": 0.01856,
+   "rms_db": -34.6,
+   "peak": 0.1534,
+   "logrms_std": 1.2863,
+   "f0_median_hz": 99.9,
+   "f0_iqr_pct": 13.6,
+   "f0_std_hz": 56.0
+  },
+  {
+   "tag": "goal_C_best",
+   "file": "goal_C_best.wav",
+   "text": "گل! چه شوتی زد! استادیوم منفجر شد!",
+   "method": {
+    "emotion": "happiness",
+    "method": "C best combo (emotion-ref + cfg0.35 + temp0.8)",
+    "ref": "M11H03.wav"
+   },
+   "params": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.35,
+    "temperature": 0.8
+   },
+   "gen_seconds": 24.9,
+   "valid": true,
+   "duration_s": 3.08,
+   "sample_rate": 24000,
+   "rms": 0.0193,
+   "rms_db": -34.3,
+   "peak": 0.1502,
+   "logrms_std": 1.1442,
+   "f0_median_hz": 99.9,
+   "f0_iqr_pct": 12.3,
+   "f0_std_hz": 19.9
+  },
+  {
+   "tag": "anger_A_baseline",
+   "file": "anger_A_baseline.wav",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "method": {
+    "emotion": "anger",
+    "method": "A baseline (no ref)"
+   },
+   "params": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 33.2,
+   "valid": true,
+   "duration_s": 4.28,
+   "sample_rate": 24000,
+   "rms": 0.04927,
+   "rms_db": -26.1,
+   "peak": 0.387,
+   "logrms_std": 1.6181,
+   "f0_median_hz": 100.1,
+   "f0_iqr_pct": 16.1,
+   "f0_std_hz": 38.8
+  },
+  {
+   "tag": "anger_B_emoref",
+   "file": "anger_B_emoref.wav",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "method": {
+    "emotion": "anger",
+    "method": "B emotion-ref (ShEMO male)",
+    "ref": "M03A17.wav"
+   },
+   "params": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 27.9,
+   "valid": true,
+   "duration_s": 3.58,
+   "sample_rate": 24000,
+   "rms": 0.10009,
+   "rms_db": -20.0,
+   "peak": 0.8908,
+   "logrms_std": 1.377,
+   "f0_median_hz": 245.0,
+   "f0_iqr_pct": 26.5,
+   "f0_std_hz": 60.3
+  },
+  {
+   "tag": "anger_C_best",
+   "file": "anger_C_best.wav",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "method": {
+    "emotion": "anger",
+    "method": "C best combo (emotion-ref + cfg0.35 + temp0.8)",
+    "ref": "M03A17.wav"
+   },
+   "params": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.35,
+    "temperature": 0.8
+   },
+   "gen_seconds": 27.1,
+   "valid": true,
+   "duration_s": 3.54,
+   "sample_rate": 24000,
+   "rms": 0.11366,
+   "rms_db": -18.9,
+   "peak": 0.968,
+   "logrms_std": 1.3353,
+   "f0_median_hz": 247.3,
+   "f0_iqr_pct": 17.2,
+   "f0_std_hz": 56.6
+  },
+  {
+   "tag": "sad_A_baseline",
+   "file": "sad_A_baseline.wav",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "method": {
+    "emotion": "sadness",
+    "method": "A baseline (no ref)"
+   },
+   "params": {
+    "exaggeration": 0.45,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 18.0,
+   "valid": true,
+   "duration_s": 2.26,
+   "sample_rate": 24000,
+   "rms": 0.08244,
+   "rms_db": -21.7,
+   "peak": 0.7415,
+   "logrms_std": 1.1662,
+   "f0_median_hz": 232.9,
+   "f0_iqr_pct": 18.6,
+   "f0_std_hz": 41.1
+  },
+  {
+   "tag": "sad_B_emoref",
+   "file": "sad_B_emoref.wav",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "method": {
+    "emotion": "sadness",
+    "method": "B emotion-ref (ShEMO male)",
+    "ref": "M04S09.wav"
+   },
+   "params": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 25.4,
+   "valid": true,
+   "duration_s": 3.12,
+   "sample_rate": 24000,
+   "rms": 0.06346,
+   "rms_db": -23.9,
+   "peak": 0.4385,
+   "logrms_std": 2.1991,
+   "f0_median_hz": 79.2,
+   "f0_iqr_pct": 92.0,
+   "f0_std_hz": 64.9
+  },
+  {
+   "tag": "sad_C_best",
+   "file": "sad_C_best.wav",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "method": {
+    "emotion": "sadness",
+    "method": "C best combo (emotion-ref + cfg0.35 + temp0.8)",
+    "ref": "M04S09.wav"
+   },
+   "params": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.35,
+    "temperature": 0.8
+   },
+   "gen_seconds": 24.0,
+   "valid": true,
+   "duration_s": 2.92,
+   "sample_rate": 24000,
+   "rms": 0.0654,
+   "rms_db": -23.7,
+   "peak": 0.5065,
+   "logrms_std": 2.265,
+   "f0_median_hz": 72.8,
+   "f0_iqr_pct": 101.6,
+   "f0_std_hz": 68.2
+  },
+  {
+   "tag": "fear_A_baseline",
+   "file": "fear_A_baseline.wav",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "method": {
+    "emotion": "fear",
+    "method": "A baseline (no ref)"
+   },
+   "params": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 29.2,
+   "valid": true,
+   "duration_s": 3.64,
+   "sample_rate": 24000,
+   "rms": 0.08142,
+   "rms_db": -21.8,
+   "peak": 0.5132,
+   "logrms_std": 2.2663,
+   "f0_median_hz": 73.5,
+   "f0_iqr_pct": 18.8,
+   "f0_std_hz": 73.1
+  },
+  {
+   "tag": "fear_B_emoref",
+   "file": "fear_B_emoref.wav",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "method": {
+    "emotion": "fear",
+    "method": "B emotion-ref (ShEMO male)",
+    "ref": "M07F02.wav"
+   },
+   "params": {
+    "exaggeration": 0.68,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 35.4,
+   "valid": true,
+   "duration_s": 4.18,
+   "sample_rate": 24000,
+   "rms": 0.10201,
+   "rms_db": -19.8,
+   "peak": 0.6848,
+   "logrms_std": 2.5388,
+   "f0_median_hz": 177.9,
+   "f0_iqr_pct": 22.8,
+   "f0_std_hz": 39.4
+  },
+  {
+   "tag": "fear_C_best",
+   "file": "fear_C_best.wav",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "method": {
+    "emotion": "fear",
+    "method": "C best combo (emotion-ref + cfg0.35 + temp0.8)",
+    "ref": "M07F02.wav"
+   },
+   "params": {
+    "exaggeration": 0.68,
+    "cfg_weight": 0.35,
+    "temperature": 0.8
+   },
+   "gen_seconds": 61.6,
+   "valid": true,
+   "duration_s": 7.62,
+   "sample_rate": 24000,
+   "rms": 0.09333,
+   "rms_db": -20.6,
+   "peak": 0.7929,
+   "logrms_std": 2.4927,
+   "f0_median_hz": 181.2,
+   "f0_iqr_pct": 24.7,
+   "f0_std_hz": 49.7
+  },
+  {
+   "tag": "surprise_A_baseline",
+   "file": "surprise_A_baseline.wav",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "method": {
+    "emotion": "surprise",
+    "method": "A baseline (no ref)"
+   },
+   "params": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 39.1,
+   "valid": true,
+   "duration_s": 4.66,
+   "sample_rate": 24000,
+   "rms": 0.07511,
+   "rms_db": -22.5,
+   "peak": 0.65,
+   "logrms_std": 2.2169,
+   "f0_median_hz": 184.6,
+   "f0_iqr_pct": 22.4,
+   "f0_std_hz": 55.1
+  },
+  {
+   "tag": "surprise_B_emoref",
+   "file": "surprise_B_emoref.wav",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "method": {
+    "emotion": "surprise",
+    "method": "B emotion-ref (ShEMO male)",
+    "ref": "M03W04.wav"
+   },
+   "params": {
+    "exaggeration": 0.68,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 24.4,
+   "valid": true,
+   "duration_s": 3.06,
+   "sample_rate": 24000,
+   "rms": 0.06926,
+   "rms_db": -23.2,
+   "peak": 0.4176,
+   "logrms_std": 2.1858,
+   "f0_median_hz": 171.3,
+   "f0_iqr_pct": 25.7,
+   "f0_std_hz": 59.6
+  },
+  {
+   "tag": "surprise_C_best",
+   "file": "surprise_C_best.wav",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "method": {
+    "emotion": "surprise",
+    "method": "C best combo (emotion-ref + cfg0.35 + temp0.8)",
+    "ref": "M03W04.wav"
+   },
+   "params": {
+    "exaggeration": 0.68,
+    "cfg_weight": 0.35,
+    "temperature": 0.8
+   },
+   "gen_seconds": 24.1,
+   "valid": true,
+   "duration_s": 2.94,
+   "sample_rate": 24000,
+   "rms": 0.06889,
+   "rms_db": -23.2,
+   "peak": 0.3544,
+   "logrms_std": 1.8906,
+   "f0_median_hz": 158.6,
+   "f0_iqr_pct": 12.6,
+   "f0_std_hz": 69.2
+  },
+  {
+   "tag": "neutral_A_baseline",
+   "file": "neutral_A_baseline.wav",
+   "text": "وضعیت بازی همچنان بدون گل باقی مونده.",
+   "method": {
+    "emotion": "neutral",
+    "method": "A baseline (no ref)"
+   },
+   "params": {
+    "exaggeration": 0.45,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 23.3,
+   "valid": true,
+   "duration_s": 2.94,
+   "sample_rate": 24000,
+   "rms": 0.07298,
+   "rms_db": -22.7,
+   "peak": 0.5554,
+   "logrms_std": 2.1918,
+   "f0_median_hz": 155.7,
+   "f0_iqr_pct": 14.5,
+   "f0_std_hz": 26.7
+  },
+  {
+   "tag": "neutral_B_emoref",
+   "file": "neutral_B_emoref.wav",
+   "text": "وضعیت بازی همچنان بدون گل باقی مونده.",
+   "method": {
+    "emotion": "neutral",
+    "method": "B neutral-ref (control)",
+    "ref": "M02N02.wav"
+   },
+   "params": {
+    "exaggeration": 0.45,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 30.2,
+   "valid": true,
+   "duration_s": 3.38,
+   "sample_rate": 24000,
+   "rms": 0.10189,
+   "rms_db": -19.8,
+   "peak": 0.9943,
+   "logrms_std": 1.5697,
+   "f0_median_hz": 103.6,
+   "f0_iqr_pct": 15.0,
+   "f0_std_hz": 29.0
+  },
+  {
+   "tag": "goal_B_female_emoref",
+   "file": "goal_B_female_emoref.wav",
+   "text": "گل! چه شوتی زد! استادیوم منفجر شد!",
+   "method": {
+    "emotion": "happiness",
+    "method": "B emotion-ref female (voice variety)",
+    "ref": "F14H02.wav"
+   },
+   "params": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 20.4,
+   "valid": true,
+   "duration_s": 2.5,
+   "sample_rate": 24000,
+   "rms": 0.08799,
+   "rms_db": -21.1,
+   "peak": 0.6512,
+   "logrms_std": 1.6094,
+   "f0_median_hz": 251.0,
+   "f0_iqr_pct": 19.2,
+   "f0_std_hz": 52.6
+  },
+  {
+   "tag": "char_male_happy",
+   "file": "char_male_happy.wav",
+   "text": "گل! چه شوتی زد! استادیوم منفجر شد!",
+   "method": {
+    "emotion": "happiness",
+    "method": "D character ref (identity test)",
+    "ref": "samples/03_medghalchi_epic.wav"
+   },
+   "params": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 35.5,
+   "valid": true,
+   "duration_s": 3.26,
+   "sample_rate": 24000,
+   "rms": 0.16545,
+   "rms_db": -15.6,
+   "peak": 1.0,
+   "logrms_std": 2.0122,
+   "f0_median_hz": 85.8,
+   "f0_iqr_pct": 38.9,
+   "f0_std_hz": 125.5
+  },
+  {
+   "tag": "char_male_sad",
+   "file": "char_male_sad.wav",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "method": {
+    "emotion": "sadness",
+    "method": "D character ref (identity test)",
+    "ref": "samples/03_medghalchi_epic.wav"
+   },
+   "params": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "temperature": 0.6
+   },
+   "gen_seconds": 31.8,
+   "valid": true,
+   "duration_s": 2.86,
+   "sample_rate": 24000,
+   "rms": 0.11982,
+   "rms_db": -18.4,
+   "peak": 1.0,
+   "logrms_std": 1.9554,
+   "f0_median_hz": 82.4,
+   "f0_iqr_pct": 17.2,
+   "f0_std_hz": 121.1
+  }
+ ],
+ "selected_refs": {
+  "female_happiness": {
+   "original_name": "F14H02.wav",
+   "stats": {
+    "duration_s": 2.118,
+    "sample_rate": 24000,
+    "rms": 0.06971,
+    "rms_db": -23.1,
+    "peak": 0.4964,
+    "logrms_std": 1.8074
+   },
+   "score": 1.7629
+  },
+  "female_anger": {
+   "original_name": "F04A13.wav",
+   "stats": {
+    "duration_s": 2.066,
+    "sample_rate": 24000,
+    "rms": 0.06864,
+    "rms_db": -23.3,
+    "peak": 0.3635,
+    "logrms_std": 1.8746
+   },
+   "score": 1.8357
+  },
+  "male_happiness": {
+   "original_name": "M11H03.wav",
+   "stats": {
+    "duration_s": 2.452,
+    "sample_rate": 24000,
+    "rms": 0.06835,
+    "rms_db": -23.3,
+    "peak": 0.527,
+    "logrms_std": 1.7295
+   },
+   "score": 1.685
+  },
+  "male_anger": {
+   "original_name": "M03A17.wav",
+   "stats": {
+    "duration_s": 2.503,
+    "sample_rate": 24000,
+    "rms": 0.07059,
+    "rms_db": -23.0,
+    "peak": 0.4672,
+    "logrms_std": 1.7727
+   },
+   "score": 1.739
+  },
+  "male_sadness": {
+   "original_name": "M04S09.wav",
+   "stats": {
+    "duration_s": 4.002,
+    "sample_rate": 24000,
+    "rms": 0.06625,
+    "rms_db": -23.6,
+    "peak": 0.6658,
+    "logrms_std": 3.4853
+   },
+   "score": 2.7999
+  },
+  "male_fear": {
+   "original_name": "M07F02.wav",
+   "stats": {
+    "duration_s": 5.232,
+    "sample_rate": 24000,
+    "rms": 0.06555,
+    "rms_db": -23.7,
+    "peak": 0.7257,
+    "logrms_std": 3.1081
+   },
+   "score": 2.6512
+  },
+  "male_surprise": {
+   "original_name": "M03W04.wav",
+   "stats": {
+    "duration_s": 2.545,
+    "sample_rate": 24000,
+    "rms": 0.06807,
+    "rms_db": -23.3,
+    "peak": 0.4025,
+    "logrms_std": 3.237
+   },
+   "score": 2.9177
+  },
+  "male_neutral": {
+   "original_name": "M02N02.wav",
+   "stats": {
+    "duration_s": 4.706,
+    "sample_rate": 24000,
+    "rms": 0.06591,
+    "rms_db": -23.6,
+    "peak": 0.445,
+    "logrms_std": 1.8516
+   },
+   "score": 1.8264
+  }
+ },
+ "load_seconds": 45.9,
+ "sample_rate": 24000,
+ "character_refs": {
+  "male_char": {
+   "hf_file": "samples/03_medghalchi_epic.wav",
+   "path": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "stats": {
+    "duration_s": 9.319,
+    "sample_rate": 24000,
+    "rms": 0.14763,
+    "rms_db": -16.6,
+    "peak": 0.9,
+    "logrms_std": 1.3783
+   }
+  },
+  "female_char": {
+   "hf_file": "samples/05_shokoofandeh_expressive.wav",
+   "path": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/05_shokoofandeh_expressive.wav",
+   "stats": {
+    "duration_s": 8.354,
+    "sample_rate": 24000,
+    "rms": 0.17351,
+    "rms_db": -15.2,
+    "peak": 0.9,
+    "logrms_std": 2.1363
+   }
+  }
+ }
+}

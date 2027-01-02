@@ -1,0 +1,70 @@
+py_compile exit=0
+[evc-s2] downloading ShEMO M ...
+[evc-s2] downloading ShEMO F ...
+[evc-s2] style refs chosen: {"('MAIN', 'anger')": 'M28A24.wav', "('MAIN', 'extreme_anger')": 'M28A30.wav', "('MAIN', 'urgent_aggressive')": 'M42A04.wav', "('MAIN', 'happiness')": 'M44H07.wav', "('MAIN', 'excitement')": 'M11H03.wav', "('MAIN', 'fear')": 'M07F04.wav', "('MAIN', 'anxiety_panic')": 'M05F01.wav', "('MAIN', 'sadness')": 'M34S03.wav', "('MAIN', 'surprise')": 'M03W04.wav', "('MAIN', 'confidence')": 'M25N21.wav', "('FEM', 'anger')": 'F24A19.wav', "('FEM', 'happiness')": 'F24H21.wav'}
+[evc-s2] torch file: /tmp/venv_vevo/lib/python3.11/site-packages/torch/__init__.py | jit.script: False
+[evc-s2] patched torch.jit.script
+[evc-s2] transformers version: 4.48.0 from: /tmp/venv_vevo/lib/python3.11/site-packages/transformers/__init__.py
+[evc-s2] LlamaRotaryEmbedding sig: (self, config: transformers.models.llama.configuration_llama.LlamaConfig, device=None)
+/home/runner/work/Prompt-Game/Prompt-Game/edge_evc_results/work/Amphion/utils/util.py:601: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  @torch.jit.script
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:00,  4.10it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:01<00:00,  1.84it/s]Fetching 3 files: 100%|██████████| 3/3 [00:02<00:00,  1.40it/s]Fetching 3 files: 100%|██████████| 3/3 [00:02<00:00,  1.40it/s]
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:01<00:00,  1.38s/it]Fetching 1 files: 100%|██████████| 1/1 [00:01<00:00,  1.38s/it]
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:07<00:00,  7.29s/it]Fetching 1 files: 100%|██████████| 1/1 [00:07<00:00,  7.29s/it]
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:04<00:00,  4.67s/it]Fetching 1 files: 100%|██████████| 1/1 [00:04<00:00,  4.67s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:01,  1.01it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:02<00:01,  1.02s/it]Fetching 3 files: 100%|██████████| 3/3 [00:04<00:00,  1.41s/it]Fetching 3 files: 100%|██████████| 3/3 [00:04<00:00,  1.41s/it]
+#Params of AR model: 481.49 M
+#Params of Flow Matching model: 337.69 M
+#Params of Vocoder model: 255.04 M
+Downloading: "https://download.pytorch.org/torchaudio/models/hubert_fairseq_large_ll60k.pth" to /home/runner/.cache/torch/hub/checkpoints/hubert_fairseq_large_ll60k.pth
+  0%|          | 0.00/1.18G [00:00<?, ?B/s]  2%|▏         | 19.2M/1.18G [00:00<00:06, 201MB/s]  4%|▍         | 47.5M/1.18G [00:00<00:04, 257MB/s]  6%|▋         | 76.6M/1.18G [00:00<00:04, 279MB/s]  9%|▉         | 107M/1.18G [00:00<00:03, 293MB/s]  11%|█         | 135M/1.18G [00:00<00:04, 272MB/s] 14%|█▍        | 167M/1.18G [00:00<00:03, 292MB/s] 16%|█▌        | 195M/1.18G [00:00<00:03, 290MB/s] 19%|█▉        | 229M/1.18G [00:00<00:03, 310MB/s] 22%|██▏       | 262M/1.18G [00:00<00:03, 320MB/s] 25%|██▍       | 295M/1.18G [00:01<00:02, 330MB/s] 27%|██▋       | 330M/1.18G [00:01<00:02, 340MB/s] 30%|███       | 362M/1.18G [00:01<00:02, 324MB/s] 33%|███▎      | 395M/1.18G [00:01<00:02, 328MB/s] 36%|███▌      | 428M/1.18G [00:01<00:02, 334MB/s] 38%|███▊      | 460M/1.18G [00:01<00:02, 328MB/s] 41%|████      | 492M/1.18G [00:01<00:02, 325MB/s] 43%|████▎     | 523M/1.18G [00:01<00:02, 313MB/s] 46%|████▌     | 553M/1.18G [00:01<00:02, 286MB/s] 49%|████▊     | 585M/1.18G [00:02<00:02, 300MB/s] 51%|█████     | 614M/1.18G [00:02<00:02, 263MB/s] 53%|█████▎    | 640M/1.18G [00:02<00:02, 241MB/s] 55%|█████▌    | 664M/1.18G [00:02<00:02, 237MB/s] 57%|█████▋    | 690M/1.18G [00:02<00:02, 244MB/s] 60%|█████▉    | 716M/1.18G [00:02<00:02, 253MB/s] 62%|██████▏   | 744M/1.18G [00:02<00:01, 265MB/s] 65%|██████▍   | 777M/1.18G [00:02<00:01, 286MB/s] 67%|██████▋   | 808M/1.18G [00:02<00:01, 295MB/s] 69%|██████▉   | 836M/1.18G [00:03<00:01, 296MB/s] 72%|███████▏  | 864M/1.18G [00:03<00:01, 288MB/s] 74%|███████▍  | 892M/1.18G [00:03<00:01, 287MB/s] 76%|███████▋  | 920M/1.18G [00:03<00:01, 278MB/s] 79%|███████▉  | 953M/1.18G [00:03<00:00, 296MB/s] 82%|████████▏ | 981M/1.18G [00:03<00:00, 286MB/s] 84%|████████▍ | 0.99G/1.18G [00:03<00:00, 234MB/s] 86%|████████▌ | 1.01G/1.18G [00:03<00:00, 212MB/s] 88%|████████▊ | 1.03G/1.18G [00:03<00:00, 204MB/s] 89%|████████▉ | 1.05G/1.18G [00:04<00:00, 207MB/s] 91%|█████████ | 1.07G/1.18G [00:04<00:00, 215MB/s] 93%|█████████▎| 1.09G/1.18G [00:04<00:00, 208MB/s] 95%|█████████▍| 1.11G/1.18G [00:04<00:00, 203MB/s] 96%|█████████▋| 1.13G/1.18G [00:04<00:00, 204MB/s] 98%|█████████▊| 1.15G/1.18G [00:04<00:00, 211MB/s]100%|█████████▉| 1.17G/1.18G [00:04<00:00, 213MB/s]100%|██████████| 1.18G/1.18G [00:04<00:00, 266MB/s]
+/tmp/venv_vevo/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+#Params of Content Tokenizer: 58.72 M
+#Params of Content-Style Tokenizer: 44.29 M
+[evc-s2] Vevo pipeline loaded
+/home/runner/work/Prompt-Game/Prompt-Game/edge_evc_results/work/Amphion/models/codec/melvqgan/melspec.py:70: UserWarning: Empty filters detected in mel frequency basis. Some channels will produce empty responses. Try increasing your sampling rate (and fmax) or reducing n_mels.
+  mel = librosa_mel_fn(
+The attention layers in this model are transitioning from computing the RoPE embeddings internally through `position_ids` (2D tensor with the indexes of the tokens), to using externally computed `position_embeddings` (Tuple of tensors, containing cos and sin). In v4.46 `position_ids` will be removed and `position_embeddings` will be mandatory.
+[evc-s2] MAIN_anger.wav {'duration_s': 3.44, 'rms_db': -17.9, 'logrms_std': 1.065, 'f0_median_hz': 96.2, 'f0_iqr_pct': 61.3} dur_ratio 0.92
+[evc-s2] MAIN_extreme_anger.wav {'duration_s': 3.76, 'rms_db': -18.7, 'logrms_std': 1.6094, 'f0_median_hz': 92.5, 'f0_iqr_pct': 32.2} dur_ratio 1.005
+[evc-s2] MAIN_urgent_aggressive.wav {'duration_s': 3.84, 'rms_db': -18.1, 'logrms_std': 1.1302, 'f0_median_hz': 88.6, 'f0_iqr_pct': 20.8} dur_ratio 1.027
+[evc-s2] MAIN_happiness.wav {'duration_s': 3.76, 'rms_db': -19.2, 'logrms_std': 1.1329, 'f0_median_hz': 83.6, 'f0_iqr_pct': 15.3} dur_ratio 1.005
+[evc-s2] MAIN_excitement.wav {'duration_s': 3.98, 'rms_db': -18.6, 'logrms_std': 1.1277, 'f0_median_hz': 95.6, 'f0_iqr_pct': 14.1} dur_ratio 1.064
+[evc-s2] MAIN_fear.wav {'duration_s': 3.68, 'rms_db': -16.7, 'logrms_std': 1.0784, 'f0_median_hz': 101.1, 'f0_iqr_pct': 31.4} dur_ratio 0.984
+[evc-s2] MAIN_anxiety_panic.wav {'duration_s': 4.1, 'rms_db': -17.9, 'logrms_std': 1.528, 'f0_median_hz': 94.9, 'f0_iqr_pct': 14.7} dur_ratio 1.096
+[evc-s2] MAIN_sadness.wav {'duration_s': 4.82, 'rms_db': -17.6, 'logrms_std': 4.0951, 'f0_median_hz': 90.0, 'f0_iqr_pct': 29.5} dur_ratio 1.289
+[evc-s2] MAIN_surprise.wav {'duration_s': 4.14, 'rms_db': -18.9, 'logrms_std': 1.4323, 'f0_median_hz': 87.5, 'f0_iqr_pct': 45.1} dur_ratio 1.107
+[evc-s2] MAIN_confidence.wav {'duration_s': 3.74, 'rms_db': -16.2, 'logrms_std': 1.0842, 'f0_median_hz': 90.6, 'f0_iqr_pct': 18.1} dur_ratio 1.0
+[evc-s2] FEM_anger.wav {'duration_s': 3.38, 'rms_db': -16.5, 'logrms_std': 1.2389, 'f0_median_hz': 184.2, 'f0_iqr_pct': 36.2} dur_ratio 1.063
+[evc-s2] FEM_happiness.wav {'duration_s': 3.46, 'rms_db': -15.2, 'logrms_std': 1.1098, 'f0_median_hz': 177.4, 'f0_iqr_pct': 21.4} dur_ratio 1.088
+[0;93m2026-12-27 19:06:17.783953925 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[evc-s2] MAIN_anger.wav ASR F1 0.0 :: 2% for that was a matter that the busy convo per year was tr
+[evc-s2] MAIN_extreme_anger.wav ASR F1 0.276 :: توو پر سطر دیباز امینا بید به بازی کن با پایی راست شو اتنی ز
+[evc-s2] MAIN_urgent_aggressive.wav ASR F1 0.148 :: توی پا سفت ده اوازی میروهت و پوزکن با بخوایی روست شود نیزینه
+[evc-s2] MAIN_happiness.wav ASR F1 0.0 :: چوپس هاتیده ها بوزه میده ولبا بوزه کنبو پایورو از چیوت میزنی
+[evc-s2] MAIN_excitement.wav ASR F1 0.083 :: 2% در وزمیگه واتبا بازی کنبب های راست شو اتنیزاند.
+[evc-s2] MAIN_fear.wav ASR F1 0.08 :: دو با سانتا دار بازی کون با پایی راستیوه اتنزن اتن.
+[evc-s2] MAIN_anxiety_panic.wav ASR F1 0.138 :: توو پر سپا داو از امیده و اگنه بزی کنم باو پای راستیو اپنی ز
+[evc-s2] MAIN_sadness.wav ASR F1 0.154 :: شمو چلا با توی ماریو اتو پوزکن با پوی راستیو اتن زند.
+[evc-s2] MAIN_surprise.wav ASR F1 0.138 :: توو پر سمت در وزمی دو بل بو بوزی کن با پایی خواست شو اتمیزنی
+[evc-s2] MAIN_confidence.wav ASR F1 0.143 :: توو پس همتی داروز امیده و تا بازی کنبو پویی راست چو اتنی زنی
+[evc-s2] FEM_anger.wav ASR F1 0.3 :: هوادارون تیمه شنجا پا تمام و بودود تشویل می کنند.
+[evc-s2] FEM_happiness.wav ASR F1 0.25 :: هباد آغان و تیمه شن رو بود تمام و بود شو تشفل می کنند.
+/home/runner/work/Prompt-Game/Prompt-Game/scripts/evc_edge_stage2.py:346: UserWarning: Module 'speechbrain.pretrained' was deprecated, redirecting to 'speechbrain.inference'. Please update your script. This is a change from SpeechBrain 1.0. See: https://github.com/speechbrain/speechbrain/releases/tag/v1.0.0
+  from speechbrain.pretrained import EncoderClassifier
+[evc-s2] MAIN_anger.wav SECS 0.7779
+[evc-s2] MAIN_extreme_anger.wav SECS 0.8135
+[evc-s2] MAIN_urgent_aggressive.wav SECS 0.7581
+[evc-s2] MAIN_happiness.wav SECS 0.6695
+[evc-s2] MAIN_excitement.wav SECS 0.7568
+[evc-s2] MAIN_fear.wav SECS 0.7463
+[evc-s2] MAIN_anxiety_panic.wav SECS 0.7567
+[evc-s2] MAIN_sadness.wav SECS 0.6915
+[evc-s2] MAIN_surprise.wav SECS 0.7602
+[evc-s2] MAIN_confidence.wav SECS 0.7948
+[evc-s2] FEM_anger.wav SECS 0.8056
+[evc-s2] FEM_happiness.wav SECS 0.7835
+[evc-s2] comparison wav: ['neutral(original)', 'anger', 'extreme_anger', 'happiness', 'excitement', 'fear', 'anxiety_panic', 'sadness', 'surprise', 'confidence', 'urgent_aggressive'] dur 48.0
+[evc-s2] stage2 done. ok: 12 / 12 seconds: 956.9
+STAGE2_EXIT=0

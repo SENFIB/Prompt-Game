@@ -1,0 +1,50 @@
+{
+ "stage": 1,
+ "engine": "Chatterbox Persian Expressive (ramin-mahmoodi t3_fa_expressive.safetensors)",
+ "params": {
+  "exaggeration": 0.35,
+  "cfg_weight": 0.5,
+  "temperature": 0.6,
+  "seed": 42
+ },
+ "results": [
+  {
+   "character": "MAIN",
+   "ref_hf_file": "samples/02_tahami_long_ezafe.wav",
+   "text": "توپ به سمت دروازه میرود و بازیکن با پای راست شوت میزند",
+   "exaggeration": 0.35,
+   "cfg_weight": 0.5,
+   "temperature": 0.6,
+   "seed": 42,
+   "status": "ok",
+   "file": "MAIN_neutral.wav",
+   "gen_seconds": 45.0,
+   "metrics": {
+    "duration_s": 4.8,
+    "sample_rate": 24000,
+    "rms_db": -15.6,
+    "peak": 0.95,
+    "logrms_std": 1.9716
+   }
+  },
+  {
+   "character": "FEM",
+   "ref_hf_file": "samples/01_mana_cinema.wav",
+   "text": "تیم میزبان در نیمه دوم بازی را بهتر شروع کرده است",
+   "exaggeration": 0.35,
+   "cfg_weight": 0.5,
+   "temperature": 0.6,
+   "seed": 42,
+   "status": "ok",
+   "file": "FEM_neutral.wav",
+   "gen_seconds": 28.5,
+   "metrics": {
+    "duration_s": 3.98,
+    "sample_rate": 24000,
+    "rms_db": -13.8,
+    "peak": 0.95,
+    "logrms_std": 1.2462
+   }
+  }
+ ]
+}

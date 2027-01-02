@@ -1,0 +1,342 @@
+{
+ "round": 4,
+ "purpose": "NEW Persian model test (Sokhan-goo F5-fa + pocket-tts-farsi-v2 ONNX) after Chatterbox rejection",
+ "jobs": [
+  [
+   "MAIN",
+   "goal",
+   "گل! گل! چه شوتی زد! استادیوم منفجر شد!"
+  ],
+  [
+   "MAIN",
+   "anger",
+   "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!"
+  ],
+  [
+   "MAIN",
+   "kickoff",
+   "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند."
+  ],
+  [
+   "CO",
+   "surprise",
+   "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!"
+  ],
+  [
+   "CO",
+   "fear",
+   "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!"
+  ],
+  [
+   "FEM",
+   "sad",
+   "حیف... این فرصت طلایی از دست رفت."
+  ],
+  [
+   "FEM",
+   "analysis",
+   "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده."
+  ]
+ ],
+ "results": [
+  {
+   "file": "PKB_MAIN_goal.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "MAIN",
+   "tag": "goal",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "ok",
+   "gen_seconds": 7.0,
+   "metrics": {
+    "duration_s": 4.576,
+    "sample_rate": 24000,
+    "rms": 0.15559,
+    "rms_db": -16.2,
+    "peak": 0.95,
+    "logrms_std": 5.2144,
+    "f0_median_hz": 104.6,
+    "f0_iqr_pct": 16.9
+   }
+  },
+  {
+   "file": "PKB_MAIN_anger.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "MAIN",
+   "tag": "anger",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "ok",
+   "gen_seconds": 2.7,
+   "metrics": {
+    "duration_s": 3.639,
+    "sample_rate": 24000,
+    "rms": 0.14384,
+    "rms_db": -16.8,
+    "peak": 0.95,
+    "logrms_std": 3.7685,
+    "f0_median_hz": 112.8,
+    "f0_iqr_pct": 33.2
+   }
+  },
+  {
+   "file": "PKB_MAIN_kickoff.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "MAIN",
+   "tag": "kickoff",
+   "text": "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "ok",
+   "gen_seconds": 3.1,
+   "metrics": {
+    "duration_s": 4.719,
+    "sample_rate": 24000,
+    "rms": 0.15941,
+    "rms_db": -15.9,
+    "peak": 0.95,
+    "logrms_std": 3.4551,
+    "f0_median_hz": 123.0,
+    "f0_iqr_pct": 50.9
+   }
+  },
+  {
+   "file": "PKB_CO_surprise.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "CO",
+   "tag": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "ok",
+   "gen_seconds": 2.4,
+   "metrics": {
+    "duration_s": 3.625,
+    "sample_rate": 24000,
+    "rms": 0.16926,
+    "rms_db": -15.4,
+    "peak": 0.95,
+    "logrms_std": 3.8715,
+    "f0_median_hz": 110.8,
+    "f0_iqr_pct": 59.8
+   }
+  },
+  {
+   "file": "PKB_CO_fear.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "CO",
+   "tag": "fear",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/male_news.wav",
+   "status": "ok",
+   "gen_seconds": 8.8,
+   "metrics": {
+    "duration_s": 7.342,
+    "sample_rate": 24000,
+    "rms": 0.11732,
+    "rms_db": -18.6,
+    "peak": 0.95,
+    "logrms_std": 3.9412,
+    "f0_median_hz": 85.5,
+    "f0_iqr_pct": 20.4
+   }
+  },
+  {
+   "file": "PKB_FEM_sad.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "FEM",
+   "tag": "sad",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/female_narration.wav",
+   "status": "ok",
+   "gen_seconds": 3.3,
+   "metrics": {
+    "duration_s": 3.373,
+    "sample_rate": 24000,
+    "rms": 0.14999,
+    "rms_db": -16.5,
+    "peak": 0.95,
+    "logrms_std": 3.9043,
+    "f0_median_hz": 244.7,
+    "f0_iqr_pct": 29.1
+   }
+  },
+  {
+   "file": "PKB_FEM_analysis.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/builtin",
+   "character": "FEM",
+   "tag": "analysis",
+   "text": "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/persian_tts/voices/female_narration.wav",
+   "status": "ok",
+   "gen_seconds": 2.4,
+   "metrics": {
+    "duration_s": 4.147,
+    "sample_rate": 24000,
+    "rms": 0.18226,
+    "rms_db": -14.8,
+    "peak": 0.95,
+    "logrms_std": 1.6783,
+    "f0_median_hz": 270.4,
+    "f0_iqr_pct": 25.7
+   }
+  },
+  {
+   "file": "PKC_MAIN_goal.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "MAIN",
+   "tag": "goal",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_MAIN_5s.wav",
+   "status": "ok",
+   "gen_seconds": 3.3,
+   "metrics": {
+    "duration_s": 4.593,
+    "sample_rate": 24000,
+    "rms": 0.20626,
+    "rms_db": -13.7,
+    "peak": 0.95,
+    "logrms_std": 5.3923,
+    "f0_median_hz": 104.7,
+    "f0_iqr_pct": 49.8
+   }
+  },
+  {
+   "file": "PKC_MAIN_anger.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "MAIN",
+   "tag": "anger",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_MAIN_5s.wav",
+   "status": "ok",
+   "gen_seconds": 2.2,
+   "metrics": {
+    "duration_s": 4.385,
+    "sample_rate": 24000,
+    "rms": 0.19868,
+    "rms_db": -14.0,
+    "peak": 0.95,
+    "logrms_std": 3.6837,
+    "f0_median_hz": 114.5,
+    "f0_iqr_pct": 37.3
+   }
+  },
+  {
+   "file": "PKC_MAIN_kickoff.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "MAIN",
+   "tag": "kickoff",
+   "text": "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_MAIN_5s.wav",
+   "status": "ok",
+   "gen_seconds": 2.4,
+   "metrics": {
+    "duration_s": 4.84,
+    "sample_rate": 24000,
+    "rms": 0.22814,
+    "rms_db": -12.8,
+    "peak": 0.95,
+    "logrms_std": 3.6232,
+    "f0_median_hz": 106.8,
+    "f0_iqr_pct": 34.0
+   }
+  },
+  {
+   "file": "PKC_CO_surprise.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "CO",
+   "tag": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_CO_5s.wav",
+   "status": "ok",
+   "gen_seconds": 2.1,
+   "metrics": {
+    "duration_s": 3.156,
+    "sample_rate": 24000,
+    "rms": 0.12356,
+    "rms_db": -18.2,
+    "peak": 0.95,
+    "logrms_std": 3.9623,
+    "f0_median_hz": 70.2,
+    "f0_iqr_pct": 15.8
+   }
+  },
+  {
+   "file": "PKC_CO_fear.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "CO",
+   "tag": "fear",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_CO_5s.wav",
+   "status": "ok",
+   "gen_seconds": 6.5,
+   "metrics": {
+    "duration_s": 6.265,
+    "sample_rate": 24000,
+    "rms": 0.09971,
+    "rms_db": -20.0,
+    "peak": 0.95,
+    "logrms_std": 4.1229,
+    "f0_median_hz": 76.6,
+    "f0_iqr_pct": 20.7
+   }
+  },
+  {
+   "file": "PKC_FEM_sad.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "FEM",
+   "tag": "sad",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_FEM_5s.wav",
+   "status": "ok",
+   "gen_seconds": 4.3,
+   "metrics": {
+    "duration_s": 3.397,
+    "sample_rate": 24000,
+    "rms": 0.15948,
+    "rms_db": -15.9,
+    "peak": 0.95,
+    "logrms_std": 3.9276,
+    "f0_median_hz": 215.2,
+    "f0_iqr_pct": 63.4
+   }
+  },
+  {
+   "file": "PKC_FEM_analysis.wav",
+   "engine": "pocket-tts-farsi-v2-onnx/cloned",
+   "character": "FEM",
+   "tag": "analysis",
+   "text": "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده.",
+   "voice": "/home/runner/work/Prompt-Game/Prompt-Game/modeltest_work/ref_FEM_5s.wav",
+   "status": "ok",
+   "gen_seconds": 6.7,
+   "metrics": {
+    "duration_s": 4.507,
+    "sample_rate": 24000,
+    "rms": 0.12942,
+    "rms_db": -17.8,
+    "peak": 0.95,
+    "logrms_std": 1.5132,
+    "f0_median_hz": 236.2,
+    "f0_iqr_pct": 48.5
+   }
+  }
+ ],
+ "cast_refs": {
+  "MAIN": {
+   "hf_file": "samples/02_tahami_long_ezafe.wav",
+   "transcript_fa": ""
+  },
+  "CO": {
+   "hf_file": "samples/04_yakideh_drama.wav",
+   "transcript_fa": ""
+  },
+  "FEM": {
+   "hf_file": "samples/01_mana_cinema.wav",
+   "transcript_fa": ""
+  }
+ },
+ "engines": {
+  "Sokhan-goo": "FAILED ModuleNotFoundError: No module named 'torch'",
+  "pocket-tts-farsi-v2-onnx": "OK"
+ },
+ "total_seconds": 82.0
+}

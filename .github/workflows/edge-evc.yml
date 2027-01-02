@@ -1,0 +1,82 @@
+name: Edge voices -> Vevo-Style emotion conversion
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/edge-evc.yml'
+      - 'scripts/evc_edge_stage2.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edge-evc
+  cancel-in-progress: false
+
+jobs:
+  edge-evc:
+    runs-on: ubuntu-latest          # free GitHub-hosted runner, CPU only
+    timeout-minutes: 330
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install espeak-ng (phonemizer backend used by Amphion/Vevo)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng
+
+      - name: Clone Amphion (Vevo code) into workdir
+        run: |
+          mkdir -p edge_evc_results/work
+          if [ ! -d edge_evc_results/work/Amphion ]; then
+            git clone --depth 1 https://github.com/open-mmlab/Amphion.git edge_evc_results/work/Amphion
+          fi
+          ls edge_evc_results/work/Amphion/models/vc/vevo/ | head
+          ls -lh edge_evc_results/stage1/
+
+      - name: Vevo env (torch 2.0.1 CPU stack, pinned as proven)
+        run: |
+          python -m venv /tmp/venv_vevo
+          /tmp/venv_vevo/bin/pip install --upgrade pip
+          /tmp/venv_vevo/bin/pip install "torch==2.0.1" "torchaudio==2.0.2" --index-url https://download.pytorch.org/whl/cpu
+          /tmp/venv_vevo/bin/pip install -r edge_evc_results/work/Amphion/models/vc/vevo/requirements.txt
+          /tmp/venv_vevo/bin/pip install "transformers==4.48.0" "accelerate==1.2.1" "torchaudio==2.0.2"
+          /tmp/venv_vevo/bin/pip install soundfile speechbrain faster-whisper requests ipython matplotlib pyworld pyyaml safetensors einops six
+
+      - name: Vevo-Style emotion conversion of Edge neutrals + ASR/SECS validation
+        env:
+          HF_HUB_DOWNLOAD_TIMEOUT: "300"
+          TOKENIZERS_PARALLELISM: "false"
+        run: |
+          mkdir -p edge_evc_results
+          python -m py_compile scripts/evc_edge_stage2.py >> edge_evc_results/run_stdout.txt 2>&1
+          echo "py_compile exit=$?" >> edge_evc_results/run_stdout.txt
+          /tmp/venv_vevo/bin/python scripts/evc_edge_stage2.py >> edge_evc_results/run_stdout.txt 2>&1
+          echo "STAGE2_EXIT=$?" >> edge_evc_results/run_stdout.txt
+          tail -30 edge_evc_results/run_stdout.txt
+          ls -lh edge_evc_results/ edge_evc_results/stage2/ 2>/dev/null | head -40
+
+      - name: Commit results back to branch (no weights, no dataset audio)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f edge_evc_results/stage2 2>/dev/null || true
+          for f in edge_evc_results/comparison_all_emotions.wav edge_evc_results/manifest.json edge_evc_results/EDGE_STAGE2_METRICS.md edge_evc_results/run_stdout.txt edge_evc_results/CRASH.txt edge_evc_results/stage1/MAIN_neutral.wav edge_evc_results/stage1/FEM_neutral.wav edge_evc_results/stage1/manifest_part.json; do
+            if [ -f "$f" ]; then git add -f "$f"; fi
+          done
+          git status --short | head -25
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "edge voices -> Vevo emotion results (auto) [skip ci]"
+            git push
+          fi

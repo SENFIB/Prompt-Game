@@ -1,0 +1,404 @@
+{
+ "engine": "Chatterbox Persian Expressive (ramin-mahmoodi t3_fa_expressive.safetensors on ResembleAI/chatterbox base)",
+ "device": "cpu",
+ "seed": 42,
+ "round": 2,
+ "casting": {
+  "MAIN": {
+   "source": "checkpoint repo sample",
+   "hf_file": "samples/03_medghalchi_epic.wav",
+   "path": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "stats": {
+    "duration_s": 9.319,
+    "sample_rate": 24000,
+    "rms": 0.14763,
+    "rms_db": -16.6,
+    "peak": 0.9,
+    "logrms_std": 1.3783
+   },
+   "f0_median_hz": 80.6,
+   "f0_iqr_pct": 21.3
+  },
+  "FEM": {
+   "source": "checkpoint repo sample",
+   "hf_file": "samples/05_shokoofandeh_expressive.wav",
+   "path": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/05_shokoofandeh_expressive.wav",
+   "stats": {
+    "duration_s": 8.354,
+    "sample_rate": 24000,
+    "rms": 0.17351,
+    "rms_db": -15.2,
+    "peak": 0.9,
+    "logrms_std": 2.1363
+   },
+   "f0_median_hz": 160.8,
+   "f0_iqr_pct": 21.1
+  },
+  "CO": {
+   "source": "ShEMO fixed speaker (conditioning only, not redistributed)",
+   "speaker": "M46",
+   "file": "M46N01.wav",
+   "stats": {
+    "duration_s": 6.202,
+    "sample_rate": 22050,
+    "rms": 0.06524,
+    "rms_db": -23.7,
+    "peak": 0.6775,
+    "logrms_std": 2.2173
+   },
+   "f0": {
+    "f0_median_hz": 117.3,
+    "f0_iqr_pct": 45.6
+   }
+  }
+ },
+ "results": [
+  {
+   "file": "MAIN_goal_v1.wav",
+   "character": "MAIN",
+   "emotion": "happiness",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "exaggeration": 0.7,
+   "cfg_weight": 0.45,
+   "temperature": 0.75,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "status": "ok",
+   "gen_seconds": 23.8,
+   "normalization": {
+    "pre_norm_peak": 0.9896,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 3.82,
+    "sample_rate": 24000,
+    "rms": 0.14747,
+    "rms_db": -16.6,
+    "peak": 0.95,
+    "logrms_std": 1.8492,
+    "f0_median_hz": 89.1,
+    "f0_iqr_pct": 32.5
+   },
+   "score": 2.499
+  },
+  {
+   "file": "MAIN_goal_v2.wav",
+   "character": "MAIN",
+   "emotion": "happiness",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "exaggeration": 0.85,
+   "cfg_weight": 0.45,
+   "temperature": 0.75,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "status": "ok",
+   "gen_seconds": 24.1,
+   "normalization": {
+    "pre_norm_peak": 0.9948,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 3.9,
+    "sample_rate": 24000,
+    "rms": 0.14303,
+    "rms_db": -16.9,
+    "peak": 0.95,
+    "logrms_std": 1.733,
+    "f0_median_hz": 88.8,
+    "f0_iqr_pct": 34.1
+   },
+   "score": 2.415
+  },
+  {
+   "file": "MAIN_goal_v3.wav",
+   "character": "MAIN",
+   "emotion": "happiness",
+   "text": "گل! گل! چه شوتی زد! استادیوم منفجر شد!",
+   "exaggeration": 1.0,
+   "cfg_weight": 0.4,
+   "temperature": 0.8,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "status": "ok",
+   "gen_seconds": 23.3,
+   "normalization": {
+    "pre_norm_peak": 1.0,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 3.82,
+    "sample_rate": 24000,
+    "rms": 0.14985,
+    "rms_db": -16.5,
+    "peak": 0.95,
+    "logrms_std": 1.6089,
+    "f0_median_hz": 86.0,
+    "f0_iqr_pct": 22.8
+   },
+   "score": 2.065
+  },
+  {
+   "file": "MAIN_anger.wav",
+   "character": "MAIN",
+   "emotion": "anger",
+   "text": "این خطا چیه آخه؟! داور باید کارت قرمز نشون می‌داد!",
+   "exaggeration": 0.8,
+   "cfg_weight": 0.45,
+   "temperature": 0.7,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "status": "ok",
+   "gen_seconds": 25.1,
+   "normalization": {
+    "pre_norm_peak": 1.0,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 4.02,
+    "sample_rate": 24000,
+    "rms": 0.15044,
+    "rms_db": -16.5,
+    "peak": 0.95,
+    "logrms_std": 1.864,
+    "f0_median_hz": 84.9,
+    "f0_iqr_pct": 37.6
+   },
+   "score": 2.616
+  },
+  {
+   "file": "MAIN_kickoff.wav",
+   "character": "MAIN",
+   "emotion": "neutral",
+   "text": "بازی با سوت داور آغاز شد. هر دو تیم هجومی بازی می‌کنند.",
+   "exaggeration": 0.35,
+   "cfg_weight": 0.5,
+   "temperature": 0.6,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+   "status": "ok",
+   "gen_seconds": 26.8,
+   "normalization": {
+    "pre_norm_peak": 1.0,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 4.38,
+    "sample_rate": 24000,
+    "rms": 0.13448,
+    "rms_db": -17.4,
+    "peak": 0.95,
+    "logrms_std": 1.7162,
+    "f0_median_hz": 79.4,
+    "f0_iqr_pct": 18.2
+   },
+   "score": 2.08
+  },
+  {
+   "file": "CO_surprise_v1.wav",
+   "character": "CO",
+   "emotion": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "exaggeration": 0.7,
+   "cfg_weight": 0.45,
+   "temperature": 0.75,
+   "seed": 42,
+   "ref": "cast_work/cast_M_M46_24k.wav",
+   "status": "ok",
+   "gen_seconds": 15.8,
+   "normalization": {
+    "pre_norm_peak": 0.1972,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 2.76,
+    "sample_rate": 24000,
+    "rms": 0.12869,
+    "rms_db": -17.8,
+    "peak": 0.95,
+    "logrms_std": 1.7295,
+    "f0_median_hz": 103.4,
+    "f0_iqr_pct": 15.3
+   },
+   "score": 2.035
+  },
+  {
+   "file": "CO_surprise_v2.wav",
+   "character": "CO",
+   "emotion": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "exaggeration": 0.85,
+   "cfg_weight": 0.45,
+   "temperature": 0.75,
+   "seed": 42,
+   "ref": "cast_work/cast_M_M46_24k.wav",
+   "status": "ok",
+   "gen_seconds": 16.1,
+   "normalization": {
+    "pre_norm_peak": 0.222,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 2.72,
+    "sample_rate": 24000,
+    "rms": 0.14343,
+    "rms_db": -16.9,
+    "peak": 0.95,
+    "logrms_std": 1.7307,
+    "f0_median_hz": 110.8,
+    "f0_iqr_pct": 29.7
+   },
+   "score": 2.325
+  },
+  {
+   "file": "CO_surprise_v3.wav",
+   "character": "CO",
+   "emotion": "surprise",
+   "text": "چی؟! این توپ چطور مستقیم رفت توی دروازه؟!",
+   "exaggeration": 1.0,
+   "cfg_weight": 0.4,
+   "temperature": 0.8,
+   "seed": 42,
+   "ref": "cast_work/cast_M_M46_24k.wav",
+   "status": "ok",
+   "gen_seconds": 16.2,
+   "normalization": {
+    "pre_norm_peak": 0.2986,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 2.8,
+    "sample_rate": 24000,
+    "rms": 0.13741,
+    "rms_db": -17.2,
+    "peak": 0.95,
+    "logrms_std": 1.8195,
+    "f0_median_hz": 121.3,
+    "f0_iqr_pct": 31.4
+   },
+   "score": 2.447
+  },
+  {
+   "file": "CO_fear.wav",
+   "character": "CO",
+   "emotion": "fear",
+   "text": "نه نه نه... توپ داره میره سمت دروازه... خدایا کمک کن!",
+   "exaggeration": 0.75,
+   "cfg_weight": 0.45,
+   "temperature": 0.75,
+   "seed": 42,
+   "ref": "cast_work/cast_M_M46_24k.wav",
+   "status": "ok",
+   "gen_seconds": 20.5,
+   "normalization": {
+    "pre_norm_peak": 0.5107,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 3.92,
+    "sample_rate": 24000,
+    "rms": 0.10251,
+    "rms_db": -19.8,
+    "peak": 0.95,
+    "logrms_std": 2.026,
+    "f0_median_hz": 115.0,
+    "f0_iqr_pct": 20.1
+   },
+   "score": 2.428
+  },
+  {
+   "file": "FEM_fem_goal_react.wav",
+   "character": "FEM",
+   "emotion": "happiness",
+   "text": "این پاس، پاسِ گل بود! فوق‌العاده!",
+   "exaggeration": 0.7,
+   "cfg_weight": 0.45,
+   "temperature": 0.7,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/05_shokoofandeh_expressive.wav",
+   "status": "ok",
+   "gen_seconds": 21.8,
+   "normalization": {
+    "pre_norm_peak": 0.9576,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 3.66,
+    "sample_rate": 24000,
+    "rms": 0.17452,
+    "rms_db": -15.2,
+    "peak": 0.95,
+    "logrms_std": 2.2471,
+    "f0_median_hz": 146.7,
+    "f0_iqr_pct": 19.6
+   },
+   "score": 2.639
+  },
+  {
+   "file": "FEM_fem_sad.wav",
+   "character": "FEM",
+   "emotion": "sadness",
+   "text": "حیف... این فرصت طلایی از دست رفت.",
+   "exaggeration": 0.55,
+   "cfg_weight": 0.45,
+   "temperature": 0.65,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/05_shokoofandeh_expressive.wav",
+   "status": "ok",
+   "gen_seconds": 21.2,
+   "normalization": {
+    "pre_norm_peak": 0.8131,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 3.42,
+    "sample_rate": 24000,
+    "rms": 0.18742,
+    "rms_db": -14.5,
+    "peak": 0.95,
+    "logrms_std": 2.2095,
+    "f0_median_hz": 152.1,
+    "f0_iqr_pct": 28.5
+   },
+   "score": 2.779
+  },
+  {
+   "file": "FEM_fem_analysis.wav",
+   "character": "FEM",
+   "emotion": "neutral",
+   "text": "تیم میزبان مالکیت توپ را در دست دارد اما هنوز گل نزده.",
+   "exaggeration": 0.35,
+   "cfg_weight": 0.5,
+   "temperature": 0.6,
+   "seed": 42,
+   "ref": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/05_shokoofandeh_expressive.wav",
+   "status": "ok",
+   "gen_seconds": 29.5,
+   "normalization": {
+    "pre_norm_peak": 0.9517,
+    "normalized_to_peak": 0.95
+   },
+   "metrics": {
+    "duration_s": 5.58,
+    "sample_rate": 24000,
+    "rms": 0.20689,
+    "rms_db": -13.7,
+    "peak": 0.95,
+    "logrms_std": 2.0513,
+    "f0_median_hz": 149.9,
+    "f0_iqr_pct": 12.1
+   },
+   "score": 2.293
+  }
+ ],
+ "cast_ref_paths": {
+  "MAIN": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/03_medghalchi_epic.wav",
+  "FEM": "/home/runner/.cache/huggingface/hub/models--ramin-mahmoodi--Chatterbox-Persian-Expressive/snapshots/db2ce3243b6e93af0b3e44bda1287cb530731a24/samples/05_shokoofandeh_expressive.wav",
+  "CO": "cast_work/cast_M_M46_24k.wav"
+ },
+ "load_seconds": 47.2,
+ "best_variants": {
+  "goal": "MAIN_goal_v1.wav",
+  "surprise": "CO_surprise_v3.wav"
+ },
+ "total_seconds": 342.9
+}

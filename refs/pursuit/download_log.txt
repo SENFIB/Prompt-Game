@@ -1,0 +1,12 @@
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 376.9k 100 376.9k   0      0 592.9k      0                              0100 376.9k 100 376.9k   0      0 592.8k      0                              0100 376.9k 100 376.9k   0      0 592.7k      0                              0
+HTTP:200 SIZE:385998
+== file ==
+refs/pursuit/pursuit_original.wav: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
+total 392
+drwxr-xr-x 2 runner runner   4096 Dec 28 05:58 .
+drwxr-xr-x 4 runner runner   4096 Dec 28 05:58 ..
+-rw-r--r-- 1 runner runner    627 Dec 28 05:58 download_log.txt
+-rw-r--r-- 1 runner runner 385998 Dec 28 05:58 pursuit_original.wav

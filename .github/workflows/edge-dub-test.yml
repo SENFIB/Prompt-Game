@@ -1,0 +1,65 @@
+name: Edge dub pipeline test (Farid/Dilara/Davood + prep_speech)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/edge-dub-test.yml'
+      - 'scripts/dub_pipeline.py'
+      - 'scripts/edge_cast_test.py'
+      - 'scripts/pronunciation_dict.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edge-dub-test
+  cancel-in-progress: false
+
+jobs:
+  edge-cast:
+    runs-on: ubuntu-latest          # free runner; sandbox cannot reach Microsoft, runner can
+    timeout-minutes: 30
+    steps:
+      - name: Checkout project branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps (edge-tts + audio utils)
+        run: |
+          python -m pip install --upgrade pip
+          pip install edge-tts soundfile scipy numpy miniaudio
+          if ! command -v ffmpeg >/dev/null 2>&1; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          ffmpeg -version | head -1
+
+      - name: Run Edge cast test (record stdout to file)
+        run: |
+          mkdir -p edge_results
+          python -m py_compile scripts/dub_pipeline.py scripts/edge_cast_test.py >> edge_results/run_stdout.txt 2>&1
+          echo "py_compile exit=$?" >> edge_results/run_stdout.txt
+          python scripts/edge_cast_test.py >> edge_results/run_stdout.txt 2>&1
+          echo "CAST_EXIT=$?" >> edge_results/run_stdout.txt
+          tail -30 edge_results/run_stdout.txt
+          ls -lh edge_results/ 2>/dev/null | head -25
+
+      - name: Commit results back to branch (audio + manifest only)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f edge_results/*.wav 2>/dev/null || true
+          for f in edge_results/manifest.json edge_results/run_stdout.txt; do
+            if [ -f "$f" ]; then git add -f "$f"; fi
+          done
+          git status --short | head -25
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "edge dub cast test results (auto) [skip ci]"
+            git push
+          fi

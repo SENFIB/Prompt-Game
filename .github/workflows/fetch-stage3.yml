@@ -1,0 +1,78 @@
+name: Fetch Stage3 manifests (Dropbox)
+
+on:
+  push:
+    branches: [arena/14d0f047-game-mod]
+    paths:
+      - '.github/workflows/fetch-stage3.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download Stage3 manifests zip from Dropbox (try all link forms, log everything)
+        shell: bash
+        run: |
+          mkdir -p work/fc27_stage3_incoming
+          URL1="https://www.dropbox.com/scl/fi/ar9fl8as6qstspl1wteer/FC27_Stage3_Manifests.zip?rlkey=olpvlxwoqz1hepq9r3nm6f5k6&dl=1"
+          URL2="https://dl.dropboxusercontent.com/scl/fi/ar9fl8as6qstspl1wteer/FC27_Stage3_Manifests.zip?rlkey=olpvlxwoqz1hepq9r3nm6f5k6"
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+          DEST="work/fc27_stage3_incoming/FC27_Stage3_Manifests.zip"
+          set +e
+          {
+            echo "== HEAD URL1 =="; curl -sIL -A "$UA" "$URL1" | head -25
+            echo "== HEAD URL2 =="; curl -sIL -A "$UA" "$URL2" | head -25
+            echo "== GET URL2 =="; curl -L -A "$UA" -w "HTTP:%{http_code} SIZE:%{size_download}\n" "$URL2" -o "$DEST"
+            echo "== file =="; file "$DEST"; ls -la work/fc27_stage3_incoming
+          } > work/fc27_stage3_incoming/download_log.txt 2>&1
+          if [ ! -s "$DEST" ] || ! file "$DEST" | grep -qiE "zip|archive"; then
+            echo "URL2 failed, trying URL1" >> work/fc27_stage3_incoming/download_log.txt
+            curl -L -A "$UA" -w "HTTP:%{http_code} SIZE:%{size_download}\n" "$URL1" -o "$DEST" >> work/fc27_stage3_incoming/download_log.txt 2>&1
+            file "$DEST" >> work/fc27_stage3_incoming/download_log.txt 2>&1
+          fi
+          cat work/fc27_stage3_incoming/download_log.txt
+          exit 0
+
+      - name: Verify zip contents
+        shell: bash
+        run: |
+          set +e
+          python3 - <<'PY'
+          import hashlib, json, zipfile, os
+          p = "work/fc27_stage3_incoming/FC27_Stage3_Manifests.zip"
+          log = open("work/fc27_stage3_incoming/download_log.txt", "a")
+          if os.path.exists(p) and os.path.getsize(p) > 0:
+              log.write(f"\nsize={os.path.getsize(p)} expected=12188050\n")
+              log.write("sha256=" + hashlib.sha256(open(p, "rb").read()).hexdigest() + "\n")
+              try:
+                  z = zipfile.ZipFile(p)
+                  names = z.namelist()
+                  log.write(f"zip entries={len(names)}\n")
+                  for n in names[:5]: log.write(f"  {n}\n")
+                  log.write(f"  badfile={z.testzip()}\n")
+              except Exception as e:
+                  log.write(f"zip error: {e!r}\n")
+          else:
+              log.write("\nDEST missing or empty\n")
+          log.close()
+          print(open("work/fc27_stage3_incoming/download_log.txt").read()[-1500:])
+          PY
+          exit 0
+
+      - name: Commit Stage3 manifests zip
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add work/fc27_stage3_incoming/
+          if git diff --cached --quiet; then echo "no new files"; exit 0; fi
+          git commit -m "Stage3 manifests zip from Dropbox (auto)"
+          git pull --rebase origin arena/14d0f047-game-mod
+          git push origin HEAD:arena/14d0f047-game-mod

@@ -1,0 +1,406 @@
+{
+ "stage": 2,
+ "stage2_engine": "Vevo-Style (Amphion/Vevo, CC-BY-NC-4.0 weights)",
+ "method": "inference_ar_and_fm(src=stage1 wav, style_ref=ShEMO emotion clip, timbre_ref=stage1 wav itself)",
+ "results": [
+  {
+   "file": "MAIN_anger.wav",
+   "character": "MAIN",
+   "target_emotion": "anger",
+   "style_ref_shemo": "M28A24.wav",
+   "status": "ok",
+   "gen_seconds": 86.3,
+   "metrics": {
+    "duration_s": 4.68,
+    "rms_db": -18.1,
+    "logrms_std": 2.1389,
+    "f0_median_hz": 76.7,
+    "f0_iqr_pct": 12.4
+   },
+   "duration_ratio_vs_src": 0.975,
+   "asr_transcript": "تووب بسانت دارس امیزا وانت با بوزیکن بوپ های راس شیطمیزا نات.",
+   "asr_token_f1_vs_intended": 0.083,
+   "speaker_cosine_vs_stage1": 0.7848
+  },
+  {
+   "file": "MAIN_extreme_anger.wav",
+   "character": "MAIN",
+   "target_emotion": "extreme_anger",
+   "style_ref_shemo": "M28A30.wav",
+   "status": "ok",
+   "gen_seconds": 88.8,
+   "metrics": {
+    "duration_s": 4.86,
+    "rms_db": -18.8,
+    "logrms_std": 2.2963,
+    "f0_median_hz": 74.2,
+    "f0_iqr_pct": 18.6
+   },
+   "duration_ratio_vs_src": 1.013,
+   "asr_transcript": "تووب بسانت در وزیمی گوات با باشی کن با بخیر راش شوط میدم هد.",
+   "asr_token_f1_vs_intended": 0.077,
+   "speaker_cosine_vs_stage1": 0.8022
+  },
+  {
+   "file": "MAIN_urgent_aggressive.wav",
+   "character": "MAIN",
+   "target_emotion": "urgent_aggressive",
+   "style_ref_shemo": "M42A04.wav",
+   "status": "ok",
+   "gen_seconds": 94.7,
+   "metrics": {
+    "duration_s": 5.32,
+    "rms_db": -20.8,
+    "logrms_std": 1.6366,
+    "f0_median_hz": 71.1,
+    "f0_iqr_pct": 8.9
+   },
+   "duration_ratio_vs_src": 1.108,
+   "asr_transcript": "تویب به سانتی داربز وی میلا وید با بازی کون با پایر آی شیط میزانات.",
+   "asr_token_f1_vs_intended": 0.148,
+   "speaker_cosine_vs_stage1": 0.7502
+  },
+  {
+   "file": "MAIN_happiness.wav",
+   "character": "MAIN",
+   "target_emotion": "happiness",
+   "style_ref_shemo": "M44H07.wav",
+   "status": "ok",
+   "gen_seconds": 90.0,
+   "metrics": {
+    "duration_s": 4.82,
+    "rms_db": -17.6,
+    "logrms_std": 1.9635,
+    "f0_median_hz": 81.2,
+    "f0_iqr_pct": 28.8
+   },
+   "duration_ratio_vs_src": 1.004,
+   "asr_transcript": "تووب بسانت داربو زیمی لوات بابا زکون با پایی راس شوط مزنات.",
+   "asr_token_f1_vs_intended": 0.083,
+   "speaker_cosine_vs_stage1": 0.8672
+  },
+  {
+   "file": "MAIN_excitement.wav",
+   "character": "MAIN",
+   "target_emotion": "excitement",
+   "style_ref_shemo": "M11H03.wav",
+   "status": "ok",
+   "gen_seconds": 90.8,
+   "metrics": {
+    "duration_s": 4.9,
+    "rms_db": -17.5,
+    "logrms_std": 1.8632,
+    "f0_median_hz": 75.6,
+    "f0_iqr_pct": 28.1
+   },
+   "duration_ratio_vs_src": 1.021,
+   "asr_transcript": "تووب با سندار ویزمی را باید با بازی کن بوپای را شوط میلا نات.",
+   "asr_token_f1_vs_intended": 0.077,
+   "speaker_cosine_vs_stage1": 0.8723
+  },
+  {
+   "file": "MAIN_fear.wav",
+   "character": "MAIN",
+   "target_emotion": "fear",
+   "style_ref_shemo": "M07F04.wav",
+   "status": "ok",
+   "gen_seconds": 90.3,
+   "metrics": {
+    "duration_s": 4.84,
+    "rms_db": -18.1,
+    "logrms_std": 2.5717,
+    "f0_median_hz": 76.8,
+    "f0_iqr_pct": 20.6
+   },
+   "duration_ratio_vs_src": 1.008,
+   "asr_transcript": "تووب بسند در وازه میلا وات و با بازی کن با پا یه راست شدس میلا نات.",
+   "asr_token_f1_vs_intended": 0.207,
+   "speaker_cosine_vs_stage1": 0.7953
+  },
+  {
+   "file": "MAIN_anxiety_panic.wav",
+   "character": "MAIN",
+   "target_emotion": "anxiety_panic",
+   "style_ref_shemo": "M05F01.wav",
+   "status": "ok",
+   "gen_seconds": 90.6,
+   "metrics": {
+    "duration_s": 4.86,
+    "rms_db": -18.8,
+    "logrms_std": 1.7707,
+    "f0_median_hz": 72.6,
+    "f0_iqr_pct": 11.1
+   },
+   "duration_ratio_vs_src": 1.013,
+   "asr_transcript": "پسانت دار را از امیز اوات با بوز اکون بوپا یه را شوت میزانات.",
+   "asr_token_f1_vs_intended": 0.154,
+   "speaker_cosine_vs_stage1": 0.8468
+  },
+  {
+   "file": "MAIN_sadness.wav",
+   "character": "MAIN",
+   "target_emotion": "sadness",
+   "style_ref_shemo": "M34S03.wav",
+   "status": "ok",
+   "gen_seconds": 92.2,
+   "metrics": {
+    "duration_s": 5.16,
+    "rms_db": -19.0,
+    "logrms_std": 1.8029,
+    "f0_median_hz": 74.8,
+    "f0_iqr_pct": 11.3
+   },
+   "duration_ratio_vs_src": 1.075,
+   "asr_transcript": "تووب بسانت داروز امیزا بات با بوزی کن بوپا گرا شوط میزانات.",
+   "asr_token_f1_vs_intended": 0.083,
+   "speaker_cosine_vs_stage1": 0.8489
+  },
+  {
+   "file": "MAIN_surprise.wav",
+   "character": "MAIN",
+   "target_emotion": "surprise",
+   "style_ref_shemo": "M03W04.wav",
+   "status": "ok",
+   "gen_seconds": 89.3,
+   "metrics": {
+    "duration_s": 5.14,
+    "rms_db": -18.8,
+    "logrms_std": 2.4283,
+    "f0_median_hz": 73.3,
+    "f0_iqr_pct": 12.2
+   },
+   "duration_ratio_vs_src": 1.071,
+   "asr_transcript": "توب بسانتو دار و زمی داقات با بازی کند با پایی را سچت میزانت",
+   "asr_token_f1_vs_intended": 0.154,
+   "speaker_cosine_vs_stage1": 0.8374
+  },
+  {
+   "file": "MAIN_confidence.wav",
+   "character": "MAIN",
+   "target_emotion": "confidence",
+   "style_ref_shemo": "M25N21.wav",
+   "status": "ok",
+   "gen_seconds": 88.4,
+   "metrics": {
+    "duration_s": 4.78,
+    "rms_db": -17.9,
+    "logrms_std": 1.7976,
+    "f0_median_hz": 75.0,
+    "f0_iqr_pct": 15.3
+   },
+   "duration_ratio_vs_src": 0.996,
+   "asr_transcript": "توب بسانت داور زمیل وقت با بازی کن بوم پا یوراس شوط میلانت.",
+   "asr_token_f1_vs_intended": 0.08,
+   "speaker_cosine_vs_stage1": 0.8537
+  },
+  {
+   "file": "FEM_anger.wav",
+   "character": "FEM",
+   "target_emotion": "anger",
+   "style_ref_shemo": "F24A19.wav",
+   "status": "ok",
+   "gen_seconds": 74.3,
+   "metrics": {
+    "duration_s": 4.08,
+    "rms_db": -14.3,
+    "logrms_std": 1.1741,
+    "f0_median_hz": 215.4,
+    "f0_iqr_pct": 8.0
+   },
+   "duration_ratio_vs_src": 1.025,
+   "asr_transcript": "چی میمیز بندانی همیت، او با مبارزی رو پیتاش، او لکا هاداز.",
+   "asr_token_f1_vs_intended": 0.0,
+   "speaker_cosine_vs_stage1": 0.829
+  },
+  {
+   "file": "FEM_happiness.wav",
+   "character": "FEM",
+   "target_emotion": "happiness",
+   "style_ref_shemo": "F24H21.wav",
+   "status": "ok",
+   "gen_seconds": 73.8,
+   "metrics": {
+    "duration_s": 4.06,
+    "rms_db": -12.6,
+    "logrms_std": 1.0742,
+    "f0_median_hz": 205.4,
+    "f0_iqr_pct": 10.6
+   },
+   "duration_ratio_vs_src": 1.02,
+   "asr_transcript": "همه میز بندانی میدو و ومه بنزی رو به داشلو کاکس.",
+   "asr_token_f1_vs_intended": 0.0,
+   "speaker_cosine_vs_stage1": 0.8039
+  }
+ ],
+ "errors": [],
+ "stage1": {
+  "texts": {
+   "MAIN": "توپ به سمت دروازه میرود و بازیکن با پای راست شوت میزند",
+   "FEM": "تیم میزبان در نیمه دوم بازی را بهتر شروع کرده است"
+  },
+  "metrics": {
+   "MAIN": {
+    "duration_s": 4.8,
+    "rms_db": -15.6,
+    "logrms_std": 1.9716,
+    "f0_median_hz": 77.5,
+    "f0_iqr_pct": 30.7
+   },
+   "FEM": {
+    "duration_s": 3.98,
+    "rms_db": -13.8,
+    "logrms_std": 1.2462,
+    "f0_median_hz": 213.7,
+    "f0_iqr_pct": 19.8
+   }
+  }
+ },
+ "style_refs": {
+  "MAIN:anger": {
+   "target": "anger",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M28A24.wav",
+   "stats": {
+    "duration_s": 2.68,
+    "rms_db": -23.2,
+    "logrms_std": 2.8973
+   }
+  },
+  "MAIN:extreme_anger": {
+   "target": "extreme_anger",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M28A30.wav",
+   "stats": {
+    "duration_s": 4.767,
+    "rms_db": -23.6,
+    "logrms_std": 2.8363
+   }
+  },
+  "MAIN:urgent_aggressive": {
+   "target": "urgent_aggressive",
+   "gender": "M",
+   "code": "A",
+   "shemo_file": "M42A04.wav",
+   "stats": {
+    "duration_s": 3.407,
+    "rms_db": -23.3,
+    "logrms_std": 2.8193
+   }
+  },
+  "MAIN:happiness": {
+   "target": "happiness",
+   "gender": "M",
+   "code": "H",
+   "shemo_file": "M44H07.wav",
+   "stats": {
+    "duration_s": 2.072,
+    "rms_db": -23.3,
+    "logrms_std": 1.8875
+   }
+  },
+  "MAIN:excitement": {
+   "target": "excitement",
+   "gender": "M",
+   "code": "H",
+   "shemo_file": "M11H03.wav",
+   "stats": {
+    "duration_s": 2.452,
+    "rms_db": -23.3,
+    "logrms_std": 1.716
+   }
+  },
+  "MAIN:fear": {
+   "target": "fear",
+   "gender": "M",
+   "code": "F",
+   "shemo_file": "M07F04.wav",
+   "stats": {
+    "duration_s": 4.181,
+    "rms_db": -23.6,
+    "logrms_std": 2.3524
+   }
+  },
+  "MAIN:anxiety_panic": {
+   "target": "anxiety_panic",
+   "gender": "M",
+   "code": "F",
+   "shemo_file": "M05F01.wav",
+   "stats": {
+    "duration_s": 4.023,
+    "rms_db": -23.6,
+    "logrms_std": 1.992
+   }
+  },
+  "MAIN:sadness": {
+   "target": "sadness",
+   "gender": "M",
+   "code": "S",
+   "shemo_file": "M34S03.wav",
+   "stats": {
+    "duration_s": 4.021,
+    "rms_db": -23.3,
+    "logrms_std": 2.9784
+   }
+  },
+  "MAIN:surprise": {
+   "target": "surprise",
+   "gender": "M",
+   "code": "W",
+   "shemo_file": "M03W04.wav",
+   "stats": {
+    "duration_s": 2.545,
+    "rms_db": -23.3,
+    "logrms_std": 2.9468
+   }
+  },
+  "MAIN:confidence": {
+   "target": "confidence",
+   "gender": "M",
+   "code": "N",
+   "shemo_file": "M25N21.wav",
+   "stats": {
+    "duration_s": 3.932,
+    "rms_db": -24.0,
+    "logrms_std": 2.5683
+   }
+  },
+  "FEM:anger": {
+   "target": "anger",
+   "gender": "F",
+   "code": "A",
+   "shemo_file": "F24A19.wav",
+   "stats": {
+    "duration_s": 2.868,
+    "rms_db": -22.8,
+    "logrms_std": 2.6746
+   }
+  },
+  "FEM:happiness": {
+   "target": "happiness",
+   "gender": "F",
+   "code": "H",
+   "shemo_file": "F24H21.wav",
+   "stats": {
+    "duration_s": 2.126,
+    "rms_db": -23.3,
+    "logrms_std": 2.5504
+   }
+  }
+ },
+ "comparison_order": [
+  "neutral(original)",
+  "anger",
+  "extreme_anger",
+  "happiness",
+  "excitement",
+  "fear",
+  "anxiety_panic",
+  "sadness",
+  "surprise",
+  "confidence",
+  "urgent_aggressive"
+ ],
+ "total_seconds": 1204.6
+}

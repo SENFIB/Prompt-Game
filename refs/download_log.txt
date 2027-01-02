@@ -1,0 +1,70 @@
+== HEAD URL1 ==
+HTTP/2 302 
+content-type: text/html; charset=utf-8
+location: https://uca41d48adfcfab183ad8c063daf.dl.dropboxusercontent.com/cd/0/get/DOm_SSmygWvWxbydl1Mvn_oOXxz-pTrP2m4_pbgRnIHQrMV-56rpwfrFTsnnXbTcQvEFBWeFWQswNUffzLl4HCNhcDVm_YDNmWFOO_zvwZNL5fU_pVlDTrOLkA_IwiQurgW9E3nCM4HpNFdmfBb1077D/file?dl=1#
+pragma: no-cache
+referrer-policy: strict-origin-when-cross-origin
+set-cookie: gvc=NzM5NDAxNTYzNDM4NDkwNzkwNjk5MDM2ODcyNTczODgwMzAyMTM=; Path=/; Expires=Fri, 26 Dec 2031 19:21:17 GMT; HttpOnly; Secure; SameSite=None
+set-cookie: t=VzYYLYq7H8UUuFqug8hlmpqq; Path=/; Domain=dropbox.com; Expires=Mon, 27 Dec 2027 19:21:17 GMT; HttpOnly; Secure; SameSite=None
+set-cookie: __Host-js_csrf=VzYYLYq7H8UUuFqug8hlmpqq; Path=/; Expires=Mon, 27 Dec 2027 19:21:17 GMT; Secure; SameSite=None
+set-cookie: __Host-ss=H_COLwlxPA; Path=/; Expires=Mon, 27 Dec 2027 19:21:17 GMT; HttpOnly; Secure; SameSite=Strict
+set-cookie: locale=en; Path=/; Domain=dropbox.com; Expires=Fri, 26 Dec 2031 19:21:17 GMT
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+x-robots-tag: noindex, nofollow, noimageindex
+x-xss-protection: 1; mode=block
+date: Sun, 27 Dec 2026 19:21:17 GMT
+strict-transport-security: max-age=31536000; includeSubDomains
+server: envoy
+cache-control: no-cache, no-store
+alt-svc: h3=":443"; ma=86400, h3-29=":443"; ma=86400
+vary: Accept-Encoding
+x-dropbox-response-origin: far_remote
+x-dropbox-request-id: 4ca21956f5c547f784b4d0f76b31652d
+
+HTTP/2 200 
+content-type: application/json
+accept-ranges: bytes
+cache-control: max-age=60
+content-disposition: attachment; filename="like_first_voice_comparison.wav"; filename*=UTF-8''like_first_voice_comparison.wav
+content-security-policy: sandbox
+etag: 1798398057265732d
+== HEAD URL2 ==
+HTTP/2 200 
+content-type: application/json
+accept-ranges: bytes
+cache-control: max-age=60
+content-disposition: inline; filename="like_first_voice_comparison.wav"; filename*=UTF-8''like_first_voice_comparison.wav
+content-security-policy: report-uri https://www.dropbox.com/csp_log?policy_name=blockserver-usercontent ; sandbox allow-forms allow-scripts allow-top-navigation allow-popups
+content-security-policy: form-action 'none' ; report-uri https://www.dropbox.com/csp_log?policy_name=blockserver-noscript ; script-src 'none'
+etag: 1798398057265732n
+pragma: public
+set-cookie: uc_session=rVoMIJTP0gPArEFPTdvlb3XPcrn9krW135Q97RrCzjwVAmwxjiOEnG6xlm2jmbHr; Domain=dropboxusercontent.com; HttpOnly; Path=/; SameSite=None; Secure
+x-content-type-options: nosniff
+x-server-response-time: 440
+date: Sun, 27 Dec 2026 19:21:18 GMT
+server: envoy
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-robots-tag: noindex, nofollow, noimageindex
+content-length: 1973536
+vary: Accept-Encoding
+x-dropbox-response-origin: far_remote
+x-dropbox-request-id: 6400702f25ed46ac966c54cd6b31652e
+
+== GET URL2 ==
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  1.88M 100  1.88M   0      0  3.63M      0                              0100  1.88M 100  1.88M   0      0  3.63M      0                              0100  1.88M 100  1.88M   0      0  3.63M      0                              0
+HTTP:200 SIZE:1973536
+== file ==
+refs/like_first_voice_comparison.wav: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
+total 2340
+drwxr-xr-x  2 runner runner    4096 Dec 27 19:21 .
+drwxr-xr-x 16 runner runner    4096 Dec 27 19:21 ..
+-rw-r--r--  1 runner runner    2975 Dec 27 19:21 deep_stats.json
+-rw-r--r--  1 runner runner    3525 Dec 27 19:21 download_log.txt
+-rw-r--r--  1 runner runner 1973536 Dec 27 19:21 like_first_voice_comparison.wav
+-rw-r--r--  1 runner runner    8788 Dec 27 19:21 reference_stats.json
+-rw-r--r--  1 runner runner    3025 Dec 27 19:21 run_stdout.txt
+-rw-r--r--  1 runner runner  381164 Dec 27 19:21 seg1_first8s.wav
+-rw-r--r--  1 runner runner      72 Dec 27 19:21 transcript_error.txt

@@ -1,0 +1,9 @@
+[xtts] FATAL ModuleNotFoundError("No module named 'TTS'")
+[xtts] Traceback (most recent call last):
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/clone_test.py", line 100, in main
+    run_xtts()
+  File "/home/runner/work/Prompt-Game/Prompt-Game/scripts/clone_test.py", line 34, in run_xtts
+    from TTS.api import TTS  # Coqui TTS
+    ^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'TTS'
+
